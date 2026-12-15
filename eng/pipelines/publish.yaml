@@ -7,45 +7,54 @@ trigger:
   - main
   - release/*
 
+pr: none
+
 extends:
   template: /eng/pipelines/templates/1es-redirect.yml
   parameters:
     # authenticatedContainerRegistries:
     #   - serviceConnection: Azure SDK Engineering System
     stages:
-      - stage: npm
+      - stage: build
         pool:
           name: $(LINUXPOOL)
           image: $(LINUXVMIMAGE)
           os: linux
         jobs:
-          - job: stable
-            displayName: Publish stable
+          - job: pack
+            displayName: Build and pack npm packages
             steps:
               - template: /eng/pipelines/templates/build.yaml
 
-              - script: pnpm chronus pack
-                displayName: Pack packages
-
-              - script: |
-                  NPM_AUTH_TOKEN="$(azure-sdk-npm-token)" pnpm chronus publish --access public
-                displayName: Publish packages
-
-          - job: prerelease
-            displayName: Publish prerelease
-            dependsOn: stable # Publish prerelease after to prevent race condition.
-            steps:
-              - template: /eng/pipelines/templates/build.yaml
+              - template: /eng/pipelines/templates/pack-for-release.yaml
+                parameters:
+                  tag: latest
 
               - script: pnpm chronus version --prerelease
                 displayName: Bump version to prerelease targets
 
-              - script: pnpm chronus pack
-                displayName: Pack prerelease packages
+              - template: /eng/pipelines/templates/pack-for-release.yaml
+                parameters:
+                  tag: next
 
-              - script: |
-                  NPM_AUTH_TOKEN="$(azure-sdk-npm-token)" pnpm chronus publish --access public --tag next
-                displayName: Publish packages
+      - stage: npm
+        dependsOn: build
+        pool:
+          name: $(LINUXPOOL)
+          image: $(LINUXVMIMAGE)
+          os: linux
+        jobs:
+          - template: /eng/pipelines/templates/publish-npm.yaml
+            parameters:
+              tag: latest
+              condition: and(succeeded(), eq(stageDependencies.build.pack.outputs['pack_latest.hasPackages'], 'true'))
+
+          - template: /eng/pipelines/templates/publish-npm.yaml
+            parameters:
+              tag: next
+              dependsOn:
+                - publish_latest
+              condition: and(not(canceled()), in(dependencies.publish_latest.result, 'Succeeded', 'Skipped'), eq(stageDependencies.build.pack.outputs['pack_next.hasPackages'], 'true'))
       # - stage: Docker
       #   dependsOn: npm
       #   pool:
