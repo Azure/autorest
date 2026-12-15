@@ -1,0 +1,35 @@
+parameters:
+  - name: tag
+    type: string
+
+steps:
+  - bash: |
+      set -euo pipefail
+
+      packages=$(pnpm exec chronus ls-pending-publish --json | node -e '
+        const packages = JSON.parse(require("node:fs").readFileSync(0, "utf8"));
+        console.log(packages.map(({ name }) => name).join("\n"));
+      ')
+      if [[ -z "$packages" ]]; then
+        echo "No unpublished npm packages for ${{ parameters.tag }}."
+        exit 0
+      fi
+
+      args=()
+      while IFS= read -r package; do
+        args+=(--only "$package")
+      done <<< "$packages"
+
+      destination="$(Build.ArtifactStagingDirectory)/npm-${{ parameters.tag }}"
+      mkdir -p "$destination"
+      pnpm exec chronus pack --pack-destination "$destination" "${args[@]}"
+      echo "##vso[task.setvariable variable=hasPackages;isOutput=true]true"
+    name: pack_${{ parameters.tag }}
+    displayName: Pack unpublished npm packages (${{ parameters.tag }})
+
+  - task: 1ES.PublishPipelineArtifact@1
+    displayName: Stage npm packages (${{ parameters.tag }})
+    condition: and(succeeded(), eq(variables['pack_${{ parameters.tag }}.hasPackages'], 'true'))
+    inputs:
+      targetPath: $(Build.ArtifactStagingDirectory)/npm-${{ parameters.tag }}
+      artifact: npm-${{ parameters.tag }}
