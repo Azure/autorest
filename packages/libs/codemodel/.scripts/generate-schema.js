@@ -110,7 +110,24 @@ function fix(txt) {
     .replace(/Protocols<Protocol>/g, "Protocols");
 }
 
+// typescript-json-schema URI-encodes `$ref` fragments (e.g. `Record%3Cstring%2Cany%3E`), but definition keys
+// and the renames below use the raw type names.
+function decodeRefs(node) {
+  if (Array.isArray(node)) {
+    node.forEach(decodeRefs);
+  } else if (node && typeof node === "object") {
+    for (const [key, value] of Object.entries(node)) {
+      if (key === "$ref" && typeof value === "string") {
+        node[key] = decodeURIComponent(value);
+      } else {
+        decodeRefs(value);
+      }
+    }
+  }
+}
+
 function fixmodel(schema) {
+  decodeRefs(schema);
   let txt = JSON.stringify(schema);
   txt = txt
     .replace(/<Schema<AllSchemaTypes>>/g, "")
