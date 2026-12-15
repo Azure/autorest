@@ -23,7 +23,7 @@ Optional recommendation:
 - VSCode with the following extensions:
 
   - Prettier
-  - ESLint
+  - [Oxc](https://marketplace.visualstudio.com/items?itemName=oxc.oxc-vscode)
   - EditorConfig
 
 ## First build
@@ -87,14 +87,16 @@ npm run test:ci
 
 ## Other commands
 
-- Linting
+- Linting with oxlint (requires Node.js 22.18 or newer)
 
 ```bash
 # Run for all packages.
 pnpm lint
-# Run for a specific package.
-npm run lint
+# Apply safe lint fixes.
+pnpm lint:fix
 ```
+
+Formatting is checked separately with `pnpm format:check`.
 
 - Cleaning
 

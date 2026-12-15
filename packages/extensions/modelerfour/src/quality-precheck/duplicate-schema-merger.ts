@@ -1,5 +1,5 @@
 import { Session } from "@autorest/extension-base";
-import oai3, { dereference, Dereferenced, JsonType, Schema } from "@azure-tools/openapi";
+import oai3, { dereference, Dereferenced, isReference, JsonType, Schema } from "@azure-tools/openapi";
 import { groupBy } from "lodash";
 import { ModelerFourOptions } from "modeler/modelerfour-options";
 import { getDiff, rdiffResult } from "recursive-diff";
@@ -133,7 +133,6 @@ export class DuplicateSchemaMerger {
     const newSpec = this.replaceRefs(spec, schemaToKeep, schemasToRemove);
 
     for (const schemaToRemove of schemasToRemove) {
-      // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
       delete newSpec.components!.schemas![schemaToRemove.key];
 
       // update metadata to match
@@ -193,7 +192,10 @@ export class DuplicateSchemaMerger {
     spec: oai3.OpenAPI3Document,
     schemas: DereferencedSchema[],
   ): { keep: DereferencedSchema; remove: DereferencedSchema[] } {
-    const nonRefSchema = schemas.find((x) => (spec.components?.schemas?.[x.key] as any).$ref === undefined);
+    const nonRefSchema = schemas.find(({ key }) => {
+      const schema = spec.components?.schemas?.[key];
+      return schema !== undefined && !isReference(schema);
+    });
     if (nonRefSchema) {
       return { keep: nonRefSchema, remove: schemas.filter((x) => x.key !== nonRefSchema.key) };
     } else {

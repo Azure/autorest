@@ -47,7 +47,7 @@ export class ReadThroughDataSource extends DataSource {
           logger.error("Unexpected error trying to read file", e);
         } finally {
           if (!data) {
-            // eslint-disable-next-line no-unsafe-finally
+            // oxlint-disable-next-line no-unsafe-finally
             return null;
           }
         }

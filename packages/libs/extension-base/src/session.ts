@@ -40,7 +40,7 @@ export class Session<TInputModel> {
     this.context = {
       $config: options.configuration,
       $lib: {
-        // eslint-disable-next-line @typescript-eslint/no-require-imports
+        // oxlint-disable-next-line typescript/no-require-imports
         path: require("path"),
       },
     };

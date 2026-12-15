@@ -8,7 +8,7 @@ export class LoggingSession {
       try {
         await sendMessage();
       } catch (error) {
-        // eslint-disable-next-line no-console
+        // oxlint-disable-next-line no-console
         console.error("Unexpected error while logging", error);
       }
     });

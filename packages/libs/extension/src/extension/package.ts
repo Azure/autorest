@@ -15,7 +15,6 @@ export class Package {
   ) {}
 
   public get id(): string {
-    // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
     return this.packageMetadata._id!;
   }
 

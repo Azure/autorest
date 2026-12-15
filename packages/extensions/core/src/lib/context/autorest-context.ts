@@ -127,10 +127,10 @@ export class AutorestContext implements IAutorestLogger {
   }
 
   public Dump(title = ""): void {
-    // eslint-disable-next-line no-console
+    // oxlint-disable-next-line no-console
     console.log(`\n${title}\n===================================`);
     for (const each of Object.getOwnPropertyNames(this.config)) {
-      // eslint-disable-next-line no-console
+      // oxlint-disable-next-line no-console
       console.log(`${each} : ${(<any>this.config)[each]}`);
     }
   }

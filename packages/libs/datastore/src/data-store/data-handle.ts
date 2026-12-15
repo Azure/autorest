@@ -78,7 +78,6 @@ export class DataHandle {
 
   private unload() {
     if (!this.item.writeToDisk) {
-      // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
       this.item.writeToDisk = fs.writeFile(this.item.name, this.item.cached!);
     }
 

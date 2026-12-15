@@ -5,14 +5,12 @@
  * Instead of using an array with indexOf resulting in O(n2) it was changed to use es6 Set.
  */
 
-/* eslint-disable prefer-const */
-// eslint-disable-next-line @typescript-eslint/ban-ts-comment
+/* oxlint-disable prefer-const */
+// oxlint-disable-next-line typescript/ban-ts-comment
 // @ts-nocheck
 
-/*eslint-disable no-use-before-define*/
-
 import common from "./common";
-// eslint-disable-next-line @typescript-eslint/no-require-imports
+// oxlint-disable-next-line typescript/no-require-imports
 const { DEFAULT_SCHEMA, YAMLException } = require("js-yaml");
 
 const _toString = Object.prototype.toString;

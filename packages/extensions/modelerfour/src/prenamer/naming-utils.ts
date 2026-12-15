@@ -15,7 +15,6 @@ export function getNameOptions(typeName: string, components: Array<string>) {
   // add a second-to-last-ditch option as <typename>.<name>
   result.add(
     Style.pascal([
-      // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
       ...removeSequentialDuplicates([...fixLeadingNumber(deconstruct(typeName)), ...deconstruct(last(components)!)]),
     ]),
   );

@@ -23,8 +23,8 @@ async function main() {
 }
 
 main().catch((e) => {
-  // eslint-disable-next-line no-console
+  // oxlint-disable-next-line no-console
   console.error("Unexpected Error while running modelerfour extension", e);
-  // eslint-disable-next-line no-process-exit
+  // oxlint-disable-next-line unicorn/no-process-exit
   process.exit(1);
 });

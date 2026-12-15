@@ -44,7 +44,7 @@ export async function processRequest(host: AutorestExtensionHost) {
     }
   } catch (error: any) {
     if (debug) {
-      // eslint-disable-next-line no-console
+      // oxlint-disable-next-line no-console
       console.error(`${__filename} - FAILURE  ${JSON.stringify(error)} ${error.stack}`);
     }
     throw error;

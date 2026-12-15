@@ -35,7 +35,7 @@ extends:
                 displayName: Check formatting
 
               - script: pnpm run lint
-                displayName: Lint
+                displayName: Lint with oxlint
 
               - script: pnpm run regen-codemodel
                 displayName: Regen codemodel schema

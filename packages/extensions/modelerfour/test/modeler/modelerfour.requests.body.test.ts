@@ -1,6 +1,4 @@
-/* eslint-disable @typescript-eslint/no-non-null-asserted-optional-chain */
-/* eslint-disable jest/no-standalone-expect */
-/* eslint-disable @typescript-eslint/no-non-null-assertion */
+/* oxlint-disable typescript/no-non-null-asserted-optional-chain */
 
 import assert from "assert";
 import { inspect } from "util";

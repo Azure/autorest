@@ -1,6 +1,3 @@
-/* eslint-disable jest/no-standalone-expect */
-/* eslint-disable @typescript-eslint/no-non-null-assertion */
-
 import assert from "assert";
 import { CodeModel, DictionarySchema, HttpHeader, Operation, Parameter } from "@autorest/codemodel";
 import { JsonType, ParameterLocation } from "@azure-tools/openapi";

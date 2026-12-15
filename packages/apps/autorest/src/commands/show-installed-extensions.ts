@@ -1,4 +1,4 @@
-/* eslint-disable no-console */
+/* oxlint-disable no-console */
 import chalk from "chalk";
 import { AutorestArgs } from "../args";
 import { extensionManager, newCorePackage, oldCorePackage } from "../autorest-as-a-service";

@@ -34,7 +34,6 @@ function walkInternal(
       walkInternal(item, [...path, index.toString()], visisted, visitor);
     }
   } else if (typeof obj === "object") {
-    // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
     for (const [key, item] of Object.entries(obj!)) {
       walkInternal(item, [...path, key], visisted, visitor);
     }

@@ -1,5 +1,4 @@
-/* eslint-disable @typescript-eslint/no-non-null-asserted-optional-chain */
-/* eslint-disable @typescript-eslint/no-non-null-assertion */
+/* oxlint-disable typescript/no-non-null-asserted-optional-chain */
 import {
   Node,
   visit,

@@ -27,7 +27,7 @@ export function evaluateGuard(rawFenceGuard: string, contextObject: any, forceAl
 
     /** prints a debug message from configuration. sssshhh. don't use this.  */
     debugMessage: (text: string) => {
-      // eslint-disable-next-line no-console
+      // oxlint-disable-next-line no-console
       console.log(text);
       return true;
     },

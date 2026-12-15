@@ -18,10 +18,10 @@
     "rebuild": "pnpm run clean && pnpm run build",
     "clean": "pnpm -r run clean",
     "test:ci": "pnpm -r run test:ci",
-    "lint": "pnpm -r run lint",
-    "lint:fix": "pnpm -r run lint:fix",
-    "format": "prettier --write --config .prettierrc.yml --ignore-path .prettierignore \"**/*.{ts,js,cjs,mjs,json,yml,yaml,cadl,tsp,md}\"",
-    "format:check": "prettier --check --config .prettierrc.yml --ignore-path .prettierignore \"**/*.{ts,js,cjs,mjs,json,yml,yaml,cadl,tsp,md}\"",
+    "lint": "oxlint packages",
+    "lint:fix": "pnpm run lint --fix",
+    "format": "prettier --write --config .prettierrc.yml --ignore-path .prettierignore \"**/*.{ts,mts,js,cjs,mjs,json,yml,yaml,cadl,tsp,md}\"",
+    "format:check": "prettier --check --config .prettierrc.yml --ignore-path .prettierignore \"**/*.{ts,mts,js,cjs,mjs,json,yml,yaml,cadl,tsp,md}\"",
     "watch": "tsc --build tsconfig.ws.json --watch",
     "regen-codemodel": "node ./packages/libs/codemodel/.scripts/generate-schema.js",
     "change": "chronus",
@@ -30,6 +30,8 @@
   "devDependencies": {
     "@chronus/chronus": "^1.5.1",
     "@chronus/github": "^1.2.1",
+    "oxlint": "1.96.0",
+    "oxlint-tsgolint": "^7.0.2009",
     "prettier": "~3.5.3",
     "typescript": "~5.8.3"
   },
@@ -39,7 +41,6 @@
       "get-uri": "^4.0.0",
       "js-yaml@^4.0.0": "^4.3.0",
       "glob@>=10 <14.0.6": "^14.0.6",
-      "rimraf@^3": "^6.1.4",
       "minimatch@^10": "^11.0.8"
     }
   }

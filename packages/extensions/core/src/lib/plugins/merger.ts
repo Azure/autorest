@@ -543,7 +543,7 @@ async function merge(context: AutorestContext, input: DataSource, sink: DataSink
       await sink.writeObject(
         "merged oai3 doc...",
         await processor.getOutput(),
-        // eslint-disable-next-line prefer-spread
+        // oxlint-disable-next-line prefer-spread
         [].concat.apply([], <any>inputs.map((each) => each.identity)),
         "merged-oai3",
         {

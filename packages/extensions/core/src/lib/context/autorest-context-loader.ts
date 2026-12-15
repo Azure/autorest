@@ -1,4 +1,3 @@
-/* eslint-disable @typescript-eslint/no-use-before-define */
 /*---------------------------------------------------------------------------------------------
  *  Copyright (c) Microsoft Corporation. All rights reserved.
  *  Licensed under the MIT License. See License.txt in the project root for license information.
@@ -26,7 +25,6 @@ import { AutorestContext } from "./autorest-context";
 import { MessageEmitter } from "./message-emitter";
 
 const inWebpack = typeof __webpack_require__ === "function";
-// eslint-disable-next-line @typescript-eslint/no-non-null-assertion
 const nodeRequire = inWebpack ? __non_webpack_require__! : require;
 const pathToYarnCli = inWebpack ? `${__dirname}/yarn/cli.js` : undefined;
 const defaultConfigUri = inWebpack
@@ -116,7 +114,6 @@ export class AutorestContextLoader {
   private setupExtensions(config: AutorestConfiguration, extensions: ResolvedExtension[]) {
     for (const { extension, definition } of extensions) {
       if (!loadedExtensions[definition.fullyQualified]) {
-        // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
         const shortname = last(definition.name.split("/"))!.replace(/^autorest\./gi, "");
         const nestedConfig = [...getNestedConfiguration(config, shortname)][0];
         const enableDebugger = nestedConfig?.["debugger"];

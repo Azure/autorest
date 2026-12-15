@@ -106,7 +106,7 @@ export function evalDirectiveTransform(transformCode: string, context: Transform
     $lib: {
       debug: (text: string) => config.debug(text),
       verbose: (text: string) => config.verbose(text),
-      // eslint-disable-next-line no-console
+      // oxlint-disable-next-line no-console
       log: (text: string) => console.error(text),
       config,
     },

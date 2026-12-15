@@ -48,7 +48,6 @@ export async function readUriWithRetries(uri: string, headers: { [name: string]:
     } catch (e: any) {
       tryed++;
       if (isRetryableStatusCode(e.statusCode) && tryed <= MAX_RETRY_COUNT) {
-        // eslint-disable-next-line no-console
         logger.error(`Failed to load uri ${uri}, trying again (${tryed}/${MAX_RETRY_COUNT})`, e);
       } else {
         throw processError(uri, e);

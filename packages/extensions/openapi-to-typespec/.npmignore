@@ -7,7 +7,6 @@ package/
 *.tsbuildinfo
 tsconfig.json
 *.ts
-.eslint*
 !*.d.ts
 *.tgz
 .vscode

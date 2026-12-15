@@ -11,7 +11,6 @@ import { extensionManager, networkEnabled, selectVersion } from "./autorest-as-a
 import { AppRoot } from "./constants";
 
 const inWebpack = typeof __webpack_require__ === "function";
-// eslint-disable-next-line @typescript-eslint/no-non-null-assertion
 const nodeRequire = inWebpack ? __non_webpack_require__! : require;
 
 const defaultConfigUri = inWebpack
@@ -47,7 +46,6 @@ export async function loadConfig(sink: LoggerSink, args: AutorestArgs): Promise<
     const { config } = await loader.load([args], true);
     return config;
   } catch (e) {
-    // eslint-disable-next-line no-console
     logger.log({ level: "warning", message: "Error occured while loading configuration." });
     return undefined;
   }
@@ -68,7 +66,6 @@ export async function resolvePathForLocalVersion(requestedVersion: string | null
   } catch (e) {
     // fallback to old-core name
     try {
-      // eslint-disable-next-line node/no-missing-require
       return dirname(nodeRequire.resolve("@microsoft.azure/autorest-core/package.json"));
     } catch {
       // no dice
@@ -90,7 +87,6 @@ export async function resolveCoreVersion(
 
   // failing that, we'll continue on and see if NPM can do something with the version.
   if (config.debug) {
-    // eslint-disable-next-line no-console
     logger.debug(`Network Enabled: ${await networkEnabled}`);
   }
 

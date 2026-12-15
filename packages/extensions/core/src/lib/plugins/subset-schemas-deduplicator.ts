@@ -15,8 +15,6 @@ import * as oai from "@azure-tools/openapi";
 import { AutorestContext } from "../context";
 import { PipelinePlugin } from "../pipeline/common";
 
-/* eslint-disable @typescript-eslint/no-use-before-define */
-
 export class SubsetSchemaDeduplicator extends Transformer<any, oai.Model> {
   public async process(targetParent: ProxyObject<oai.Model>, originalNodes: Iterable<Node>) {
     // initialize certain things ahead of time:

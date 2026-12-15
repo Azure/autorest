@@ -33,7 +33,6 @@ export function createSemanticValidationPlugin(): PipelinePlugin {
         throw new Error(`Cannot find spec '${file}' referenced in ${stringifyJsonRef({ file, path: ref.path })}`);
       }
       return dereference<T>(entry.spec, {
-        // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
         $ref: stringifyJsonRef({ path: ref.path! }),
       }).instance;
     };

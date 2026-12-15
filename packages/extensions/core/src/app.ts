@@ -2,7 +2,7 @@
  *  Copyright (c) Microsoft Corporation. All rights reserved.
  *  Licensed under the MIT License. See License.txt in the project root for license information.
  *--------------------------------------------------------------------------------------------*/
-/* eslint-disable no-console */
+/* oxlint-disable no-console */
 import "source-map-support/register";
 import { join, resolve as currentDirectory } from "path";
 import {
@@ -332,7 +332,7 @@ async function main() {
 
   const args = await getCliArgs(argv);
   if (args === undefined) {
-    // eslint-disable-next-line no-process-exit
+    // oxlint-disable-next-line unicorn/no-process-exit
     process.exit(1);
   }
 
@@ -374,7 +374,7 @@ async function main() {
       logger.debug("Shutting Down: (trouble?)");
     } finally {
       logger.debug("Exiting.");
-      // eslint-disable-next-line no-process-exit
+      // oxlint-disable-next-line unicorn/no-process-exit
       process.exit(exitCode);
     }
   }

@@ -39,7 +39,6 @@ export function getAutoRestArgs(args: string[]): [string[], string[]] {
   const autoRestArgs = [];
 
   while (args.length > 0) {
-    // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
     const arg = args.shift()!;
     const [argName, _] = parseArgument(arg);
 
@@ -88,7 +87,6 @@ function getCompareConfiguration(args: string[]): RunConfiguration {
   };
 
   while (args.length > 0) {
-    // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
     const [argName, argValue] = parseArgument(args.shift()!);
 
     switch (argName) {
@@ -99,7 +97,6 @@ function getCompareConfiguration(args: string[]): RunConfiguration {
           }
 
           configPath = argValue;
-          // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
           runConfig = loadConfiguration(configPath)!;
         }
         break;
@@ -212,7 +209,6 @@ function getBaselineConfiguration(args: string[]): RunConfiguration {
   let languageToRun: string | undefined = undefined;
 
   while (args.length > 0) {
-    // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
     const arg = args.shift()!;
     const [argName, argValue] = parseArgument(arg);
 

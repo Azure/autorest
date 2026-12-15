@@ -350,7 +350,6 @@ export function* getRegions(source: string, prefix = "#", postfix = "") {
   );
   let match;
   let finalPosition = 0;
-  /* eslint-disable */
   while ((match = rx.exec(source))) {
     if (match[1]) {
       // we have text before this region.

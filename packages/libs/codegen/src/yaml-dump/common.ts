@@ -3,7 +3,7 @@
  * Used by yaml-dump.ts.
  */
 
-// eslint-disable-next-line @typescript-eslint/ban-ts-comment
+// oxlint-disable-next-line typescript/ban-ts-comment
 // @ts-nocheck
 function isNothing(subject) {
   return typeof subject === "undefined" || subject === null;

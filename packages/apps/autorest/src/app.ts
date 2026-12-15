@@ -1,5 +1,5 @@
-/* eslint-disable no-process-exit */
-/* eslint-disable no-console */
+/* oxlint-disable unicorn/no-process-exit */
+/* oxlint-disable no-console */
 import "source-map-support/register";
 import { AutorestSyncLogger, configureLibrariesLogger, ConsoleLoggerSink, FilterLogger } from "@autorest/common";
 import { getLogLevel } from "@autorest/configuration";
@@ -14,7 +14,7 @@ import { loadConfig, resolveCoreVersion } from "./utils";
 const cwd = process.cwd();
 
 const isDebuggerEnabled =
-  // eslint-disable-next-line node/no-unsupported-features/node-builtins, @typescript-eslint/no-require-imports
+  // oxlint-disable-next-line typescript/no-require-imports
   !!require("inspector").url() || (globalThis as any).v8debug || /--debug|--inspect/.test(process.execArgv.join(" "));
 const launchCore = isDebuggerEnabled ? runCoreWithRequire : runCoreOutOfProc;
 
