@@ -4,7 +4,7 @@
  *--------------------------------------------------------------------------------------------*/
 
 import { ChildProcess, spawn } from "child_process";
-import { homedir, tmpdir } from "os";
+import { homedir } from "os";
 import { basename, delimiter, dirname, extname, isAbsolute, join, normalize, resolve } from "path";
 import {
   patchPythonPath,
@@ -15,7 +15,6 @@ import {
 import { exists, isDirectory, isFile, mkdir, readdir, rmdir } from "@azure-tools/async-io";
 import { Delay, Exception, Mutex, SharedLock } from "@azure-tools/tasks";
 import { resolve as npmResolvePackage } from "npm-package-arg";
-import * as pacote from "pacote";
 import * as semver from "semver";
 import {
   UnresolvedPackageException,
@@ -29,6 +28,7 @@ import { Extension, Package } from "./extension";
 import { AsyncLock } from "./locks/async-lock";
 import { logger } from "./logger";
 import { PackageManager, PackageManagerLogEntry, PackageManagerProgress } from "./package-manager";
+import { fetchPackument, PackageManifest, resolvePackageManifest } from "./package-metadata";
 import { Yarn } from "./yarn";
 
 export interface PackageInstallProgress extends PackageManagerProgress {
@@ -126,13 +126,9 @@ async function getFullPath(command: string, searchPath?: string): Promise<string
  * @param spec This can be a package name with version, the url to a tgz or a local folder.
  * @returns Package metadata.
  */
-export async function fetchPackageMetadata(spec: string): Promise<pacote.AbbreviatedManifest & pacote.ManifestResult> {
+export async function fetchPackageMetadata(spec: string): Promise<PackageManifest> {
   try {
-    return await pacote.manifest(spec, {
-      cache: `${tmpdir()}/cache`,
-      registry: process.env.autorest_registry || "https://registry.npmjs.org",
-      "full-metadata": true,
-    });
+    return await resolvePackageManifest(spec);
   } catch (error) {
     logger.error(`Error resolving package ${spec}`, error);
     throw new UnresolvedPackageException(spec);
@@ -213,9 +209,7 @@ export class ExtensionManager {
    * @returns List of semver versions
    */
   public async getPackageVersions(name: string): Promise<string[]> {
-    const packument = await pacote.packument(name, {
-      registry: process.env.autorest_registry || "https://registry.npmjs.org",
-    });
+    const packument = await fetchPackument(name);
     return Object.keys(packument.versions);
   }
 
@@ -525,8 +519,7 @@ function formatLogEntry(entry: PackageManagerLogEntry): string {
   return [`${entry.severity}: ${first}`, ...lines.map((x) => `${spacing}  ${x}`)].join("\n");
 }
 
-function getPkgRef(pkg: pacote.ManifestResult) {
-  // Change in pacote https://github.com/npm/pacote/issues/20
+function getPkgRef(pkg: PackageManifest) {
   // Issue with git+ssh in yarn + performance of git+https is much worse that github https://github.com/yarnpkg/yarn/issues/6417
   // if (pkg._from.startsWith("github:")) {
   //   return pkg._from;

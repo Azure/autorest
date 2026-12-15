@@ -40,8 +40,8 @@
     "@azure-tools/async-io": "~3.0.0",
     "@azure-tools/tasks": "~3.0.0",
     "@azure/logger": "^1.2.0",
+    "nanotar": "~0.3.0",
     "npm-package-arg": "^12.0.2",
-    "pacote": "~21.5.3",
     "rimraf": "^6.0.1",
     "semver": "^7.7.2",
     "yarn": "1.22.17"
@@ -50,7 +50,6 @@
     "@types/jest": "^30.0.0",
     "@types/node": "~22.15.19",
     "@types/npm-package-arg": "^6.1.0",
-    "@types/pacote": "11.1.8",
     "@types/semver": "7.7.0",
     "cpy-cli": "~5.0.0",
     "jest": "^30.5.2",

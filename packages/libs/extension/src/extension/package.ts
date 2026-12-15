@@ -1,5 +1,5 @@
-import pacote from "pacote";
 import { ExtensionManager } from "../main";
+import { PackageManifest } from "../package-metadata";
 import { Extension } from "./extension";
 
 /**
@@ -10,12 +10,12 @@ import { Extension } from "./extension";
 export class Package {
   /* @internal */ public constructor(
     public resolvedInfo: any,
-    /* @internal */ public packageMetadata: pacote.AbbreviatedManifest & pacote.ManifestResult,
+    /* @internal */ public packageMetadata: PackageManifest,
     /* @internal */ public extensionManager: ExtensionManager,
   ) {}
 
   public get id(): string {
-    return this.packageMetadata._id!;
+    return this.packageMetadata._id;
   }
 
   public get name(): string {
@@ -31,7 +31,7 @@ export class Package {
     if (this.resolvedInfo.type === "version" && this.resolvedInfo.registry === true) {
       return this.packageMetadata._id + "*";
     }
-    return this.packageMetadata._id as any;
+    return this.packageMetadata._id;
   }
 
   public async install(force = false): Promise<Extension> {
