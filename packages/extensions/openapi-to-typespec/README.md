@@ -5,13 +5,13 @@ Autorest extension to scaffold a new TypeSpec definition from an existing OpenAp
 To run it
 
 ```bash
-autorest --openapi-to-typespec --input-file=<path-to-swagger> --namespace=<namespace> --title="<ProjectName>" --use=@autorest/openapi-to-typespec@next --output-folder=.
+autorest --openapi-to-typespec --input-file=<path-to-swagger> --namespace=<namespace> --title="<ProjectName>" --use=@autorest/openapi-to-typespec@latest --output-folder=.
 ```
 
 or with a README config file
 
 ```bash
-autorest --openapi-to-typespec --require=<path-to-readme-config>.md --use=@autorest/openapi-to-typespec@next --output-folder=.
+autorest --openapi-to-typespec --require=<path-to-readme-config>.md --use=@autorest/openapi-to-typespec@latest --output-folder=.
 ```
 
 This plugin will generate the following files

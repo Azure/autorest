@@ -4,8 +4,9 @@ Branch `publish/auto-release` should be automatically updated with the latest ch
 
 Then go to https://github.com/Azure/autorest/pull/new/publish/auto-release and create this PR.
 
-The public npm publish pipeline packs every package and sends the `latest` and `next` releases to
-ESRP, which skips versions that are already published. The Azure DevOps pipeline must be authorized
+The public npm publish pipeline publishes only to `latest`. It drops versions visible in the
+authenticated Azure SDK npm feed before sending the rest to ESRP. The feed can lag npmjs.org,
+so ESRP can still receive recently published versions. The Azure DevOps pipeline must be authorized
 to use the `Azure SDK PME Managed Identity` service connection, and its ESRP publisher must have
 permission to publish AutoRest's npm packages.
 
