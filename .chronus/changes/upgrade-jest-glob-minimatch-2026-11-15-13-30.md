@@ -18,7 +18,6 @@ packages:
   - "@autorest/system-requirements"
   - "@azure-tools/yaml"
   - "@autorest/test-utils"
-  - "@autorest/compare"
 ---
 
 Upgrade Jest to v30 and other dev tooling (`typescript-json-schema`, `node-gyp`) to pick up `glob` and `minimatch` security fixes.

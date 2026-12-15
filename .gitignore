@@ -287,7 +287,6 @@ temp
 
 # Code generation output for regression tests
 core/test/regression
-regression-tests/output
 
 # TS incremental build cache
 *.tsbuildinfo

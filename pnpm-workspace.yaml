@@ -3,4 +3,3 @@ packages:
   - "packages/extensions/*"
   - "packages/libs/*"
   - "packages/testing/*"
-  - "packages/tools/*"

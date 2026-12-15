@@ -20,7 +20,6 @@ packages:
   - "@autorest/system-requirements"
   - "@azure-tools/yaml"
   - "@autorest/test-utils"
-  - "@autorest/compare"
 ---
 
 Replace ESLint with type-aware oxlint while keeping Prettier as the separate formatting check.

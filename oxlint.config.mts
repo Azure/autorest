@@ -115,7 +115,7 @@ export default defineConfig({
   },
   overrides: [
     {
-      files: ["packages/extensions/openapi-to-typespec/**", "packages/tools/compare/**"],
+      files: ["packages/extensions/openapi-to-typespec/**"],
       rules: { "no-console": "off" },
     },
   ],
