@@ -6,6 +6,7 @@ parameters:
     default: []
   - name: condition
     type: string
+    default: succeeded()
 
 jobs:
   - deployment: publish_${{ parameters.tag }}
