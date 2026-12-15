@@ -44,7 +44,7 @@ describe("EndToEnd", () => {
     const success = await autoRest.Process().finish;
 
     if (success !== true) {
-      // eslint-disable-next-line no-console
+      // oxlint-disable-next-line no-console
       console.log("Messages", logger.logs.all);
       throw new Error("Autorest didn't complete with success.");
     }

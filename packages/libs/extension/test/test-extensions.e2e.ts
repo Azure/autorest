@@ -169,7 +169,7 @@ describe("TestExtensions", () => {
     TEST_TIMEOUT,
   );
 
-  // eslint-disable-next-line jest/no-disabled-tests
+  // oxlint-disable-next-line jest/no-disabled-tests
   it.skip(
     "start extension",
     async () => {

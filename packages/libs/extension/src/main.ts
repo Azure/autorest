@@ -299,7 +299,7 @@ export class ExtensionManager {
             const pm = await fetchPackageMetadata(actualPath);
             const ext = new Extension(new Package(null, pm, this), this.installationPath);
             if (fullpath !== ext.location) {
-              // eslint-disable-next-line no-console
+              // oxlint-disable-next-line no-console
               console.trace(
                 `WARNING: Not reporting '${fullpath}' since its package.json claims it should be at '${ext.location}' (probably symlinked once and modified later)`,
               );

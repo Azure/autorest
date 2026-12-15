@@ -21,5 +21,5 @@ export const AppRoot = resolveAppRoot();
 /**
  * Version of this package.
  */
-// eslint-disable-next-line @typescript-eslint/no-require-imports
+// oxlint-disable-next-line typescript/no-require-imports
 export const VERSION = require("../../package.json").version;

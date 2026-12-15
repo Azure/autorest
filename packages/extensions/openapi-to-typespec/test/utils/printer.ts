@@ -1,8 +1,6 @@
 // Copyright (c) Microsoft Corporation.
 // Licensed under the MIT license.
 
-/* eslint-disable @typescript-eslint/no-explicit-any */
-
 import * as path from "path";
 import * as chalk from "chalk";
 
@@ -85,7 +83,7 @@ function getCaller(): NodeJS.CallSite | undefined {
     while (error.stack.length > 0 && current !== caller) {
       caller = next();
     }
-    // eslint-disable-next-line no-empty
+    // oxlint-disable-next-line no-empty
   } catch (_) {}
 
   Error.prepareStackTrace = savedPrepareStackTrace;

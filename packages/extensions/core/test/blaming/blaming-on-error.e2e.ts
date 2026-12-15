@@ -31,13 +31,13 @@ async function generate(config: AutorestRawConfiguration): Promise<{ errors: Log
   await AutorestContextLoader.shutdown();
 
   if (success === true) {
-    // eslint-disable-next-line no-console
+    // oxlint-disable-next-line no-console
     console.log("Messages", logger.logs.all);
     throw new Error("Autorest complete with success but should have failed.");
   }
   const errors = logger.logs.error;
   if (errors.length === 0) {
-    // eslint-disable-next-line no-console
+    // oxlint-disable-next-line no-console
     console.log("Messages", logger.logs.all);
     throw new Error("Autorest should have logged errors");
   }

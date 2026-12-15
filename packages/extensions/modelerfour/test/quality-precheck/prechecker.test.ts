@@ -1,4 +1,3 @@
-/* eslint-disable @typescript-eslint/no-non-null-assertion */
 import assert from "assert";
 import { Model, Refable, Dereferenced, dereference, Schema } from "@azure-tools/openapi";
 import { ModelerFourOptions } from "modeler/modelerfour-options";
@@ -82,7 +81,7 @@ describe("Prechecker", () => {
     expect(schemas["SiblingSchema"]).toBeUndefined();
     expect(schemas["MainSchema"]).not.toBeUndefined();
     const mainSchema: Schema = schemas["MainSchema"] as any;
-    expect((mainSchema.properties?.name as any).type).toEqual("string");
+    expect(mainSchema.properties?.name).toHaveProperty("type", "string");
   });
 
   describe("Remove child types with no additional properties", () => {

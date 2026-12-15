@@ -1,6 +1,5 @@
-/* eslint-disable no-process-exit */
-/* eslint-disable no-console */
-/* eslint-disable @typescript-eslint/no-non-null-assertion */
+/* oxlint-disable unicorn/no-process-exit */
+/* oxlint-disable no-console */
 import { spawn } from "child_process";
 import { lookup } from "dns";
 import { mkdtempSync, rmdirSync } from "fs";
@@ -83,7 +82,6 @@ export async function resolveEntrypoint(localPath: string, entrypoint: string): 
   try {
     // did they specify the package directory directly
     if (await isDirectory(localPath)) {
-      // eslint-disable-next-line @typescript-eslint/no-var-requires
       const pkg = nodeRequire(`${localPath}/package.json`);
       if (pkg.name === "autorest") {
         // you've tried loading the bootstrapper not the core!

@@ -15,7 +15,6 @@ function getAllPropertyNames(obj: any) {
         props.push(prop);
       }
     });
-    /* eslint-disable */
   } while ((obj = Object.getPrototypeOf(obj)));
 
   return props;

@@ -477,7 +477,7 @@ async function compose(config: AutorestContext, input: DataSource, sink: DataSin
       await sink.writeObject(
         "composed oai3 doc...",
         await composer.getOutput(),
-        // eslint-disable-next-line prefer-spread
+        // oxlint-disable-next-line prefer-spread
         [].concat.apply([], <any>inputs.map((each) => each.identity)),
         "merged-oai3",
         {

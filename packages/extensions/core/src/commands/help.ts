@@ -1,4 +1,4 @@
-/* eslint-disable no-console */
+/* oxlint-disable no-console */
 import { color } from "@autorest/common";
 import {
   AUTOREST_CONFIGURATION_DEFINITION_FOR_HELP,

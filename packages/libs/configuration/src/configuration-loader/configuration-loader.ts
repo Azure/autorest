@@ -262,7 +262,6 @@ export class ConfigurationLoader {
     }
 
     // trim off the '@org' and 'autorest.' from the name.
-    // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
     const shortname = last(extensionDef.name.split("/"))!.replace(/^autorest\./gi, "");
 
     // Add a hint here to make legacy users to be aware that the default version has been bumped to 3.0+.

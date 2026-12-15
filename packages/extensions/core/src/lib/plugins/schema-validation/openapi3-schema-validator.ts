@@ -8,7 +8,7 @@ export class OpenApi3SchemaValidator extends JsonSchemaValidator {
   }
 
   public get schema() {
-    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    // oxlint-disable-next-line typescript/no-require-imports
     return require(`@autorest/schemas/openapi3-schema.json`);
   }
 }

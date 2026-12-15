@@ -14,9 +14,7 @@
     "debug": "node --max_old_space_size=4096 --inspect-brk=localhost:9229 ./dist/main.js",
     "watch": "tsc -p tsconfig.build.json --watch",
     "build": "tsc -p tsconfig.build.json",
-    "build:prod": "webpack",
-    "lint:fix": "eslint  ./src ./test --fix --ext .ts",
-    "lint": "eslint  ./src ./test --ext .ts --max-warnings=0"
+    "build:prod": "webpack"
   },
   "repository": {
     "type": "git",
@@ -59,8 +57,6 @@
     "@types/lodash": "^4.17.24",
     "@types/node": "~22.15.19",
     "@types/pluralize": "^0.0.30",
-    "@typescript-eslint/eslint-plugin": "^8.32.1",
-    "@typescript-eslint/parser": "^8.32.1",
     "@typespec/compiler": "^1.19.0",
     "@typespec/http": "^1.19.0",
     "@typespec/openapi": "^1.19.0",
@@ -73,12 +69,6 @@
     "@typespec/events": "^0.89.0",
     "autorest": "workspace:~",
     "chalk": "^4.1.0",
-    "eslint": "^8.28.0",
-    "eslint-plugin-import": "~2.31.0",
-    "eslint-plugin-jest": "~28.11.0",
-    "eslint-plugin-node": "~11.1.0",
-    "eslint-plugin-prettier": "~5.4.0",
-    "eslint-plugin-unicorn": "~49.0.0",
     "fs-extra": "^11.4.0",
     "rimraf": "^6.0.1",
     "ts-loader": "~9.5.7",

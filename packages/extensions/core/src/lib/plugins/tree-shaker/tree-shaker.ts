@@ -1,4 +1,4 @@
-/* eslint-disable no-useless-escape */
+/* oxlint-disable no-useless-escape */
 import { createHash } from "crypto";
 import { isDefined } from "@autorest/common";
 import {

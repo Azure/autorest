@@ -1365,7 +1365,7 @@ export class ModelerFour {
               // it's been mis-categorized as a deserialization
               // but they said,"stream please"
               // then we have to move it to the binary bucket.
-              // eslint-disable-next-line no-case-declarations
+              // oxlint-disable-next-line no-case-declarations
               let b = mediaTypeGroups.get(KnownMediaType.Binary);
               if (!b) {
                 // we don't have a binary group at all.
@@ -1749,7 +1749,7 @@ export class ModelerFour {
           description: "Service Host URL.",
         });
 
-      // eslint-disable-next-line no-fallthrough
+      // oxlint-disable-next-line no-fallthrough
       case 1:
         {
           const server = servers[0];
@@ -1953,7 +1953,7 @@ export class ModelerFour {
         return operation.addParameter(p);
 
       case "client":
-        // eslint-disable-next-line no-case-declarations
+        // oxlint-disable-next-line no-case-declarations
         let pp = this.codeModel.findGlobalParameter(
           (each) =>
             each.language.default.name === "ApiVersion" || each.language.default.name === p.language.default.name,
@@ -2413,7 +2413,6 @@ export class ModelerFour {
       return {
         type,
         mediaTypes: kmt.map((each) => each.mediaType),
-        // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
         schema: kmt.find((x) => !!x.schema.instance)!.schema!.instance!,
       };
     };

@@ -3,8 +3,6 @@
  *  Licensed under the MIT License. See License.txt in the project root for license information.
  *--------------------------------------------------------------------------------------------*/
 
-/* eslint-disable @typescript-eslint/no-use-before-define */
-
 import { createHash } from "crypto";
 import { promisify } from "util";
 import {
@@ -102,7 +100,6 @@ export async function runPipeline(configView: AutorestContext, fileSystem: IFile
     }
 
     // get input
-    // eslint-disable-next-line @typescript-eslint/no-use-before-define
     const inputScopes: Array<DataSource> = await Promise.all(node.inputs.map(getTask));
 
     let inputScope: DataSource;
@@ -135,7 +132,6 @@ export async function runPipeline(configView: AutorestContext, fileSystem: IFile
 
     // you can have --pass-thru:FOO on the command line
     // or add pass-thru: true in a pipline configuration step.
-    // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
     const configEntry = context.GetEntry(last(node.configScope)!.toString());
     const passthru =
       configEntry?.["pass-thru"] === true || configView.config["pass-thru"]?.find((x) => x === pluginName);

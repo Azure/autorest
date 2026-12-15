@@ -3,7 +3,9 @@
   "compilerOptions": {
     "outDir": "dist",
     "tsBuildInfoFile": "temp/.tsbuildinfo",
-    "baseUrl": "src"
+    "paths": {
+      "modeler/*": ["./src/modeler/*"]
+    }
   },
   "include": ["src/**/*.ts", "test/**/*.ts"]
 }

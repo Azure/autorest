@@ -84,7 +84,7 @@ export function CreateObject(jsonPath: JsonPath, leafObject: any): any {
     obj =
       typeof jsonPathComponent === "number"
         ? (() => {
-            // eslint-disable-next-line prefer-spread
+            // oxlint-disable-next-line prefer-spread
             const result = Array.apply(null, Array(jsonPathComponent + 1));
             result[jsonPathComponent] = obj;
             return result;

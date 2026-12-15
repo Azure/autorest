@@ -1,4 +1,4 @@
-/* eslint-disable no-console */
+/* oxlint-disable no-console */
 import { color } from "@autorest/common";
 import { AutorestArgs } from "../args";
 import { extensionManager, rootFolder } from "../autorest-as-a-service";

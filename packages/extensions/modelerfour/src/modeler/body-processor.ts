@@ -62,7 +62,6 @@ export class BodyProcessor {
     }
 
     const entries = Object.entries(oai3Content).map(([mediaType, value]) => {
-      // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
       const schema = dereference(this.session.model, value.schema).instance!;
       const type = knownMediaType(mediaType);
       return {
