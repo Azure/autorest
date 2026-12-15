@@ -29,8 +29,13 @@ extends:
               - script: pnpm chronus pack --pack-destination $(Build.ArtifactStagingDirectory)/npm-latest
                 displayName: Pack packages (latest)
 
+              - script: node eng/scripts/filter-unpublished-packages.ts $(Build.ArtifactStagingDirectory)/npm-latest
+                name: filter_latest
+                displayName: Remove already published packages (latest)
+
               - task: 1ES.PublishPipelineArtifact@1
                 displayName: Stage npm packages (latest)
+                condition: and(succeeded(), eq(variables['filter_latest.hasPackages'], 'true'))
                 inputs:
                   targetPath: $(Build.ArtifactStagingDirectory)/npm-latest
                   artifact: npm-latest
@@ -41,8 +46,13 @@ extends:
               - script: pnpm chronus pack --pack-destination $(Build.ArtifactStagingDirectory)/npm-next
                 displayName: Pack packages (next)
 
+              - script: node eng/scripts/filter-unpublished-packages.ts $(Build.ArtifactStagingDirectory)/npm-next
+                name: filter_next
+                displayName: Remove already published packages (next)
+
               - task: 1ES.PublishPipelineArtifact@1
                 displayName: Stage npm packages (next)
+                condition: and(succeeded(), eq(variables['filter_next.hasPackages'], 'true'))
                 inputs:
                   targetPath: $(Build.ArtifactStagingDirectory)/npm-next
                   artifact: npm-next
@@ -57,12 +67,14 @@ extends:
           - template: /eng/pipelines/templates/publish-npm.yaml
             parameters:
               tag: latest
+              condition: and(succeeded(), eq(stageDependencies.build.pack.outputs['filter_latest.hasPackages'], 'true'))
 
           - template: /eng/pipelines/templates/publish-npm.yaml
             parameters:
               tag: next
               dependsOn:
                 - publish_latest
+              condition: and(not(canceled()), in(dependencies.publish_latest.result, 'Succeeded', 'Skipped'), eq(stageDependencies.build.pack.outputs['filter_next.hasPackages'], 'true'))
       # - stage: Docker
       #   dependsOn: npm
       #   pool:
