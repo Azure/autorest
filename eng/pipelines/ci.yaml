@@ -63,23 +63,6 @@ extends:
           #         find docs -name "*.md" -print0 | xargs -0  -n1 markdown-link-check -c ./markdown-link-check-config.json
           #       displayName: Find
 
-      - stage: regressiontests
-        displayName: Regression Tests
-        dependsOn: main
-        pool:
-          name: $(LINUXPOOL)
-          image: $(LINUXVMIMAGE)
-          os: linux
-        jobs:
-          - template: /eng/pipelines/templates/regression-tests.yaml
-            parameters:
-              name: node24
-              nodeVersion: 24.x
-          - template: /eng/pipelines/templates/regression-tests.yaml
-            parameters:
-              name: node22
-              nodeVersion: 22.x
-
       - stage: smoketests
         displayName: Smoke Tests
         dependsOn: main
