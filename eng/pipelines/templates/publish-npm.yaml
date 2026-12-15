@@ -1,17 +1,10 @@
 parameters:
-  - name: tag
-    type: string
-  - name: dependsOn
-    type: object
-    default: []
   - name: condition
     type: string
-    default: succeeded()
 
 jobs:
-  - deployment: publish_${{ parameters.tag }}
-    displayName: Publish npm packages (${{ parameters.tag }})
-    dependsOn: ${{ parameters.dependsOn }}
+  - deployment: publish_latest
+    displayName: Publish npm packages (latest)
     condition: ${{ parameters.condition }}
     environment: none
     pool:
@@ -23,9 +16,9 @@ jobs:
       isProduction: true
       inputs:
         - input: pipelineArtifact
-          artifactName: npm-${{ parameters.tag }}
+          artifactName: npm-latest
           itemPattern: "**/*.tgz"
-          targetPath: $(Pipeline.Workspace)/npm-${{ parameters.tag }}
+          targetPath: $(Pipeline.Workspace)/npm-latest
     strategy:
       runOnce:
         deploy:
@@ -42,9 +35,9 @@ jobs:
                 SignCertName: "azure-sdk-esrp-release-certificate"
                 Intent: "PackageDistribution"
                 ContentType: "npm"
-                FolderLocation: $(Pipeline.Workspace)/npm-${{ parameters.tag }}
+                FolderLocation: $(Pipeline.Workspace)/npm-latest
                 Owners: ${{ coalesce(variables['Build.RequestedForEmail'], 'azuresdk@microsoft.com') }}
                 Approvers: ${{ coalesce(variables['Build.RequestedForEmail'], 'azuresdk@microsoft.com') }}
                 ServiceEndpointUrl: "https://api.esrp.microsoft.com"
                 MainPublisher: "ESRPRELPACMANTEST"
-                productstate: ${{ parameters.tag }}
+                productstate: latest
