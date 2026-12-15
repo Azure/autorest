@@ -28,8 +28,8 @@
     "change:check": "chronus verify"
   },
   "devDependencies": {
-    "@chronus/chronus": "^1.3.1",
-    "@chronus/github": "^1.0.6",
+    "@chronus/chronus": "^1.5.1",
+    "@chronus/github": "^1.2.1",
     "prettier": "~3.5.3",
     "typescript": "~5.8.3"
   },
@@ -37,7 +37,10 @@
     "overrides": {
       "@tootallnate/once": "^2.0.1",
       "get-uri": "^4.0.0",
-      "js-yaml@^4.0.0": "^4.3.0"
+      "js-yaml@^4.0.0": "^4.3.0",
+      "glob@>=10 <14.0.6": "^14.0.6",
+      "rimraf@^3": "^6.1.4",
+      "minimatch@^10": "^11.0.8"
     }
   }
 }
