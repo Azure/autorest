@@ -18,7 +18,9 @@ jobs:
           node-version: 22.x
       - run: corepack enable
       - run: pnpm install --frozen-lockfile
-      - run: |
+      - name: Verify changelog
+        if: ${{ github.event.pull_request.user.login != 'dependabot[bot]' }}
+        run: |
           LABEL_NAME=Publish
           LABEL_URL=https://api.github.com/repos/Azure/autorest/issues/$PR_NUMBER/labels
 
