@@ -7,11 +7,11 @@ pipelines:
         credscan:
           lastModifiedDate: 2024-09-25
         eslint:
-          lastModifiedDate: 2024-09-25
+          lastModifiedDate: 2026-12-15
         psscriptanalyzer:
-          lastModifiedDate: 2024-09-25
+          lastModifiedDate: 2026-12-15
         armory:
-          lastModifiedDate: 2024-09-25
+          lastModifiedDate: 2026-12-15
   1387:
     retail:
       source:
