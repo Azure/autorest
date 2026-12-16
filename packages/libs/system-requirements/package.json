@@ -34,7 +34,7 @@
   "dependencies": {
     "@azure/logger": "^1.2.0",
     "command-exists": "~1.2.9",
-    "semver": "^7.7.2"
+    "semver": "^7.8.6"
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
