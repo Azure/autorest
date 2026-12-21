@@ -51,7 +51,7 @@
     "@types/node": "~22.15.19",
     "@types/npm-package-arg": "^6.1.0",
     "@types/semver": "7.7.0",
-    "cpy-cli": "~5.0.0",
+    "cpy-cli": "~7.0.0",
     "jest": "^30.5.2",
     "mkdirp": "~3.0.1",
     "source-map-support": "^0.5.19",
