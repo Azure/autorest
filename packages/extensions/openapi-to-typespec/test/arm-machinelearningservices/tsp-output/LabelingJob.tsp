@@ -15,8 +15,10 @@ namespace Azure.ResourceManager.MachineLearning;
  * Azure Resource Manager resource envelope.
  */
 @parentResource(Workspace)
-model LabelingJob
-  is Azure.ResourceManager.ProxyResource<LabelingJobProperties, false> {
+model LabelingJob is Azure.ResourceManager.ProxyResource<
+  LabelingJobProperties,
+  false
+> {
   ...ResourceNameParameter<
     Resource = LabelingJob,
     KeyName = "id",

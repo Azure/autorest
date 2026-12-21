@@ -8,8 +8,8 @@ You can increase Node max memory by setting the `--memory` option either in the 
 Example:
 
 ```yaml
-memory: 8g      # Increase to 8g
-memory: 4096m   # Increase to 4g
+memory: 8g # Increase to 8g
+memory: 4096m # Increase to 4g
 ```
 
 Alternatively setting the `NODE_OPTIONS` environment variable with the `--max_old_space_size=<amount>` flag.

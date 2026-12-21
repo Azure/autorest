@@ -11,8 +11,10 @@ using TypeSpec.OpenAPI;
 
 namespace Azure.ResourceManager.MachineLearning;
 
-model Registry
-  is Azure.ResourceManager.TrackedResource<RegistryProperties, false> {
+model Registry is Azure.ResourceManager.TrackedResource<
+  RegistryProperties,
+  false
+> {
   ...ResourceNameParameter<
     Resource = Registry,
     KeyName = "registryName",

@@ -15,8 +15,10 @@ namespace Azure.ResourceManager.MachineLearning;
  * Outbound Rule Basic Resource for the managed network of a machine learning workspace.
  */
 @parentResource(Workspace)
-model OutboundRuleBasicResource
-  is Azure.ResourceManager.ProxyResource<OutboundRule, false> {
+model OutboundRuleBasicResource is Azure.ResourceManager.ProxyResource<
+  OutboundRule,
+  false
+> {
   ...ResourceNameParameter<
     Resource = OutboundRuleBasicResource,
     KeyName = "ruleName",

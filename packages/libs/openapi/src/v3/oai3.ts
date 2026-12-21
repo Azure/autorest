@@ -118,16 +118,10 @@ export interface SecurityRequirement extends Dictionary<string[]> {}
 export type HTTPSecurityScheme = NonBearerHTTPSecurityScheme | BearerHTTPSecurityScheme;
 
 export type SecurityScheme =
-  | APIKeySecurityScheme
-  | HTTPSecurityScheme
-  | OAuth2SecurityScheme
-  | OpenIdConnectSecurityScheme;
+  APIKeySecurityScheme | HTTPSecurityScheme | OAuth2SecurityScheme | OpenIdConnectSecurityScheme;
 
 export type QueryEncodingStyle =
-  | EncodingStyle.Form
-  | EncodingStyle.SpaceDelimited
-  | EncodingStyle.PipeDelimited
-  | EncodingStyle.DeepObject;
+  EncodingStyle.Form | EncodingStyle.SpaceDelimited | EncodingStyle.PipeDelimited | EncodingStyle.DeepObject;
 export type PathEncodingStyle = EncodingStyle.Matrix | EncodingStyle.Label | EncodingStyle.Simple;
 
 export interface OpenAPI3Document extends Extensions {
@@ -205,12 +199,7 @@ export interface ExternalDocumentation extends Extensions {
 }
 
 export interface Header
-  extends Deprecatable,
-    Extensions,
-    Partial<HasContent>,
-    Partial<HasSchema>,
-    Partial<HasExample>,
-    Partial<HasExamples> {
+  extends Deprecatable, Extensions, Partial<HasContent>, Partial<HasSchema>, Partial<HasExample>, Partial<HasExamples> {
   description?: string;
   required?: boolean;
   allowEmptyValue?: boolean;
@@ -324,12 +313,7 @@ export interface InQuery extends HasSchema, Partial<HasExample>, Partial<HasExam
 }
 
 export interface Parameter
-  extends Deprecatable,
-    Partial<HasSchema>,
-    Partial<HasContent>,
-    Partial<HasExample>,
-    Partial<HasExamples>,
-    Extensions {
+  extends Deprecatable, Partial<HasSchema>, Partial<HasContent>, Partial<HasExample>, Partial<HasExamples>, Extensions {
   name: string;
   in: EnumStr<ParameterLocation>;
 

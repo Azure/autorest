@@ -1088,10 +1088,11 @@ When `x-ms-long-running-operation-options` is specified, there should also be a 
 **You probably don't need to use this option if you follow ARM guidelines**. This option is designed for cases where the server do NOT follow ARM, and we need to guide the runtime through a peculiar flow.
 
 **Schema**:
-Field Name | Type | Description
----|:---:|---
-final-state-via | `string` - one of `azure-async-operation` or `location` or `original-uri` or `operation-location` | see below
-final-state-schema | A `ref` to the schema of the final result | For languages that make this the result of the LRO
+
+| Field Name         |                                               Type                                                | Description                                        |
+| ------------------ | :-----------------------------------------------------------------------------------------------: | -------------------------------------------------- |
+| final-state-via    | `string` - one of `azure-async-operation` or `location` or `original-uri` or `operation-location` | see below                                          |
+| final-state-schema |                             A `ref` to the schema of the final result                             | For languages that make this the result of the LRO |
 
 `final-state-via` SHOULD BE one of
 
@@ -1226,14 +1227,15 @@ When set, specifies the set of resource types which can be referenced by this `a
 #### Allowed Scopes
 
 The following values are allowed for `scopes`. These values were derived from the [scope field in ARM templates](https://docs.microsoft.com/azure/azure-resource-manager/templates/scope-extension-resources?tabs=azure-cli).
-| Scope | URL prefix | Meaning |
+
+| Scope             | URL prefix                                                                      | Meaning                                                                                                                                                       |
 | ----------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `Tenant` | `/` | The resource is deployed into a tenant |
-| `Subscription` | `/subscriptions/{subscriptionId}/` | The resource is deployed into a subscription |
-| `ResourceGroup` | `/subscriptions/{subscriptionId}/resourceGroups/{group}` | The resource is deployed into a resource group |
-| `ManagementGroup` | `/providers/Microsoft.Management/managementGroups/{managementGroupName}/` | The resource is deployed into a management group |
-| `Extension` | `{parentScope}/providers/{extensionNamespace}/{extensionType}/{extensionName}/` | The resource is an extension resource and may be deployed as a subresource of another resource. `parentScope` may be a resource in any of the above scopes. |
-| `*` | Any of the above | The resource may be deployed into any of the above scopes. This is identical to `["Tenant", "Subscription", "ResourceGroup", "ManagementGroup", "Extension"`] |
+| `Tenant`          | `/`                                                                             | The resource is deployed into a tenant                                                                                                                        |
+| `Subscription`    | `/subscriptions/{subscriptionId}/`                                              | The resource is deployed into a subscription                                                                                                                  |
+| `ResourceGroup`   | `/subscriptions/{subscriptionId}/resourceGroups/{group}`                        | The resource is deployed into a resource group                                                                                                                |
+| `ManagementGroup` | `/providers/Microsoft.Management/managementGroups/{managementGroupName}/`       | The resource is deployed into a management group                                                                                                              |
+| `Extension`       | `{parentScope}/providers/{extensionNamespace}/{extensionType}/{extensionName}/` | The resource is an extension resource and may be deployed as a subresource of another resource. `parentScope` may be a resource in any of the above scopes.   |
+| `*`               | Any of the above                                                                | The resource may be deployed into any of the above scopes. This is identical to `["Tenant", "Subscription", "ResourceGroup", "ManagementGroup", "Extension"`] |
 
 #### Example Types
 

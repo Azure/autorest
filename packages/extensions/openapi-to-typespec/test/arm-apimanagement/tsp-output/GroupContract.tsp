@@ -169,9 +169,8 @@ interface GroupContracts {
   create is ArmResourceActionSync<
     GroupContract,
     void,
-
-      | ArmResponse<ApiManagementGroupUserData>
-      | ArmResourceCreatedSyncResponse<ApiManagementGroupUserData>,
+    | ArmResponse<ApiManagementGroupUserData>
+    | ArmResourceCreatedSyncResponse<ApiManagementGroupUserData>,
     Parameters = {
       /**
        * User identifier. Must be unique in the current API Management service instance.

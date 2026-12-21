@@ -15,8 +15,10 @@ namespace Microsoft.AgFoodPlatform;
  * DataConnector Model.
  */
 @parentResource(DataManagerForAgriculture)
-model DataConnector
-  is Azure.ResourceManager.ProxyResource<DataConnectorProperties, false> {
+model DataConnector is Azure.ResourceManager.ProxyResource<
+  DataConnectorProperties,
+  false
+> {
   ...ResourceNameParameter<
     Resource = DataConnector,
     KeyName = "dataConnectorName",

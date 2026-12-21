@@ -13,17 +13,16 @@ export type DeepPartial<T> = T extends Primitive | Function | Date
     ? DeepPartialMap<K, V>
     : T extends Set<infer U>
       ? DeepPartialSet<U>
-      :
-          | {
-              [P in keyof T]?: T[P] extends Array<infer U>
-                ? Array<DeepPartial<U>>
-                : T[P] extends ReadonlyArray<infer V>
-                  ? ReadonlyArray<DeepPartial<V>>
-                  : T[P] extends Primitive
-                    ? T[P]
-                    : DeepPartial<T[P]>;
-            }
-          | T;
+      : | {
+            [P in keyof T]?: T[P] extends Array<infer U>
+              ? Array<DeepPartial<U>>
+              : T[P] extends ReadonlyArray<infer V>
+                ? ReadonlyArray<DeepPartial<V>>
+                : T[P] extends Primitive
+                  ? T[P]
+                  : DeepPartial<T[P]>;
+          }
+        | T;
 
 export type NDeepPartial<T> = T extends Primitive
   ? T
@@ -37,7 +36,8 @@ export type NDeepPartial<T> = T extends Primitive
           ? DeepPartialSet<U>
           : T extends {}
             ? {
-                [P in keyof T]?: T[P] extends string | number | boolean | null | undefined // T[P] extends ReadonlyArray<infer V> ? ReadonlyArray<DeepPartial<V>> :   // if it's an ReadOnly Array, // use a ReadOnly of DeepPartial // T[P] extends Array<infer U> ? Array<DeepPartial<U>> :        // if it is an array then use an Array of DeepPartial
+                [P in keyof T]?: T[P] extends
+                  string | number | boolean | null | undefined // T[P] extends ReadonlyArray<infer V> ? ReadonlyArray<DeepPartial<V>> :   // if it's an ReadOnly Array, // use a ReadOnly of DeepPartial // T[P] extends Array<infer U> ? Array<DeepPartial<U>> :        // if it is an array then use an Array of DeepPartial
                   ? T[P] // if it's a primitive use that
                   : NDeepPartial<T[P]>; // otherwise, it's a DeepPartial of the type.
               }

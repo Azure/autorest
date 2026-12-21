@@ -250,16 +250,10 @@ export function isFirstLevelResource(value: string): value is FirstLevelResource
 }
 
 export type TspArmResourceOperation =
-  | TspArmResourceActionOperation
-  | TspArmResourceListOperation
-  | TspArmResourceLifeCycleOperation;
+  TspArmResourceActionOperation | TspArmResourceListOperation | TspArmResourceLifeCycleOperation;
 
 export interface TspArmResourceOperationBase
-  extends WithDoc,
-    WithSummary,
-    WithDecorators,
-    WithFixMe,
-    WithSuppressDirectives {
+  extends WithDoc, WithSummary, WithDecorators, WithFixMe, WithSuppressDirectives {
   kind: TspArmOperationType;
   name: string;
   resource: string;

@@ -195,9 +195,8 @@ interface GatewayContracts {
   gatewayApiCreateOrUpdate is ArmResourceActionSync<
     GatewayContract,
     AssociationContract,
-
-      | ArmResponse<GatewayApiData>
-      | ArmResourceCreatedSyncResponse<GatewayApiData>,
+    | ArmResponse<GatewayApiData>
+    | ArmResourceCreatedSyncResponse<GatewayApiData>,
     Parameters = {
       /**
        * API identifier. Must be unique in the current API Management service instance.

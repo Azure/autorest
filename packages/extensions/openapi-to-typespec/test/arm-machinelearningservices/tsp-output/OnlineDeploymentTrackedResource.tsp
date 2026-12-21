@@ -13,8 +13,10 @@ using TypeSpec.OpenAPI;
 namespace Azure.ResourceManager.MachineLearning;
 
 @parentResource(OnlineEndpointTrackedResource)
-model OnlineDeploymentTrackedResource
-  is Azure.ResourceManager.TrackedResource<OnlineDeployment, false> {
+model OnlineDeploymentTrackedResource is Azure.ResourceManager.TrackedResource<
+  OnlineDeployment,
+  false
+> {
   ...ResourceNameParameter<
     Resource = OnlineDeploymentTrackedResource,
     KeyName = "deploymentName",

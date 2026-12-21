@@ -13,8 +13,10 @@ using TypeSpec.OpenAPI;
 namespace Azure.ResourceManager.MachineLearning;
 
 @parentResource(BatchEndpointTrackedResource)
-model BatchDeploymentTrackedResource
-  is Azure.ResourceManager.TrackedResource<BatchDeployment, false> {
+model BatchDeploymentTrackedResource is Azure.ResourceManager.TrackedResource<
+  BatchDeployment,
+  false
+> {
   ...ResourceNameParameter<
     Resource = BatchDeploymentTrackedResource,
     KeyName = "deploymentName",

@@ -15,8 +15,10 @@ namespace Azure.ResourceManager.MachineLearning;
  * Azure Resource Manager resource envelope.
  */
 @parentResource(EnvironmentContainerResource)
-model EnvironmentVersionResource
-  is Azure.ResourceManager.ProxyResource<EnvironmentVersion, false> {
+model EnvironmentVersionResource is Azure.ResourceManager.ProxyResource<
+  EnvironmentVersion,
+  false
+> {
   ...ResourceNameParameter<
     Resource = EnvironmentVersionResource,
     KeyName = "version",
