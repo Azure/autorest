@@ -2,35 +2,30 @@
  *  Copyright (c) Microsoft Corporation. All rights reserved.
  *  Licensed under the MIT License. See License.txt in the project root for license information.
  *--------------------------------------------------------------------------------------------*/
-import { JSONPath } from "jsonpath-plus";
+import { JSONPath, type ReturnObject } from "jsonpath-plus";
 
 export type JsonPath = JsonPathComponent[];
 export type JsonPathComponent = string | number;
 
-interface JSONPathExt {
-  toPathArray: (path: string) => string[];
-  toPathString: (path: JsonPathComponent[]) => string;
-}
-
-interface JsonPathResult {
-  path: string;
-  value: any;
-  parent: any;
-  parentProperty: string;
-  hasArrExpr: boolean;
-  pointer: string;
-}
+type JsonPathResult = ReturnObject & { path: string };
 
 export function parse(jsonPath: string): JsonPath {
-  return (JSONPath as any as JSONPathExt).toPathArray(jsonPath).slice(1);
+  return JSONPath.toPathArray(jsonPath).slice(1);
 }
 
 export function paths<T>(obj: T, jsonQuery: string): Array<JsonPath> {
   return nodes(obj, jsonQuery).map((x) => x.path);
 }
 
-function run(obj: any, query: string): JsonPathResult[] {
-  return JSONPath({ path: query, json: obj as any, resultType: "all", ignoreEvalErrors: true });
+function run(obj: object, query: string): JsonPathResult[] {
+  // Wrapped "all" results are an array of match objects with string paths.
+  return JSONPath({
+    path: query,
+    json: obj,
+    resultType: "all",
+    wrap: true,
+    ignoreEvalErrors: true,
+  }) as JsonPathResult[];
 }
 
 export function nodes<T>(obj: T, query: string): Array<{ path: JsonPath; value: any }> {
