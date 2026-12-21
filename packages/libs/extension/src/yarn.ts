@@ -113,6 +113,8 @@ export class Yarn implements PackageManager {
     const newEnv = {
       ...process.env,
       YARN_IGNORE_PATH: "1", // Prevent yarn from using a different version if configured in ~/.yarnrc
+      // The embedded Yarn manages AutoRest's extension cache, not the enclosing project.
+      SKIP_YARN_COREPACK_CHECK: "1",
     };
 
     const handleYarnLog = (buffer: Buffer) => {
