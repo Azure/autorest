@@ -32,16 +32,16 @@
   "homepage": "https://github.com/Azure/autorest/tree/main/packages/libs/system-requirements",
   "readme": "https://github.com/Azure/autorest/tree/main/packages/libs/system-requirements/readme.md",
   "dependencies": {
-    "@azure/logger": "^1.2.0",
-    "command-exists": "~1.2.9",
+    "@azure/logger": "^1.4.0",
+    "command-exists": "~1.2.10",
     "semver": "^7.8.6"
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "@types/command-exists": "~1.2.0",
     "@types/node": "~22.15.19",
-    "@types/semver": "7.7.0",
-    "rimraf": "^6.0.1",
+    "@types/semver": "7.8.0",
+    "rimraf": "^6.1.5",
     "jest": "^30.5.2",
     "source-map-support": "^0.5.19",
     "typescript": "~5.8.3"

@@ -39,18 +39,18 @@
     "@autorest/system-requirements": "workspace:~",
     "@azure-tools/async-io": "~3.0.0",
     "@azure-tools/tasks": "~3.0.0",
-    "@azure/logger": "^1.2.0",
+    "@azure/logger": "^1.4.0",
     "nanotar": "~0.3.0",
     "npm-package-arg": "^12.0.2",
-    "rimraf": "^6.0.1",
+    "rimraf": "^6.1.5",
     "semver": "^7.8.6",
-    "yarn": "1.22.17"
+    "yarn": "1.22.22"
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "@types/node": "~22.15.19",
     "@types/npm-package-arg": "^6.1.0",
-    "@types/semver": "7.7.0",
+    "@types/semver": "7.8.0",
     "cpy-cli": "~7.0.0",
     "jest": "^30.5.2",
     "mkdirp": "~3.0.1",
