@@ -55,6 +55,6 @@
     "jest": "^30.5.2",
     "mkdirp": "~3.0.1",
     "source-map-support": "^0.5.19",
-    "typescript": "~5.8.3"
+    "typescript": "~7.0.2"
   }
 }

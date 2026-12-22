@@ -41,7 +41,7 @@
     "rimraf": "^6.1.5",
     "source-map-support": "^0.5.19",
     "ts-jest": "^29.4.15",
-    "typescript": "~5.8.3"
+    "typescript": "~7.0.2"
   },
   "dependencies": {
     "@azure-tools/async-io": "~3.0.0",
