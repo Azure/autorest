@@ -32,7 +32,7 @@
     "@types/js-yaml": "~4.0.0",
     "@types/node": "~22.15.19",
     "rimraf": "^6.1.5",
-    "typescript": "~5.8.3"
+    "typescript": "~7.0.2"
   },
   "dependencies": {
     "js-yaml": "^4.3.0",
