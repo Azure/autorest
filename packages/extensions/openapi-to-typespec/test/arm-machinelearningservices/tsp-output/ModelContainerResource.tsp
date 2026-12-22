@@ -15,8 +15,10 @@ namespace Azure.ResourceManager.MachineLearning;
  * Azure Resource Manager resource envelope.
  */
 @parentResource(Registry)
-model ModelContainerResource
-  is Azure.ResourceManager.ProxyResource<ModelContainer, false> {
+model ModelContainerResource is Azure.ResourceManager.ProxyResource<
+  ModelContainer,
+  false
+> {
   ...ResourceNameParameter<
     Resource = ModelContainerResource,
     KeyName = "modelName",

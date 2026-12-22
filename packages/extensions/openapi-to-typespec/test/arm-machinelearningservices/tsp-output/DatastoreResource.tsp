@@ -15,8 +15,10 @@ namespace Azure.ResourceManager.MachineLearning;
  * Azure Resource Manager resource envelope.
  */
 @parentResource(Workspace)
-model DatastoreResource
-  is Azure.ResourceManager.ProxyResource<Datastore, false> {
+model DatastoreResource is Azure.ResourceManager.ProxyResource<
+  Datastore,
+  false
+> {
   ...ResourceNameParameter<
     Resource = DatastoreResource,
     KeyName = "name",

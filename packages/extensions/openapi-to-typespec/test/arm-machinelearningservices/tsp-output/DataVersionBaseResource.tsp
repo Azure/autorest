@@ -15,8 +15,10 @@ namespace Azure.ResourceManager.MachineLearning;
  * Azure Resource Manager resource envelope.
  */
 @parentResource(DataContainerResource)
-model DataVersionBaseResource
-  is Azure.ResourceManager.ProxyResource<DataVersionBase, false> {
+model DataVersionBaseResource is Azure.ResourceManager.ProxyResource<
+  DataVersionBase,
+  false
+> {
   ...ResourceNameParameter<
     Resource = DataVersionBaseResource,
     KeyName = "version",

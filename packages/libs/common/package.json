@@ -27,17 +27,17 @@
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "@types/node": "~22.15.19",
-    "@types/cli-progress": "~3.9.2",
+    "@types/cli-progress": "~3.11.6",
     "jest": "^30.5.2",
-    "rimraf": "^6.0.1",
+    "rimraf": "^6.1.5",
     "typescript": "~5.8.3"
   },
   "dependencies": {
     "@azure-tools/datastore": "workspace:~",
     "@azure-tools/yaml": "workspace:~",
     "@azure-tools/json": "workspace:~",
-    "@azure/logger": "^1.2.0",
+    "@azure/logger": "^1.4.0",
     "chalk": "^4.1.0",
-    "cli-progress": "~3.10.0"
+    "cli-progress": "~3.12.0"
   }
 }

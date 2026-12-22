@@ -35,7 +35,7 @@
   "devDependencies": {
     "@types/node": "~22.15.19",
     "@types/source-map-support": "^0.5.3",
-    "rimraf": "^6.0.1",
+    "rimraf": "^6.1.5",
     "typescript": "~5.8.3"
   }
 }

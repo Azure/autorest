@@ -66,10 +66,7 @@ export interface OAuthFlows extends Extensions {
 
 export type HTTPSecurityScheme = NonBearerHTTPSecurityScheme | BearerHTTPSecurityScheme;
 export type SecurityScheme =
-  | APIKeySecurityScheme
-  | HTTPSecurityScheme
-  | OAuth2SecurityScheme
-  | OpenIdConnectSecurityScheme;
+  APIKeySecurityScheme | HTTPSecurityScheme | OAuth2SecurityScheme | OpenIdConnectSecurityScheme;
 
 export interface APIKeySecurityScheme extends Extensions {
   type: SecurityType.ApiKey;

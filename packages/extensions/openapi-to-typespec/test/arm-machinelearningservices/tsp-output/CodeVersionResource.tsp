@@ -15,8 +15,10 @@ namespace Azure.ResourceManager.MachineLearning;
  * Azure Resource Manager resource envelope.
  */
 @parentResource(CodeContainerResource)
-model CodeVersionResource
-  is Azure.ResourceManager.ProxyResource<CodeVersion, false> {
+model CodeVersionResource is Azure.ResourceManager.ProxyResource<
+  CodeVersion,
+  false
+> {
   ...ResourceNameParameter<
     Resource = CodeVersionResource,
     KeyName = "version",

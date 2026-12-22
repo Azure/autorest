@@ -27,10 +27,10 @@
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "@types/js-yaml": "~4.0.0",
-    "@types/lodash": "^4.17.24",
+    "@types/lodash": "^4.17.28",
     "@types/node": "~22.15.19",
     "jest": "^30.5.2",
-    "rimraf": "^6.0.1",
+    "rimraf": "^6.1.5",
     "typescript": "~5.8.3"
   },
   "dependencies": {

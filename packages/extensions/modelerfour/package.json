@@ -43,18 +43,18 @@
     "@azure-tools/codegen": "workspace:~",
     "@azure-tools/openapi": "workspace:~",
     "@types/jest": "^30.0.0",
-    "@types/lodash": "^4.17.24",
+    "@types/lodash": "^4.17.28",
     "@types/node": "~22.15.19",
     "jest": "^30.5.2",
     "lodash": "^4.18.1",
-    "prettier": "~3.5.3",
+    "prettier": "~3.10.3",
     "recursive-diff": "~1.0.6",
-    "rimraf": "^6.0.1",
+    "rimraf": "^6.1.5",
     "source-map-support": "^0.5.19",
     "ts-jest": "^29.4.15",
-    "ts-loader": "~9.5.7",
+    "ts-loader": "~9.6.2",
     "typescript": "~5.8.3",
-    "webpack-cli": "~7.0.2",
-    "webpack": "~5.106.2"
+    "webpack-cli": "~7.3.3",
+    "webpack": "~5.113.0"
   }
 }

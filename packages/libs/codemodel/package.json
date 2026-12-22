@@ -36,7 +36,7 @@
     "@types/js-yaml": "~4.0.0",
     "@types/node": "~22.15.19",
     "tinyglobby": "^0.2.16",
-    "rimraf": "^6.0.1",
+    "rimraf": "^6.1.5",
     "ts-morph": "~13.0.3",
     "typescript-json-schema": "~0.68.0",
     "typescript": "~5.8.3"

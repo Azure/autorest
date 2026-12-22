@@ -73,9 +73,7 @@ export type ObjectConfigurationProperty = ConfigurationPropertyBase & {
 };
 
 export type ConfigurationProperty =
-  | PrimitiveConfigurationProperty
-  | ArrayConfigurationProperty
-  | DictionaryConfigurationProperty;
+  PrimitiveConfigurationProperty | ArrayConfigurationProperty | DictionaryConfigurationProperty;
 
 export type PrimitiveConfigurationProperty =
   | ObjectConfigurationProperty
@@ -119,8 +117,7 @@ export type InferredRawType<T extends ConfigurationProperty> =
   : never;
 
 export type InferredRawArrayType<T extends PrimitiveConfigurationProperty> =
-  | NonNullable<InferredRawPrimitiveType<T>>[]
-  | InferredRawPrimitiveType<T>;
+  NonNullable<InferredRawPrimitiveType<T>>[] | InferredRawPrimitiveType<T>;
 export type InferredRawDictionaryType<T extends ConfigurationProperty> = Record<string, InferredRawType<T>>;
 
 // prettier-ignore

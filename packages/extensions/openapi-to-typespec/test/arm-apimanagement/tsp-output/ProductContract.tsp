@@ -187,9 +187,8 @@ interface ProductContracts {
   productApiCreateOrUpdate is ArmResourceActionSync<
     ProductContract,
     void,
-
-      | ArmResponse<ProductApiData>
-      | ArmResourceCreatedSyncResponse<ProductApiData>,
+    | ArmResponse<ProductApiData>
+    | ArmResourceCreatedSyncResponse<ProductApiData>,
     Parameters = {
       /**
        * API revision identifier. Must be unique in the current API Management service instance. Non-current revision has ;rev=n as a suffix where n is the revision number.
@@ -283,9 +282,8 @@ interface ProductContracts {
   productGroupCreateOrUpdate is ArmResourceActionSync<
     ProductContract,
     void,
-
-      | ArmResponse<ProductGroupData>
-      | ArmResourceCreatedSyncResponse<ProductGroupData>,
+    | ArmResponse<ProductGroupData>
+    | ArmResourceCreatedSyncResponse<ProductGroupData>,
     Parameters = {
       /**
        * Group identifier. Must be unique in the current API Management service instance.

@@ -53,11 +53,7 @@ interface LibraryDictionaryType extends LibraryTypeBase {
 }
 
 export type LibraryType =
-  | LibraryObjectType
-  | LibraryEnumType
-  | LibraryArrayType
-  | LibraryPrimitiveType
-  | LibraryDictionaryType;
+  LibraryObjectType | LibraryEnumType | LibraryArrayType | LibraryPrimitiveType | LibraryDictionaryType;
 
 export function isEquivalent(schema: Schema, expected: LibraryType): boolean {
   if (expected.type === "object") {

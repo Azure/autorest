@@ -28,7 +28,7 @@
     "@types/jest": "^30.0.0",
     "@types/node": "~22.15.19",
     "jest": "^30.5.2",
-    "rimraf": "^6.0.1",
+    "rimraf": "^6.1.5",
     "typescript": "~5.8.3"
   }
 }
