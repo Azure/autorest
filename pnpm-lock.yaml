@@ -217,8 +217,8 @@ importers:
         specifier: ~5.8.3
         version: 5.8.3
       vscode-jsonrpc:
-        specifier: ^3.5.0
-        version: 3.6.2
+        specifier: ^10.0.2
+        version: 10.0.2
       webpack:
         specifier: ~5.113.0
         version: 5.113.0(webpack-cli@7.3.3)
@@ -737,8 +737,8 @@ importers:
         specifier: ^4.3.0
         version: 4.3.2
       vscode-jsonrpc:
-        specifier: ^3.5.0
-        version: 3.6.2
+        specifier: ^10.0.2
+        version: 10.0.2
     devDependencies:
       '@types/js-yaml':
         specifier: ~4.0.0
@@ -3867,10 +3867,6 @@ packages:
   vscode-jsonrpc@10.0.2:
     resolution: {integrity: sha512-U6K7wa1t8jTZf7eoHJLKSNdHE0oi9r/+/4TSXWPSLQ2FSQVMYLR5TvzQHrYjwW/lLjq0eTm+pi8vWz4jSV7o4w==}
     engines: {node: '>=14.17.0'}
-
-  vscode-jsonrpc@3.6.2:
-    resolution: {integrity: sha512-T24Jb5V48e4VgYliUXMnZ379ItbrXgOimweKaJshD84z+8q7ZOZjJan0MeDe+Ugb+uqERDVV8SBmemaGMSMugA==}
-    engines: {node: '>=4.0.0 || >=6.0.0'}
 
   vscode-languageserver-protocol@3.18.7:
     resolution: {integrity: sha512-5oItSZDTTehe0zXzwJCFUMso6RfUb2FWVTFfQxAesV3nTbkY1hjW3O6q8872M9TACEXFcALaU5xU37sGudYI8g==}
@@ -7005,8 +7001,6 @@ snapshots:
   validate-npm-package-name@8.0.0: {}
 
   vscode-jsonrpc@10.0.2: {}
-
-  vscode-jsonrpc@3.6.2: {}
 
   vscode-languageserver-protocol@3.18.7:
     dependencies:

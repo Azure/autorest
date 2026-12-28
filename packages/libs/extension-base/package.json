@@ -36,7 +36,7 @@
   },
   "dependencies": {
     "js-yaml": "^4.3.0",
-    "vscode-jsonrpc": "^3.5.0",
+    "vscode-jsonrpc": "^10.0.2",
     "@azure-tools/codegen": "workspace:~"
   }
 }
