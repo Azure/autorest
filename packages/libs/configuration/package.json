@@ -45,6 +45,6 @@
     "@azure-tools/yaml": "workspace:~",
     "commonmark": "^0.31.2",
     "lodash": "^4.18.1",
-    "untildify": "^4.0.0"
+    "untildify": "^6.0.0"
   }
 }
