@@ -21,6 +21,12 @@ importers:
       '@chronus/github':
         specifier: ^1.2.1
         version: 1.2.1
+      '@swc/core':
+        specifier: ^1.16.32
+        version: 1.16.32
+      '@swc/jest':
+        specifier: ^0.2.39
+        version: 0.2.39(@swc/core@1.16.32)
       oxlint:
         specifier: 1.98.0
         version: 1.98.0(oxlint-tsgolint@7.0.2009)
@@ -77,7 +83,7 @@ importers:
         version: 14.0.0(webpack@5.113.0)
       jest:
         specifier: ^30.5.2
-        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
       prettier:
         specifier: ~3.10.3
         version: 3.10.3
@@ -93,12 +99,9 @@ importers:
       source-map-support:
         specifier: ^0.5.19
         version: 0.5.21
-      ts-jest:
-        specifier: ^29.4.15
-        version: 29.4.15(@babel/core@7.29.7)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.7))(jest-util@30.5.1)(jest@30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2)))(typescript@7.1.2)
       ts-loader:
-        specifier: ~9.6.2
-        version: 9.6.2(typescript@7.1.2)(webpack@5.113.0)
+        specifier: ~10.0.1
+        version: 10.0.1(typescript@7.1.2)(webpack@5.113.0)
       typescript:
         specifier: ~7.1.2
         version: 7.1.2
@@ -107,7 +110,7 @@ importers:
         version: 4.0.0
       webpack:
         specifier: ~5.113.0
-        version: 5.113.0(webpack-cli@7.3.3)
+        version: 5.113.0(@swc/core@1.16.32)(webpack-cli@7.3.3)
       webpack-cli:
         specifier: ~7.3.3
         version: 7.3.3(js-yaml@4.3.2)(json5@2.2.3)(webpack@5.113.0)
@@ -191,7 +194,7 @@ importers:
         version: 14.0.0(webpack@5.113.0)
       jest:
         specifier: ^30.5.2
-        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
       lodash:
         specifier: ^4.18.1
         version: 4.18.1
@@ -207,12 +210,9 @@ importers:
       source-map-support:
         specifier: ^0.5.19
         version: 0.5.21
-      ts-jest:
-        specifier: ^29.4.15
-        version: 29.4.15(@babel/core@7.29.7)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.7))(jest-util@30.5.1)(jest@30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2)))(typescript@7.1.2)
       ts-loader:
-        specifier: ~9.6.2
-        version: 9.6.2(typescript@7.1.2)(webpack@5.113.0)
+        specifier: ~10.0.1
+        version: 10.0.1(typescript@7.1.2)(webpack@5.113.0)
       typescript:
         specifier: ~7.1.2
         version: 7.1.2
@@ -221,7 +221,7 @@ importers:
         version: 3.6.2
       webpack:
         specifier: ~5.113.0
-        version: 5.113.0(webpack-cli@7.3.3)
+        version: 5.113.0(@swc/core@1.16.32)(webpack-cli@7.3.3)
       webpack-cli:
         specifier: ~7.3.3
         version: 7.3.3(js-yaml@4.3.2)(json5@2.2.3)(webpack@5.113.0)
@@ -257,7 +257,7 @@ importers:
         version: 22.15.35
       jest:
         specifier: ^30.5.2
-        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
       lodash:
         specifier: ^4.18.1
         version: 4.18.1
@@ -273,18 +273,15 @@ importers:
       source-map-support:
         specifier: ^0.5.19
         version: 0.5.21
-      ts-jest:
-        specifier: ^29.4.15
-        version: 29.4.15(@babel/core@7.29.7)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.7))(jest-util@30.5.1)(jest@30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2)))(typescript@7.1.2)
       ts-loader:
-        specifier: ~9.6.2
-        version: 9.6.2(typescript@7.1.2)(webpack@5.113.0)
+        specifier: ~10.0.1
+        version: 10.0.1(typescript@7.1.2)(webpack@5.113.0)
       typescript:
         specifier: ~7.1.2
         version: 7.1.2
       webpack:
         specifier: ~5.113.0
-        version: 5.113.0(webpack-cli@7.3.3)
+        version: 5.113.0(@swc/core@1.16.32)(webpack-cli@7.3.3)
       webpack-cli:
         specifier: ~7.3.3
         version: 7.3.3(js-yaml@4.3.2)(json5@2.2.3)(webpack@5.113.0)
@@ -389,17 +386,17 @@ importers:
         specifier: ^6.1.5
         version: 6.1.5
       ts-loader:
-        specifier: ~9.6.2
-        version: 9.6.2(typescript@7.1.2)(webpack@5.113.0)
-      ts-node:
-        specifier: ^10.9.1
-        version: 10.9.2(@types/node@22.15.35)(typescript@7.1.2)
+        specifier: ~10.0.1
+        version: 10.0.1(typescript@7.1.2)(webpack@5.113.0)
+      tsx:
+        specifier: ^4.23.17
+        version: 4.23.17
       typescript:
         specifier: ~7.1.2
         version: 7.1.2
       webpack:
         specifier: ~5.113.0
-        version: 5.113.0(webpack-cli@7.3.3)
+        version: 5.113.0(@swc/core@1.16.32)(webpack-cli@7.3.3)
       webpack-cli:
         specifier: ~7.3.3
         version: 7.3.3(js-yaml@4.3.2)(json5@2.2.3)(webpack@5.113.0)
@@ -432,16 +429,13 @@ importers:
         version: 7.8.0
       jest:
         specifier: ^30.5.2
-        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
       rimraf:
         specifier: ^6.1.5
         version: 6.1.5
       source-map-support:
         specifier: ^0.5.19
         version: 0.5.21
-      ts-jest:
-        specifier: ^29.4.15
-        version: 29.4.15(@babel/core@7.29.7)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.7))(jest-util@30.5.1)(jest@30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2)))(typescript@7.1.2)
       typescript:
         specifier: ~7.1.2
         version: 7.1.2
@@ -475,7 +469,7 @@ importers:
         version: 7.1.2
       typescript-json-schema:
         specifier: ~0.68.0
-        version: 0.68.0
+        version: 0.68.0(@swc/core@1.16.32)
 
   packages/libs/common:
     dependencies:
@@ -509,7 +503,7 @@ importers:
         version: 22.15.35
       jest:
         specifier: ^30.5.2
-        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
       rimraf:
         specifier: ^6.1.5
         version: 6.1.5
@@ -567,13 +561,10 @@ importers:
         version: 22.15.35
       jest:
         specifier: ^30.5.2
-        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
       rimraf:
         specifier: ^6.1.5
         version: 6.1.5
-      ts-jest:
-        specifier: ^29.4.15
-        version: 29.4.15(@babel/core@7.29.7)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.7))(jest-util@30.5.1)(jest@30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2)))(typescript@7.1.2)
       typescript:
         specifier: ~7.1.2
         version: 7.1.2
@@ -619,13 +610,10 @@ importers:
         version: 22.15.35
       jest:
         specifier: ^30.5.2
-        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
       rimraf:
         specifier: ^6.1.5
         version: 6.1.5
-      ts-jest:
-        specifier: ^29.4.15
-        version: 29.4.15(@babel/core@7.29.7)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.7))(jest-util@30.5.1)(jest@30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2)))(typescript@7.1.2)
       typescript:
         specifier: ~7.1.2
         version: 7.1.2
@@ -662,7 +650,7 @@ importers:
         version: 22.15.35
       jest:
         specifier: ^30.5.2
-        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
       rimraf:
         specifier: ^6.1.5
         version: 6.1.5
@@ -717,7 +705,7 @@ importers:
         version: 7.0.0
       jest:
         specifier: ^30.5.2
-        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
       mkdirp:
         specifier: ~3.0.1
         version: 3.0.1
@@ -763,7 +751,7 @@ importers:
         version: 22.15.35
       jest:
         specifier: ^30.5.2
-        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
       rimraf:
         specifier: ^6.1.5
         version: 6.1.5
@@ -781,7 +769,7 @@ importers:
         version: 22.15.35
       jest:
         specifier: ^30.5.2
-        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
       rimraf:
         specifier: ^6.1.5
         version: 6.1.5
@@ -815,16 +803,13 @@ importers:
         version: 22.15.35
       jest:
         specifier: ^30.5.2
-        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
       rimraf:
         specifier: ^6.1.5
         version: 6.1.5
       source-map-support:
         specifier: ^0.5.19
         version: 0.5.21
-      ts-jest:
-        specifier: ^29.4.15
-        version: 29.4.15(@babel/core@7.29.7)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.7))(jest-util@30.5.1)(jest@30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2)))(typescript@7.1.2)
       typescript:
         specifier: ~7.1.2
         version: 7.1.2
@@ -846,7 +831,7 @@ importers:
         version: 22.15.35
       jest:
         specifier: ^30.5.2
-        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
       rimraf:
         specifier: ^6.1.5
         version: 6.1.5
@@ -880,7 +865,7 @@ importers:
         version: 7.8.0
       jest:
         specifier: ^30.5.2
-        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
       rimraf:
         specifier: ^6.1.5
         version: 6.1.5
@@ -917,7 +902,7 @@ importers:
         version: 22.15.35
       jest:
         specifier: ^30.5.2
-        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
       rimraf:
         specifier: ^6.1.5
         version: 6.1.5
@@ -966,7 +951,7 @@ importers:
         version: 29.7.0
       jest:
         specifier: ^30.5.2
-        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+        version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
       jest-snapshot:
         specifier: ~30.5.2
         version: 30.5.2
@@ -1268,6 +1253,162 @@ packages:
     resolution: {integrity: sha512-Xc3VhU02wqZ1HvHRJUwL09HkZSTvidqY5Ya0NXBSYOxAp+Ln9dcJr9fySI+CkONzP3PekQo9WdzCv0PGER/mOA==}
     engines: {node: '>=14.17.0'}
 
+  '@esbuild/aix-ppc64@0.28.2':
+    resolution: {integrity: sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ==}
+    engines: {node: '>=18'}
+    cpu: [ppc64]
+    os: [aix]
+
+  '@esbuild/android-arm64@0.28.2':
+    resolution: {integrity: sha512-5YfKeeI8qWfBZIX+u2xZC3Zlb3Os/gLS2sbEKM+I4ZOcsWmHS2WLysCcQZDAFRslDUU5Oiq44gf6PYN1vGwG5A==}
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [android]
+
+  '@esbuild/android-arm@0.28.2':
+    resolution: {integrity: sha512-kXXoiPVVGQcnIYGOeaovwOURpniDBpSq4A03qkQ+BMQqtGG6HYap3xne9C1O1yo4TR3qxlCX5IqqmX6fFo2Lqg==}
+    engines: {node: '>=18'}
+    cpu: [arm]
+    os: [android]
+
+  '@esbuild/android-x64@0.28.2':
+    resolution: {integrity: sha512-O387ite7SzUyCcy3JQX4P4bLtEA7bLLkx+esve5JHnyYfNTxcVpXZo9jhdB0lTKN44gztELTdU7nS8Nr16Fs1Q==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [android]
+
+  '@esbuild/darwin-arm64@0.28.2':
+    resolution: {integrity: sha512-n4KqkOQrraxHJcgjM1RvwbigfQKIKJVpM7xp+KsxiyUSrRdIXnt73VhrPAx0fV44hgfmIVKjxMN9J1t5jySVkw==}
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@esbuild/darwin-x64@0.28.2':
+    resolution: {integrity: sha512-uq6suIWYP37qzGddBKPw5QEQPi6HiLGsO7UmkpfyaYNQ3D+rN6w6WfwH+nuqcGXWvawGwxOEroO4YGnFh95azw==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [darwin]
+
+  '@esbuild/freebsd-arm64@0.28.2':
+    resolution: {integrity: sha512-n+I0BTSRIoy+d6RPKnEVwql5UwBJolytvY4mAOIEJorKlqgPII8ix6slVVrfZ5Tnj7glIZvloylbB/EJPMWEXw==}
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [freebsd]
+
+  '@esbuild/freebsd-x64@0.28.2':
+    resolution: {integrity: sha512-78XJTJkvPs0kz2w61301PJjXl4g7q3JqiYMZ/M/yVI73EHBrCRTgkhu9oqG7vPqq+a/yadEW8aD+agKlk5xrmg==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [freebsd]
+
+  '@esbuild/linux-arm64@0.28.2':
+    resolution: {integrity: sha512-pW4AC0P3it8c7do9MVM4p51FzHzdM/TZrerurgRcHJ2WTa1VQ1CIq18xncfpBJw4ojkiZZrKW2yIBWBP92j6Ug==}
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [linux]
+
+  '@esbuild/linux-arm@0.28.2':
+    resolution: {integrity: sha512-XlDnu2q5yoqems+xay6wSAcg9DDD7K9RLKZEBOMZm3ckNpJBvOX20tSfby8KfrrhINDyv9V2YVZKY/SpoGJI8w==}
+    engines: {node: '>=18'}
+    cpu: [arm]
+    os: [linux]
+
+  '@esbuild/linux-ia32@0.28.2':
+    resolution: {integrity: sha512-CYbnj78HsIeA+DhgUKgFCfvNsTHFhMMrinUrMZpDXJXKN8T3XViTZ/+wtHeVxEWY8ewSzTFN+nRmSwO2tZaLUQ==}
+    engines: {node: '>=18'}
+    cpu: [ia32]
+    os: [linux]
+
+  '@esbuild/linux-loong64@0.28.2':
+    resolution: {integrity: sha512-buwkd8nsph4R+ajRvw0qM5Hja/TXQow3ptzWO2EbG/cqcIkHloRrdlBtQlshyYGTNFvfkfJ5tpPLVkY4DtsPfQ==}
+    engines: {node: '>=18'}
+    cpu: [loong64]
+    os: [linux]
+
+  '@esbuild/linux-mips64el@0.28.2':
+    resolution: {integrity: sha512-ZVykbDyk7519VwiNb9Lcj9m8XM6v5V9uKPvrEMkkEedVewf+0itkhahp4HDpgERXhwLRpWFypsGbG/J8s0QjJA==}
+    engines: {node: '>=18'}
+    cpu: [mips64el]
+    os: [linux]
+
+  '@esbuild/linux-ppc64@0.28.2':
+    resolution: {integrity: sha512-CAXl+Dtd9UUuJd8pKKdwh6MLm3MUMiqMPmhZ3tTSXPqfyQ3vDl6R5hZdZ/kYojK4ofXtdfSv1tFq8XzWx3heNQ==}
+    engines: {node: '>=18'}
+    cpu: [ppc64]
+    os: [linux]
+
+  '@esbuild/linux-riscv64@0.28.2':
+    resolution: {integrity: sha512-GeXCej4IQtU1B+QlDV8W/RRvbzI3O/Stss+/bCXv4lZls5WGRtu2a+3JkA3i4qIUlMXpcHebWpF8AkJhATowuA==}
+    engines: {node: '>=18'}
+    cpu: [riscv64]
+    os: [linux]
+
+  '@esbuild/linux-s390x@0.28.2':
+    resolution: {integrity: sha512-3H1weTYZPxt/WOhByszQZybS9w5lKzUn1FDMsgEChbHWQwHYQQRfBxgCcZvPhjHfKyJjIievvMmEUawJrdY9Dg==}
+    engines: {node: '>=18'}
+    cpu: [s390x]
+    os: [linux]
+
+  '@esbuild/linux-x64@0.28.2':
+    resolution: {integrity: sha512-4xTZr1FUmSoQW4XIWmit3tzQrUTZM+N3P0XV8xROKYF50XfI7xeO90+1bZvNwxIufQ9hDQVRJH5YhgPVF8A/HQ==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [linux]
+
+  '@esbuild/netbsd-arm64@0.28.2':
+    resolution: {integrity: sha512-sSATRjPeDBg3pdgHoQfoYBob11Kk1FGa9lui5RIHZCoCkJa9QKlvl3/vKz2usCmYYjs7ymJR/2Nnsqe+Hjt5nw==}
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [netbsd]
+
+  '@esbuild/netbsd-x64@0.28.2':
+    resolution: {integrity: sha512-lqnzCV+mM0gIADaKihiCg6ifgfU2L3h5E33rNQBN1Y4MaVGnzryzmvvf7UHxprpQdE8hpqLolJ9Rl+SkIRDpyw==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [netbsd]
+
+  '@esbuild/openbsd-arm64@0.28.2':
+    resolution: {integrity: sha512-AL2qJILH7lNjrDmCQDvdxMfAUIv8KMNZOvrwAQ8i8//ntL9FflhOyMJ8OZSMBb8/AWXe3/5v5S20y3zCoZWKoQ==}
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [openbsd]
+
+  '@esbuild/openbsd-x64@0.28.2':
+    resolution: {integrity: sha512-QtiuPytchRyC4rwUKhexJdQKvDuZ6hWloi3igqPQNUJCS1/v9EiO3UTOXR6A3FoMo4fnAKbWJdqaIwhOzh8qEw==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [openbsd]
+
+  '@esbuild/openharmony-arm64@0.28.2':
+    resolution: {integrity: sha512-WkhYDmpTjLvGlScA1rwjRUmhl4k8oXR3cIbtqWmELgU/dFeHHlEllxDvdWcNJV9rbzCexB5vz8gtNewWLgCT7Q==}
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [openharmony]
+
+  '@esbuild/sunos-x64@0.28.2':
+    resolution: {integrity: sha512-GPMSkTOtMnv2U2F8gxe4Io6qmVs+YKyp832Etqqxr0hFngmXQ3rzwytelm3GIn7T4VviRUlf3sOgBOiTdvaf7g==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [sunos]
+
+  '@esbuild/win32-arm64@0.28.2':
+    resolution: {integrity: sha512-PIhhEkE9uPBleRBrQEJpUn7MBnibZzbGzYWPmY3x+YoVg/95zbjB4CxPPOQ8l5tYYM4mMaCthF8/1DIfBQQyWQ==}
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [win32]
+
+  '@esbuild/win32-ia32@0.28.2':
+    resolution: {integrity: sha512-YmJbfTlvU7Sdn9BB+4PRES4oB6pxgS37MAONj+hBr/cpXS1aBPKXxNnDbu+QCWPj0o9dgyxeq79g6c5P8KeuYA==}
+    engines: {node: '>=18'}
+    cpu: [ia32]
+    os: [win32]
+
+  '@esbuild/win32-x64@0.28.2':
+    resolution: {integrity: sha512-5ebpxr3nWMzrL/rnUI755Jkuee0bHL/Gq0WTF9lvcpv73wAp5eu8MfBUgWK9bhWvZjj7yX8etf/8tI8Ney695g==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [win32]
+
   '@inquirer/ansi@2.1.2':
     resolution: {integrity: sha512-gs91nc/KlpNAEWKdSrxZ+Sqwv/IxWMXvGkORdr0gmAz1eDre1o9Y7RCusRMS78TvUyNGiy+nPjQpIsMk2FDZfg==}
     engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
@@ -1353,6 +1494,10 @@ packages:
     peerDependenciesMeta:
       node-notifier:
         optional: true
+
+  '@jest/create-cache-key-function@30.5.1':
+    resolution: {integrity: sha512-5qkif//qhlbt54255O/M2JtUZNlnefOzE12bi7FlApOIYO4pqrZcAwhNCfP4jOGFubez8uoLgY9czWFjYY57ow==}
+    engines: {node: ^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0}
 
   '@jest/diff-sequences@30.5.0':
     resolution: {integrity: sha512-OsqBjHXCn8cadasoAZBP6nWYvMsRhpMzGXTpxJ5aO04NlbdhIz+FVe3q49l0AwVhsz/cEmIpBes6gAFl1/dWQg==}
@@ -1891,6 +2036,105 @@ packages:
 
   '@sinonjs/fake-timers@15.5.0':
     resolution: {integrity: sha512-i7HpIYIsUmdSTQbtBjs2b3VqMgDsVDWfzVPV3MuUrXVqJNZmzFB8YJeM9SPms2bGg5zg7HvKH31sPS1WoLLRFg==}
+
+  '@swc/core-darwin-arm64@1.16.32':
+    resolution: {integrity: sha512-9KXC4ynhUASF2ZNGiALlGm52bcpSc/Fi9AVBdCDE75gHkxnE2n7pJkzLJ9MQb7AX3tNhobUtirfw93/lQOQtYA==}
+    engines: {node: '>=10'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@swc/core-darwin-x64@1.16.32':
+    resolution: {integrity: sha512-6VfUZ73LZpih0ZhmOXeJ2tK4DPqkbzOI/beOY7s2r3btbwuWF21+186jrsg5X/CPKCWpzH0DGKUOLQwZX4Ec3w==}
+    engines: {node: '>=10'}
+    cpu: [x64]
+    os: [darwin]
+
+  '@swc/core-linux-arm-gnueabihf@1.16.32':
+    resolution: {integrity: sha512-jbq0yBTS0LI34VHdJgjl71/AvR8H5ge5AnDBZnR1Bs4U9MH+e8wwdnJK7oGiURaTa5yw75q6NUuNBJfNN8bWlQ==}
+    engines: {node: '>=10'}
+    cpu: [arm]
+    os: [linux]
+
+  '@swc/core-linux-arm64-gnu@1.16.32':
+    resolution: {integrity: sha512-cNOxIINqjw1alRGiWOXZr9RKXOGJWuqI3z+lsDXGujyb+rA7uyN3/y1rQnymTXiJg0Vnn7nHlmqLWaaBG8psFA==}
+    engines: {node: '>=10'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@swc/core-linux-arm64-musl@1.16.32':
+    resolution: {integrity: sha512-R6rKySbblW1WO7LLlTFrMloCoS6A0OULhWMYBJO828vxN8wNp8cO5zp/fWLhfmqXp3dWN6WNn59XIo4vDW2ZiQ==}
+    engines: {node: '>=10'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@swc/core-linux-ppc64-gnu@1.16.32':
+    resolution: {integrity: sha512-jb4lVb550nc2UJNF8m9IY5I7jXEywcz29gkd8Q9Y6njOCBM2YuHmO0iT8L6Y6tgJU9IDDOrJVLZI7r/40VZJAA==}
+    engines: {node: '>=10'}
+    cpu: [ppc64]
+    os: [linux]
+    libc: [glibc]
+
+  '@swc/core-linux-s390x-gnu@1.16.32':
+    resolution: {integrity: sha512-2QRP2x6pvj5vsuPKbUJSAr3q5dK5KyZRijktqPsRBvyeQ0Cs+1hpZV5HKujE8v/4arjusUaSv3IKJkGjj0SS1A==}
+    engines: {node: '>=10'}
+    cpu: [s390x]
+    os: [linux]
+    libc: [glibc]
+
+  '@swc/core-linux-x64-gnu@1.16.32':
+    resolution: {integrity: sha512-phAKjJ/nII379zPLQA1fDSga/X6XmzdmRGijDquVyQSxA8l59Q28T8gT16TSWrubv1MycybN66tJ8llNBQQyMg==}
+    engines: {node: '>=10'}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@swc/core-linux-x64-musl@1.16.32':
+    resolution: {integrity: sha512-VOJRYrH5oJ6wJb+KPaHUvrAfhCxVTMnylcgZJdANiHmrsh7aEHYA8vp0mFrzkrwV2MB1qmsgl/pofTjyc6AqUA==}
+    engines: {node: '>=10'}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@swc/core-win32-arm64-msvc@1.16.32':
+    resolution: {integrity: sha512-2Y2Y5Id0GrJTch/BywfrHMwDkXFaXEav4+EqyYRjHdO92xrCGGTO7kE8oRFIgshvMFtGNidUKJ7OTGDRHL1LTg==}
+    engines: {node: '>=10'}
+    cpu: [arm64]
+    os: [win32]
+
+  '@swc/core-win32-ia32-msvc@1.16.32':
+    resolution: {integrity: sha512-2IN98hhLetfvZ89RPH4d00s3tLaHX0K4JNuHbNTqUkq+CSfcEp9jAv3mdta9NEc8LLGWvvrPICqw3u2D2/1gRA==}
+    engines: {node: '>=10'}
+    cpu: [ia32]
+    os: [win32]
+
+  '@swc/core-win32-x64-msvc@1.16.32':
+    resolution: {integrity: sha512-H0oILS87w3DRoLkY4GoqnFtzH8HccorohYQWIl3+fhX1KD6cnzlPxetrmvev5aQuMrNjDo/SjybZ1NJTqIRIjQ==}
+    engines: {node: '>=10'}
+    cpu: [x64]
+    os: [win32]
+
+  '@swc/core@1.16.32':
+    resolution: {integrity: sha512-9Uv5eN+g/uyEm6wTfjUoXy4a52eXzrNmPPIxxYtw4/HykOj1muMrL9J786NTbIsoJtwrgUklC0HyI1hGF/OOyQ==}
+    engines: {node: '>=10'}
+    peerDependencies:
+      '@swc/helpers': '>=0.5.17'
+    peerDependenciesMeta:
+      '@swc/helpers':
+        optional: true
+
+  '@swc/counter@0.1.3':
+    resolution: {integrity: sha512-e2BR4lsJkkRlKZ/qCHPw9ZaSxc0MVUd7gtbtaB7aMvHeJVYe8sOB8DBZkP2DtISHGSku9sCK6T6cnY0CtXrOCQ==}
+
+  '@swc/jest@0.2.39':
+    resolution: {integrity: sha512-eyokjOwYd0Q8RnMHri+8/FS1HIrIUKK/sRrFp8c1dThUOfNeCWbLmBP1P5VsKdvmkd25JaH+OKYwEYiAYg9YAA==}
+    engines: {npm: '>= 7.0.0'}
+    peerDependencies:
+      '@swc/core': '*'
+
+  '@swc/types@0.1.28':
+    resolution: {integrity: sha512-V6Mnml8v09QALx6K0elJ7o9K/MkVDtW3t6L+7Ou/JcWtb3xwId2AH4FeOceySd2JaO87IMw4+6vSZxLm34LPbw==}
 
   '@tootallnate/once@2.0.1':
     resolution: {integrity: sha512-HqmEUIGRJ5fSXchkVgR5F7qn48bDBzv0kWj/Kfu5e6uci4UlEeng4331LnBkWffb++Ei3FOVLxo8JJWMFBDMeQ==}
@@ -2541,10 +2785,6 @@ packages:
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
-  bs-logger@0.2.6:
-    resolution: {integrity: sha512-pd8DCoxmbgc7hyPKOvxtqNcjYoOsABPQdcCUjGp3d42VR2CX1ORhk2A87oqqu5R1kk+76nsxZupkmyd+MVtCog==}
-    engines: {node: '>= 6'}
-
   bser@2.1.1:
     resolution: {integrity: sha512-gQxTNE/GAfIIrmHLUE3oJyp5FO6HRBfhjnw4/wMmA63ZGDJnWBmgY/lyQBpnDUkGmAhbSe39tx2d/iTOAfglwQ==}
 
@@ -2765,6 +3005,11 @@ packages:
   es-module-lexer@2.1.0:
     resolution: {integrity: sha512-n27zTYMjYu1aj4MjCWzSP7G9r75utsaoc8m61weK+W8JMBGGQybd43GstCXZ3WNmSFtGT9wi59qQTW6mhTR5LQ==}
 
+  esbuild@0.28.2:
+    resolution: {integrity: sha512-HKVLS8dvII+xoKW9kmqxbRKrnWEXfJJr/FZhhJmiqIB0e053QNYFqOBouTMO/k5sID4MvCiUCvv8b9M4h32wIA==}
+    engines: {node: '>=18'}
+    hasBin: true
+
   escalade@3.2.0:
     resolution: {integrity: sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8zTlipgECz3JesAiiOKotd8JU6otB3PACgG6xkJUyVhboMS+bje/jA==}
     engines: {node: '>=6'}
@@ -2863,6 +3108,11 @@ packages:
     resolution: {integrity: sha512-yhlQgA6mnOJUKOsRUFsgJdQCvkKhcz8tlZG5HBQfReYZy46OwLcY+Zia0mtdHsOo9y/hP+CxMN0TU9QxoOtG4g==}
     engines: {node: '>=6 <7 || >=8'}
 
+  fsevents@2.3.3:
+    resolution: {integrity: sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==}
+    engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
+    os: [darwin]
+
   ftp@0.3.10:
     resolution: {integrity: sha512-faFVML1aBx2UoDStmLwv2Wptt4vw5x03xxX172nhA5Y5HBshW5JweqQ2W4xL4dezQTG8inJsuYcpPHHU3X5OTQ==}
     engines: {node: '>=0.8.0'}
@@ -2924,11 +3174,6 @@ packages:
 
   graceful-fs@4.2.12:
     resolution: {integrity: sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==}
-
-  handlebars@4.7.10:
-    resolution: {integrity: sha512-P5VJMVM7qgBn6vjXMw8WG9uVI+ncf2pi72j4de4yz5ZULLj2RGqLYaKOYGsgyrViQ0tePOVlN1tDCCXXtFqXKg==}
-    engines: {node: '>=0.4.7'}
-    hasBin: true
 
   has-flag@4.0.0:
     resolution: {integrity: sha512-EykJT/Q1KjTWctppgIAgfSO0tKVuZUjhgMr17kqTumMl6Afv3EISleU7qZUzoXDFTAHTDC4NOoG/ZxU3EvlMPQ==}
@@ -3230,6 +3475,9 @@ packages:
     engines: {node: '>=6'}
     hasBin: true
 
+  jsonc-parser@3.3.1:
+    resolution: {integrity: sha512-HUgH65KyejrUFPvHFPbqOY0rsFip3Bo5wb4ngvdi1EpCYWUQDC5V+Y7mZws+DLkr4M//zQJoanu1SP+87Dv1oQ==}
+
   jsonfile@4.0.0:
     resolution: {integrity: sha512-m6F1R3z8jjlf2imQHS2Qez5sjKWQzbuuhuJ/FKYFRZvPE3PuHcSMVZzfsLhGVOkfd20obL5SWEBew5ShlquNxg==}
 
@@ -3263,9 +3511,6 @@ packages:
   locate-path@5.0.0:
     resolution: {integrity: sha512-t7hw9pI+WvuwNJXwk5zVHpyhIqzg2qTlklJOf0mVxGSbe3Fp2VieZcduNYjaLDoy6p9uGpQEGWG87WpMKlNq8g==}
     engines: {node: '>=8'}
-
-  lodash.memoize@4.1.2:
-    resolution: {integrity: sha512-t7j+NzmgnQzTAYXcsHYLgimltOV1MXHtlOWf6GjL9Kj8GK5FInw5JotxvbOs+IvV1/Dzo04/fCGfLVs7aXb4Ag==}
 
   lodash.sortby@4.7.0:
     resolution: {integrity: sha512-HDWXG8isMntAyRF5vZ7xKuEvOhT4AhlRt/3czTSjvGUxjYCBVRQY48ViDHyfYz9VIoBkW4TMGQNapx+l3RUwdA==}
@@ -3418,9 +3663,6 @@ packages:
 
   natural-compare@1.4.0:
     resolution: {integrity: sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==}
-
-  neo-async@2.6.2:
-    resolution: {integrity: sha512-Yd3UES5mWCSqR+qNT93S3UoYUkqAZ9lLg8a7g9rimsWmYGK8cVToA4/sF3RrshdyV3sAGMXVUmpMYOw+dLpOuw==}
 
   node-addon-api@7.1.1:
     resolution: {integrity: sha512-5m3bsyrjFWE1xf7nz7YXdN4udnVtXK6/Yfgn5qnahL6bCkf2yKt4k3nuTKAtT4r3IG8JNR2ncsIMdZuAzJjHQQ==}
@@ -3714,8 +3956,8 @@ packages:
     resolution: {integrity: sha512-UjgapumWlbMhkBgzT7Ykc5YXUT46F0iKu8SGXq0bcwP5dz/h0Plj6enJqjz1Zbq2l5WaqYnrVbwWOWMyF3F47g==}
     engines: {node: '>=0.10.0'}
 
-  source-map@0.7.6:
-    resolution: {integrity: sha512-i5uvt8C3ikiWeNZSVZNWcfZPItFQOsYTUAOkcUPGd8DqDy1uOUikjt5dG+uRlwyvR108Fb9DOd4GvXfT0N2/uQ==}
+  source-map@0.8.0:
+    resolution: {integrity: sha512-d8EqvL+k/SOXCreS/SUzg2ciyHqBBLcN/yuRjFsbvVhHTE2pgei7oAhmPM7kWFbkX6OSMQfUq4KbkF3au9lhYQ==}
     engines: {node: '>= 12'}
 
   source-map@0.8.0-beta.0:
@@ -3838,39 +4080,12 @@ packages:
   tr46@1.0.1:
     resolution: {integrity: sha512-dTpowEjclQ7Kgx5SdBkqRzVhERQXov8/l9Ft9dVM9fmg0W0KQSVaXX9T4i6twCPNtYiZM53lpSSUAwJbFPOHxA==}
 
-  ts-jest@29.4.15:
-    resolution: {integrity: sha512-s2qmEUYFRqbjz1wv0EmccNPVOb45HOFpFuhzQJLKShYVisuTbCFPIIAIV2EuK5rIxb4BejLDbH7dnBZfYjybUQ==}
-    engines: {node: ^14.15.0 || ^16.10.0 || ^18.0.0 || >=20.0.0}
-    hasBin: true
-    peerDependencies:
-      '@babel/core': '>=7.0.0-beta.0 <9'
-      '@jest/transform': ^29.0.0 || ^30.0.0
-      '@jest/types': ^29.0.0 || ^30.0.0
-      babel-jest: ^29.0.0 || ^30.0.0
-      esbuild: '*'
-      jest: ^29.0.0 || ^30.0.0
-      jest-util: ^29.0.0 || ^30.0.0
-      typescript: '>=4.3 <7'
-    peerDependenciesMeta:
-      '@babel/core':
-        optional: true
-      '@jest/transform':
-        optional: true
-      '@jest/types':
-        optional: true
-      babel-jest:
-        optional: true
-      esbuild:
-        optional: true
-      jest-util:
-        optional: true
-
-  ts-loader@9.6.2:
-    resolution: {integrity: sha512-R4iuczmtgxvtuI556s+hTZ6/7Ee03VCAk/l/M8LY1OAsUgB7YydsCxkgq9D9pKRaD7GJqUi2u8fp9zZP/ufjKA==}
-    engines: {node: '>=12.0.0'}
+  ts-loader@10.0.1:
+    resolution: {integrity: sha512-AnHEDOAE/bSUDAzfgSC9N430J27Zp0EQy2mn/3TPhzWKhmMn+RJrkvzJMLKTi0MtPFEU8QavvBxsdX+WPh4eHQ==}
+    engines: {node: '>=22.12.0'}
     peerDependencies:
       loader-utils: '*'
-      typescript: '*'
+      typescript: '>=7.1.2 || >=7.2.0-0'
       webpack: ^4.0.0 || ^5.0.0
     peerDependenciesMeta:
       loader-utils:
@@ -3896,6 +4111,11 @@ packages:
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
 
+  tsx@4.23.17:
+    resolution: {integrity: sha512-faOh522HpBkBeqFaKEQfMjSXxikQ/VT5e61M37lAh9aUdyApbjDhN1Ccw/Tq7U+R1nP2w+G32mtDGx0MNR54VA==}
+    engines: {node: '>=18.0.0'}
+    hasBin: true
+
   type-detect@4.0.8:
     resolution: {integrity: sha512-0fr/mIH1dlO+x7TlcMy+bIDqKPsw/70tVyeHW787goQjhmqaZe10uwLujubK9q9Lg6Fiho1KUKDYz0Z7k7g5/g==}
     engines: {node: '>=4'}
@@ -3903,10 +4123,6 @@ packages:
   type-fest@0.21.3:
     resolution: {integrity: sha512-t0rzBq87m3fVcduHDUFhKmyyX+9eo6WQjZvf51Ea/M0Q7+T374Jp1aUiyUl0GKxp8M/OETVHSDvmkyPgvX+X2w==}
     engines: {node: '>=10'}
-
-  type-fest@4.41.0:
-    resolution: {integrity: sha512-TeTSQ6H5YHvpqVwBRcnLDCBnDOHWYu7IvGbHT6N8AOymcr9PJGjc1GTtiWZTYg0NCgYwvnYWEkVChQAr9bjfwA==}
-    engines: {node: '>=16'}
 
   type-fest@5.10.0:
     resolution: {integrity: sha512-NoSdpq/WEiAg5sjmBkmV/hfxv6HJH4NqPNrqjtSO5CwRmpsDfaf4begxW34KdJykH/l1yHtwBWQkCRdoXO8mPA==}
@@ -3924,11 +4140,6 @@ packages:
   typescript@7.1.2:
     resolution: {integrity: sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==}
     engines: {node: '>=16.20.0'}
-    hasBin: true
-
-  uglify-js@3.19.3:
-    resolution: {integrity: sha512-v3Xu+yuwBXisp6QYTcH4UbH+xYJXqnq2m/LtQVWKWzYc1iehYnLixoQDN9FH6/j9/oybfd6W9Ghwkl8+UMKTKQ==}
-    engines: {node: '>=0.8.0'}
     hasBin: true
 
   undici-types@6.21.0:
@@ -4072,9 +4283,6 @@ packages:
 
   wildcard@2.0.1:
     resolution: {integrity: sha512-CC1bOL87PIWSBhDcTrdeLo6eGT7mCFtrg0uIJtqJUFyK+eJnzl8A1niH56uu7KMa5XFrtiV+AQuHO3n7DsHnLQ==}
-
-  wordwrap@1.0.0:
-    resolution: {integrity: sha512-gvVzJFlPycKc5dZN4yPkP8w7Dc37BtP1yczEneOb4uq34pXZcvrtRTmWV8W+Ume+XCxKgbjM+nevkyFPMybd4Q==}
 
   wrap-ansi@7.0.0:
     resolution: {integrity: sha512-YVGIj2kamLSTxw6NsZjoBxfSwsn0ycdesmc4p+Q21c5zPuZ1pl+NfxVdxPtdHvmNVOQ6XSYG4AUtyt/Fi7D16Q==}
@@ -4461,6 +4669,84 @@ snapshots:
 
   '@discoveryjs/json-ext@1.1.0': {}
 
+  '@esbuild/aix-ppc64@0.28.2':
+    optional: true
+
+  '@esbuild/android-arm64@0.28.2':
+    optional: true
+
+  '@esbuild/android-arm@0.28.2':
+    optional: true
+
+  '@esbuild/android-x64@0.28.2':
+    optional: true
+
+  '@esbuild/darwin-arm64@0.28.2':
+    optional: true
+
+  '@esbuild/darwin-x64@0.28.2':
+    optional: true
+
+  '@esbuild/freebsd-arm64@0.28.2':
+    optional: true
+
+  '@esbuild/freebsd-x64@0.28.2':
+    optional: true
+
+  '@esbuild/linux-arm64@0.28.2':
+    optional: true
+
+  '@esbuild/linux-arm@0.28.2':
+    optional: true
+
+  '@esbuild/linux-ia32@0.28.2':
+    optional: true
+
+  '@esbuild/linux-loong64@0.28.2':
+    optional: true
+
+  '@esbuild/linux-mips64el@0.28.2':
+    optional: true
+
+  '@esbuild/linux-ppc64@0.28.2':
+    optional: true
+
+  '@esbuild/linux-riscv64@0.28.2':
+    optional: true
+
+  '@esbuild/linux-s390x@0.28.2':
+    optional: true
+
+  '@esbuild/linux-x64@0.28.2':
+    optional: true
+
+  '@esbuild/netbsd-arm64@0.28.2':
+    optional: true
+
+  '@esbuild/netbsd-x64@0.28.2':
+    optional: true
+
+  '@esbuild/openbsd-arm64@0.28.2':
+    optional: true
+
+  '@esbuild/openbsd-x64@0.28.2':
+    optional: true
+
+  '@esbuild/openharmony-arm64@0.28.2':
+    optional: true
+
+  '@esbuild/sunos-x64@0.28.2':
+    optional: true
+
+  '@esbuild/win32-arm64@0.28.2':
+    optional: true
+
+  '@esbuild/win32-ia32@0.28.2':
+    optional: true
+
+  '@esbuild/win32-x64@0.28.2':
+    optional: true
+
   '@inquirer/ansi@2.1.2': {}
 
   '@inquirer/checkbox@5.3.2(@types/node@22.15.35)':
@@ -4535,7 +4821,7 @@ snapshots:
       jest-util: 30.5.1
       slash: 3.0.0
 
-  '@jest/core@30.5.2(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))':
+  '@jest/core@30.5.2(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))':
     dependencies:
       '@jest/console': 30.5.2
       '@jest/pattern': 30.5.0
@@ -4551,7 +4837,7 @@ snapshots:
       fast-json-stable-stringify: 2.1.0
       graceful-fs: 4.2.12
       jest-changed-files: 30.5.1
-      jest-config: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+      jest-config: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
       jest-haste-map: 30.5.1
       jest-message-util: 30.5.1
       jest-regex-util: 30.5.0
@@ -4570,6 +4856,10 @@ snapshots:
       - esbuild-register
       - supports-color
       - ts-node
+
+  '@jest/create-cache-key-function@30.5.1':
+    dependencies:
+      '@jest/types': 30.5.1
 
   '@jest/diff-sequences@30.5.0': {}
 
@@ -5135,6 +5425,73 @@ snapshots:
     dependencies:
       '@sinonjs/commons': 3.0.1
 
+  '@swc/core-darwin-arm64@1.16.32':
+    optional: true
+
+  '@swc/core-darwin-x64@1.16.32':
+    optional: true
+
+  '@swc/core-linux-arm-gnueabihf@1.16.32':
+    optional: true
+
+  '@swc/core-linux-arm64-gnu@1.16.32':
+    optional: true
+
+  '@swc/core-linux-arm64-musl@1.16.32':
+    optional: true
+
+  '@swc/core-linux-ppc64-gnu@1.16.32':
+    optional: true
+
+  '@swc/core-linux-s390x-gnu@1.16.32':
+    optional: true
+
+  '@swc/core-linux-x64-gnu@1.16.32':
+    optional: true
+
+  '@swc/core-linux-x64-musl@1.16.32':
+    optional: true
+
+  '@swc/core-win32-arm64-msvc@1.16.32':
+    optional: true
+
+  '@swc/core-win32-ia32-msvc@1.16.32':
+    optional: true
+
+  '@swc/core-win32-x64-msvc@1.16.32':
+    optional: true
+
+  '@swc/core@1.16.32':
+    dependencies:
+      '@swc/counter': 0.1.3
+      '@swc/types': 0.1.28
+    optionalDependencies:
+      '@swc/core-darwin-arm64': 1.16.32
+      '@swc/core-darwin-x64': 1.16.32
+      '@swc/core-linux-arm-gnueabihf': 1.16.32
+      '@swc/core-linux-arm64-gnu': 1.16.32
+      '@swc/core-linux-arm64-musl': 1.16.32
+      '@swc/core-linux-ppc64-gnu': 1.16.32
+      '@swc/core-linux-s390x-gnu': 1.16.32
+      '@swc/core-linux-x64-gnu': 1.16.32
+      '@swc/core-linux-x64-musl': 1.16.32
+      '@swc/core-win32-arm64-msvc': 1.16.32
+      '@swc/core-win32-ia32-msvc': 1.16.32
+      '@swc/core-win32-x64-msvc': 1.16.32
+
+  '@swc/counter@0.1.3': {}
+
+  '@swc/jest@0.2.39(@swc/core@1.16.32)':
+    dependencies:
+      '@jest/create-cache-key-function': 30.5.1
+      '@swc/core': 1.16.32
+      '@swc/counter': 0.1.3
+      jsonc-parser: 3.3.1
+
+  '@swc/types@0.1.28':
+    dependencies:
+      '@swc/counter': 0.1.3
+
   '@tootallnate/once@2.0.1': {}
 
   '@ts-morph/common@0.12.3':
@@ -5696,10 +6053,6 @@ snapshots:
       node-releases: 2.0.69
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
-  bs-logger@0.2.6:
-    dependencies:
-      fast-json-stable-stringify: 2.1.0
-
   bser@2.1.1:
     dependencies:
       node-int64: 0.4.0
@@ -5806,7 +6159,7 @@ snapshots:
       schema-utils: 4.3.3
       serialize-javascript: 7.1.4
       tinyglobby: 0.2.17
-      webpack: 5.113.0(webpack-cli@7.3.3)
+      webpack: 5.113.0(@swc/core@1.16.32)(webpack-cli@7.3.3)
 
   core-util-is@1.0.3: {}
 
@@ -5877,6 +6230,35 @@ snapshots:
       is-arrayish: 0.2.1
 
   es-module-lexer@2.1.0: {}
+
+  esbuild@0.28.2:
+    optionalDependencies:
+      '@esbuild/aix-ppc64': 0.28.2
+      '@esbuild/android-arm': 0.28.2
+      '@esbuild/android-arm64': 0.28.2
+      '@esbuild/android-x64': 0.28.2
+      '@esbuild/darwin-arm64': 0.28.2
+      '@esbuild/darwin-x64': 0.28.2
+      '@esbuild/freebsd-arm64': 0.28.2
+      '@esbuild/freebsd-x64': 0.28.2
+      '@esbuild/linux-arm': 0.28.2
+      '@esbuild/linux-arm64': 0.28.2
+      '@esbuild/linux-ia32': 0.28.2
+      '@esbuild/linux-loong64': 0.28.2
+      '@esbuild/linux-mips64el': 0.28.2
+      '@esbuild/linux-ppc64': 0.28.2
+      '@esbuild/linux-riscv64': 0.28.2
+      '@esbuild/linux-s390x': 0.28.2
+      '@esbuild/linux-x64': 0.28.2
+      '@esbuild/netbsd-arm64': 0.28.2
+      '@esbuild/netbsd-x64': 0.28.2
+      '@esbuild/openbsd-arm64': 0.28.2
+      '@esbuild/openbsd-x64': 0.28.2
+      '@esbuild/openharmony-arm64': 0.28.2
+      '@esbuild/sunos-x64': 0.28.2
+      '@esbuild/win32-arm64': 0.28.2
+      '@esbuild/win32-ia32': 0.28.2
+      '@esbuild/win32-x64': 0.28.2
 
   escalade@3.2.0: {}
 
@@ -5984,6 +6366,9 @@ snapshots:
       jsonfile: 4.0.0
       universalify: 0.1.2
 
+  fsevents@2.3.3:
+    optional: true
+
   ftp@0.3.10:
     dependencies:
       readable-stream: 1.1.14
@@ -6057,15 +6442,6 @@ snapshots:
   graceful-fs@4.2.11: {}
 
   graceful-fs@4.2.12: {}
-
-  handlebars@4.7.10:
-    dependencies:
-      minimist: 1.2.8
-      neo-async: 2.6.2
-      source-map: 0.6.1
-      wordwrap: 1.0.0
-    optionalDependencies:
-      uglify-js: 3.19.3
 
   has-flag@4.0.0: {}
 
@@ -6201,15 +6577,15 @@ snapshots:
       - babel-plugin-macros
       - supports-color
 
-  jest-cli@30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2)):
+  jest-cli@30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2)):
     dependencies:
-      '@jest/core': 30.5.2(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+      '@jest/core': 30.5.2(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
       '@jest/test-result': 30.5.2
       '@jest/types': 30.5.1
       chalk: 4.1.2
       exit-x: 0.2.2
       import-local: 3.2.0
-      jest-config: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+      jest-config: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
       jest-util: 30.5.1
       jest-validate: 30.5.1
       yargs: 17.7.2
@@ -6220,7 +6596,7 @@ snapshots:
       - supports-color
       - ts-node
 
-  jest-config@30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2)):
+  jest-config@30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2)):
     dependencies:
       '@babel/core': 7.29.7
       '@jest/get-type': 30.5.0
@@ -6247,7 +6623,7 @@ snapshots:
       strip-json-comments: 3.1.1
     optionalDependencies:
       '@types/node': 22.15.35
-      ts-node: 10.9.2(@types/node@22.15.35)(typescript@7.1.2)
+      ts-node: 10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2)
     transitivePeerDependencies:
       - babel-plugin-macros
       - supports-color
@@ -6508,12 +6884,12 @@ snapshots:
       merge-stream: 2.0.0
       supports-color: 8.1.1
 
-  jest@30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2)):
+  jest@30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2)):
     dependencies:
-      '@jest/core': 30.5.2(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+      '@jest/core': 30.5.2(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
       '@jest/types': 30.5.1
       import-local: 3.2.0
-      jest-cli: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
+      jest-cli: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2))
     transitivePeerDependencies:
       - '@types/node'
       - babel-plugin-macros
@@ -6546,6 +6922,8 @@ snapshots:
 
   json5@2.2.3: {}
 
+  jsonc-parser@3.3.1: {}
+
   jsonfile@4.0.0:
     optionalDependencies:
       graceful-fs: 4.2.12
@@ -6575,8 +6953,6 @@ snapshots:
   locate-path@5.0.0:
     dependencies:
       p-locate: 4.1.0
-
-  lodash.memoize@4.1.2: {}
 
   lodash.sortby@4.7.0: {}
 
@@ -6622,12 +6998,14 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  minimizer-webpack-plugin@5.16.1(webpack@5.113.0):
+  minimizer-webpack-plugin@5.16.1(@swc/core@1.16.32)(webpack@5.113.0):
     dependencies:
       jest-worker: 27.5.1
       schema-utils: 4.8.7(webpack@5.113.0)
       terser: 5.51.4
-      webpack: 5.113.0(webpack-cli@7.3.3)
+      webpack: 5.113.0(@swc/core@1.16.32)(webpack-cli@7.3.3)
+    optionalDependencies:
+      '@swc/core': 1.16.32
 
   minipass@7.1.3: {}
 
@@ -6648,8 +7026,6 @@ snapshots:
   napi-postinstall@0.3.8: {}
 
   natural-compare@1.4.0: {}
-
-  neo-async@2.6.2: {}
 
   node-addon-api@7.1.1: {}
 
@@ -6875,7 +7251,7 @@ snapshots:
       ajv-formats: 3.0.1(ajv@8.20.0)
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
-      webpack: 5.113.0(webpack-cli@7.3.3)
+      webpack: 5.113.0(@swc/core@1.16.32)(webpack-cli@7.3.3)
 
   semver@6.3.2: {}
 
@@ -6912,7 +7288,7 @@ snapshots:
 
   source-map@0.6.1: {}
 
-  source-map@0.7.6: {}
+  source-map@0.8.0: {}
 
   source-map@0.8.0-beta.0:
     dependencies:
@@ -7027,40 +7403,20 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  ts-jest@29.4.15(@babel/core@7.29.7)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.7))(jest-util@30.5.1)(jest@30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2)))(typescript@7.1.2):
+  ts-loader@10.0.1(typescript@7.1.2)(webpack@5.113.0):
     dependencies:
-      bs-logger: 0.2.6
-      fast-json-stable-stringify: 2.1.0
-      handlebars: 4.7.10
-      jest: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2))
-      json5: 2.2.3
-      lodash.memoize: 4.1.2
-      make-error: 1.3.6
-      semver: 7.8.6
-      type-fest: 4.41.0
-      typescript: 7.1.2
-      yargs-parser: 21.1.1
-    optionalDependencies:
-      '@babel/core': 7.29.7
-      '@jest/transform': 30.5.2
-      '@jest/types': 30.5.1
-      babel-jest: 30.5.2(@babel/core@7.29.7)
-      jest-util: 30.5.1
-
-  ts-loader@9.6.2(typescript@7.1.2)(webpack@5.113.0):
-    dependencies:
-      chalk: 4.1.2
+      picocolors: 1.1.1
       picomatch: 4.0.7
-      source-map: 0.7.6
+      source-map: 0.8.0
       typescript: 7.1.2
-      webpack: 5.113.0(webpack-cli@7.3.3)
+      webpack: 5.113.0(@swc/core@1.16.32)(webpack-cli@7.3.3)
 
   ts-morph@13.0.3:
     dependencies:
       '@ts-morph/common': 0.12.3
       code-block-writer: 11.0.3
 
-  ts-node@10.9.2(@types/node@22.15.35)(typescript@7.1.2):
+  ts-node@10.9.2(@swc/core@1.16.32)(@types/node@22.15.35)(typescript@7.1.2):
     dependencies:
       '@cspotcode/source-map-support': 0.8.1
       '@tsconfig/node10': 1.0.12
@@ -7077,8 +7433,11 @@ snapshots:
       typescript: 7.1.2
       v8-compile-cache-lib: 3.0.1
       yn: 3.1.1
+    optionalDependencies:
+      '@swc/core': 1.16.32
+    optional: true
 
-  ts-node@10.9.2(@types/node@24.19.4)(typescript@5.9.3):
+  ts-node@10.9.2(@swc/core@1.16.32)(@types/node@24.19.4)(typescript@5.9.3):
     dependencies:
       '@cspotcode/source-map-support': 0.8.1
       '@tsconfig/node10': 1.0.12
@@ -7095,27 +7454,33 @@ snapshots:
       typescript: 5.9.3
       v8-compile-cache-lib: 3.0.1
       yn: 3.1.1
+    optionalDependencies:
+      '@swc/core': 1.16.32
 
   tslib@2.9.1: {}
+
+  tsx@4.23.17:
+    dependencies:
+      esbuild: 0.28.2
+    optionalDependencies:
+      fsevents: 2.3.3
 
   type-detect@4.0.8: {}
 
   type-fest@0.21.3: {}
 
-  type-fest@4.41.0: {}
-
   type-fest@5.10.0:
     dependencies:
       tagged-tag: 1.0.0
 
-  typescript-json-schema@0.68.0:
+  typescript-json-schema@0.68.0(@swc/core@1.16.32):
     dependencies:
       '@types/json-schema': 7.0.15
       '@types/node': 24.19.4
       glob: 14.0.8
       path-equal: 1.2.5
       safe-stable-stringify: 2.5.0
-      ts-node: 10.9.2(@types/node@24.19.4)(typescript@5.9.3)
+      ts-node: 10.9.2(@swc/core@1.16.32)(@types/node@24.19.4)(typescript@5.9.3)
       typescript: 5.9.3
       yargs: 18.2.0
     transitivePeerDependencies:
@@ -7147,9 +7512,6 @@ snapshots:
       '@typescript/typescript-sunos-x64': 7.1.2
       '@typescript/typescript-win32-arm64': 7.1.2
       '@typescript/typescript-win32-x64': 7.1.2
-
-  uglify-js@3.19.3:
-    optional: true
 
   undici-types@6.21.0: {}
 
@@ -7245,7 +7607,7 @@ snapshots:
       envinfo: 7.21.0
       interpret: 3.1.1
       rechoir: 1.0.0
-      webpack: 5.113.0(webpack-cli@7.3.3)
+      webpack: 5.113.0(@swc/core@1.16.32)(webpack-cli@7.3.3)
       webpack-merge: 6.0.1
     optionalDependencies:
       js-yaml: 4.3.2
@@ -7259,7 +7621,7 @@ snapshots:
 
   webpack-sources@3.8.0: {}
 
-  webpack@5.113.0(webpack-cli@7.3.3):
+  webpack@5.113.0(@swc/core@1.16.32)(webpack-cli@7.3.3):
     dependencies:
       '@types/estree': 1.0.11
       '@types/json-schema': 7.0.15
@@ -7272,7 +7634,7 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.12
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.16.1(webpack@5.113.0)
+      minimizer-webpack-plugin: 5.16.1(@swc/core@1.16.32)(webpack@5.113.0)
       schema-utils: 4.8.7(webpack@5.113.0)
       tapable: 2.3.6
       watchpack: 2.8.0
@@ -7308,8 +7670,6 @@ snapshots:
       isexe: 2.0.0
 
   wildcard@2.0.1: {}
-
-  wordwrap@1.0.0: {}
 
   wrap-ansi@7.0.0:
     dependencies:

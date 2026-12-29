@@ -6,7 +6,7 @@ import assert from "assert";
 import { join } from "path";
 import { AutorestTestLogger } from "@autorest/test-utils";
 import { RealFileSystem } from "@azure-tools/datastore";
-import oai3 from "@azure-tools/openapi";
+import type * as oai3 from "@azure-tools/openapi";
 import { AutoRest } from "../src/exports";
 import { AppRoot } from "../src/lib/constants";
 

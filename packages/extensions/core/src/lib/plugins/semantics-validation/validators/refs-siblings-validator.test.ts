@@ -1,4 +1,4 @@
-import oai3 from "@azure-tools/openapi";
+import type * as oai3 from "@azure-tools/openapi";
 import { SemanticErrorCodes } from "../types";
 import { validateRefsSiblings } from "./refs-siblings-validator";
 

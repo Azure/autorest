@@ -1,3 +1,3 @@
-import { createClientLogger } from "@azure/logger";
+import { createClientLogger, type AzureLogger } from "@azure/logger";
 
-export const logger = createClientLogger("@azure-tools/extension");
+export const logger: AzureLogger = createClientLogger("@azure-tools/extension");

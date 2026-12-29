@@ -1,4 +1,10 @@
-import oai3, { OpenAPI3Document, ParameterLocation, Refable } from "@azure-tools/openapi";
+import {
+  ParameterLocation,
+  type OpenAPI3Document,
+  type Parameter,
+  type PathItem,
+  type Refable,
+} from "@azure-tools/openapi";
 import { ResolveReferenceFn, SemanticError, SemanticErrorCodes } from "../types";
 import { createReferenceResolver } from "../utils";
 
@@ -33,7 +39,7 @@ export function validatePaths(spec: OpenAPI3Document, resolve?: ResolveReference
 function validatePathParameterExists(
   uri: string,
   paramName: string,
-  pathItem: oai3.PathItem,
+  pathItem: PathItem,
   resolveReference: ResolveReferenceFn,
 ): SemanticError[] {
   if (pathItem.parameters) {
@@ -55,9 +61,9 @@ function validatePathParameterExists(
 
 function findPathParameter(
   paramName: string,
-  parameters: Refable<oai3.Parameter>[],
+  parameters: Refable<Parameter>[],
   resolveReference: ResolveReferenceFn,
-): oai3.Parameter | undefined {
+): Parameter | undefined {
   return parameters
     .map((x) => resolveReference(x))
     .find((x) => x.in === ParameterLocation.Path && x.name === paramName);

@@ -1,5 +1,5 @@
 import { OAuth2SecurityScheme, KeySecurityScheme } from "@autorest/codemodel";
-import oai3, { ParameterLocation, SecurityType } from "@azure-tools/openapi";
+import { ParameterLocation, SecurityType, type Model, type SecurityScheme } from "@azure-tools/openapi";
 import { createTestSessionFromModel } from "../../test/utils";
 import { Interpretations } from "./interpretations";
 import { SecurityProcessor } from "./security-processor";
@@ -13,7 +13,7 @@ const baseOpenapiSpec = {
   paths: {},
 };
 
-const OAuth2SecuritySchemeDef: oai3.SecurityScheme = {
+const OAuth2SecuritySchemeDef: SecurityScheme = {
   "x-ms-metadata": {
     name: "AADToken",
   },
@@ -26,7 +26,7 @@ const OAuth2SecuritySchemeDef: oai3.SecurityScheme = {
   },
 };
 
-const KeySecuritySchemeDef: oai3.SecurityScheme = {
+const KeySecuritySchemeDef: SecurityScheme = {
   "x-ms-metadata": {
     name: "AzureKey",
   },
@@ -35,8 +35,8 @@ const KeySecuritySchemeDef: oai3.SecurityScheme = {
   name: "my-header-name",
 };
 
-async function runSecurity(spec: oai3.Model, config: any = {}) {
-  const { session } = await createTestSessionFromModel<oai3.Model>(config, spec);
+async function runSecurity(spec: Model, config: any = {}) {
+  const { session } = await createTestSessionFromModel<Model>(config, spec);
   const securityProcessor = await new SecurityProcessor(session, new Interpretations(session)).init();
 
   return securityProcessor.process(spec);

@@ -3,9 +3,14 @@
 const config = {
   transform: {
     "^.+\\.ts$": [
-      "ts-jest",
+      require.resolve("@swc/jest"),
       {
-        tsconfig: "tsconfig.json",
+        swcrc: false,
+        jsc: {
+          parser: { syntax: "typescript", decorators: true },
+          transform: { legacyDecorator: true, useDefineForClassFields: false },
+          target: "es2018",
+        },
       },
     ],
   },
@@ -20,8 +25,5 @@ const config = {
   verbose: true,
   testEnvironment: "node",
 };
-
-// Disable ts-jest warning because we are using alpha version of jest 28.x to resolve this issue https://github.com/facebook/jest/issues/9771
-process.env.TS_JEST_DISABLE_VER_CHECKER = "1";
 
 module.exports = config;

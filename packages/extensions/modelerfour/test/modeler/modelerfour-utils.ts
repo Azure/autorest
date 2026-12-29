@@ -1,6 +1,6 @@
 import assert from "assert";
 import { CodeModel, Operation } from "@autorest/codemodel";
-import oai3, { Model } from "@azure-tools/openapi";
+import type { HttpOperation, Model } from "@azure-tools/openapi";
 import { ModelerFourOptions } from "modeler/modelerfour-options";
 import { Flattener } from "../../src/flattener/flattener";
 import { ModelerFour } from "../../src/modeler/modelerfour";
@@ -58,7 +58,7 @@ export async function runFlattener(
 export async function runModelerWithOperation(
   method: string,
   path: string,
-  operation: oai3.HttpOperation,
+  operation: HttpOperation,
 ): Promise<Operation> {
   const spec = createTestSpec();
 

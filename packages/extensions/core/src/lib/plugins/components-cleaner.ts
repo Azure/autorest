@@ -15,7 +15,6 @@ import {
   Transformer,
 } from "@azure-tools/datastore";
 import * as oai from "@azure-tools/openapi";
-import oai3 from "@azure-tools/openapi";
 import { AutorestContext } from "../context";
 import { PipelinePlugin } from "../pipeline/common";
 
@@ -45,7 +44,7 @@ export class ComponentsCleaner extends Transformer<any, oai.Model> {
   };
 
   async init() {
-    const doc = await this.inputs[0].ReadObject<oai3.Model>();
+    const doc = await this.inputs[0].ReadObject<oai.Model>();
     const finder = new UnsuedComponentFinder(doc);
     this.componentsToKeep = finder.find();
   }
@@ -151,7 +150,7 @@ class UnsuedComponentFinder {
 
   private components: oai.Components;
 
-  public constructor(private document: oai3.Model) {
+  public constructor(private document: oai.Model) {
     this.components = document.components ?? {};
   }
 
@@ -218,7 +217,7 @@ class UnsuedComponentFinder {
   private checkRef(
     containerType: ComponentType,
     currentComponentUid: string,
-    component: oai3.Schema,
+    component: oai.Schema,
     prop: "allOf" | "anyOf" | "oneOf" | "not",
   ) {
     const items = component[prop];
