@@ -30,7 +30,7 @@
     "@types/lodash": "^4.17.28",
     "@types/node": "~22.15.19",
     "jest": "^30.5.2",
-    "rimraf": "^6.1.5",
+    "rimraf": "^6.1.6",
     "typescript": "~5.8.3"
   },
   "dependencies": {
