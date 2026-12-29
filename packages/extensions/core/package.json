@@ -58,7 +58,7 @@
     "@azure-tools/yaml": "workspace:~",
     "@types/jest": "^30.0.0",
     "@types/lodash": "^4.17.28",
-    "@types/node": "~22.15.19",
+    "@types/node": "~26.6.12",
     "ajv": "^8.17.1",
     "ajv-errors": "^3.0.0",
     "ajv-formats": "^3.0.1",

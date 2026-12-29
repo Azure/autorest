@@ -29,7 +29,7 @@
     "@types/commonmark": "^0.27.0",
     "@types/jest": "^30.0.0",
     "@types/lodash": "^4.17.28",
-    "@types/node": "~22.15.19",
+    "@types/node": "~26.6.12",
     "jest": "^30.5.2",
     "rimraf": "^6.1.6",
     "ts-jest": "^29.4.15",
