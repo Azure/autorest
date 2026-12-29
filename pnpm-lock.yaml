@@ -102,9 +102,6 @@ importers:
       typescript:
         specifier: ~5.8.3
         version: 5.8.3
-      untildify:
-        specifier: ^4.0.0
-        version: 4.0.0
       webpack:
         specifier: ~5.114.1
         version: 5.114.1(webpack-cli@7.3.3)
@@ -546,9 +543,6 @@ importers:
       lodash:
         specifier: ^4.18.1
         version: 4.18.1
-      untildify:
-        specifier: ^4.0.0
-        version: 4.0.0
     devDependencies:
       '@autorest/test-utils':
         specifier: workspace:~
@@ -3850,10 +3844,6 @@ packages:
   unrs-resolver@1.13.0:
     resolution: {integrity: sha512-mcPQo9Vm6kXd84d/WqMiYBi2CcA57QHBX/ev5PoUEb8b2oQzUvJ6xYsfseQblnCncgnVmCZGWiFwK7KkS5JZJA==}
 
-  untildify@4.0.0:
-    resolution: {integrity: sha512-KK8xQ1mkzZeg9inewmFVDNkg3l5LUhoq9kN6iWYB/CC9YMG8HA+c1Q8HwDe6dEX7kErrEVNVBO3fWsVq5iDgtw==}
-    engines: {node: '>=8'}
-
   update-browserslist-db@1.4.0:
     resolution: {integrity: sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==}
     hasBin: true
@@ -7007,8 +6997,6 @@ snapshots:
       '@unrs/resolver-binding-win32-arm64-msvc': 1.13.0
       '@unrs/resolver-binding-win32-ia32-msvc': 1.13.0
       '@unrs/resolver-binding-win32-x64-msvc': 1.13.0
-
-  untildify@4.0.0: {}
 
   update-browserslist-db@1.4.0(browserslist@4.30.0):
     dependencies:

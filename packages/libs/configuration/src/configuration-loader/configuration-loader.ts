@@ -1,10 +1,9 @@
-import { AutorestLogger, OperationAbortedException } from "@autorest/common";
+import { AutorestLogger, OperationAbortedException, expandHomeDirectory } from "@autorest/common";
 import { exists, filePath } from "@azure-tools/async-io";
 import { DataStore, IFileSystem, RealFileSystem, CachingFileSystem } from "@azure-tools/datastore";
 import { Extension, ExtensionManager, LocalExtension, PackageInstallProgress } from "@azure-tools/extension";
 import { createFileUri, resolveUri, simplifyUri, fileUriToPath } from "@azure-tools/uri";
 import { last } from "lodash";
-import untildify from "untildify";
 import { AutorestConfiguration } from "../autorest-configuration";
 import { AutorestNormalizedConfiguration } from "../autorest-normalized-configuration";
 import { detectConfigurationFile } from "../configuration-file-resolver";
@@ -250,7 +249,7 @@ export class ConfigurationLoader {
    * @param messageFormat message format.
    */
   private async resolveExtension(extMgr: ExtensionManager, extensionDef: ExtensionDefinition): Promise<Extension> {
-    let localPath = untildify(extensionDef.source);
+    let localPath = expandHomeDirectory(extensionDef.source);
 
     // try resolving the package locally (useful for self-contained)
     try {

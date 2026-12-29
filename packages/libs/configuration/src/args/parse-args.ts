@@ -1,6 +1,6 @@
 import { join } from "path";
+import { expandHomeDirectory } from "@autorest/common";
 import { parseYAMLFast } from "@azure-tools/yaml";
-import untildify from "untildify";
 
 interface CliArgs {
   positional: string[];
@@ -60,7 +60,7 @@ function resolvePathArg(rawValue: string): string {
     rawValue = join(cwd, rawValue);
   }
 
-  return untildify(rawValue);
+  return expandHomeDirectory(rawValue);
 }
 
 /**
