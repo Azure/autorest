@@ -9,7 +9,7 @@
     "@typespec/http": "^1.19.0",
     "@typespec/versioning": "^0.89.0",
     "@typespec/prettier-plugin-typespec": "^1.19.0",
-    "@azure-tools/typespec-azure-core": "^0.75.0",
+    "@azure-tools/typespec-azure-core": "^0.75.1",
     "@azure-tools/typespec-autorest": "^0.75.0",
     "prettier": "~3.10.3"
   },

@@ -10,8 +10,8 @@ import { RequestType0, RequestType2, NotificationType2, NotificationType4 } from
 import { Message } from "../message";
 
 export namespace IAutoRestPluginTargetTypes {
-  export const GetPluginNames = new RequestType0<Array<string>, Error, void>("GetPluginNames");
-  export const Process = new RequestType2<string, string, boolean, Error, void>("Process");
+  export const GetPluginNames = new RequestType0<Array<string>, Error>("GetPluginNames");
+  export const Process = new RequestType2<string, string, boolean, Error>("Process");
 }
 export interface IAutoRestPluginTarget {
   GetPluginNames(): Promise<Array<string>>;
@@ -19,24 +19,15 @@ export interface IAutoRestPluginTarget {
 }
 
 export namespace IAutoRestPluginInitiatorTypes {
-  export const ReadFile = new RequestType2<string, string, string, Error, void>("ReadFile");
-  export const GetValue = new RequestType2<string, string, any, Error, void>("GetValue");
-  export const ListInputs = new RequestType2<string, string | undefined, Array<string>, Error, void>("ListInputs");
-  export const ProtectFiles = new NotificationType2<string, string, void>("ProtectFiles");
-  export const WriteFile = new NotificationType4<
-    string,
-    string,
-    string,
-    Array<Mapping> | RawSourceMap | undefined,
-    void
-  >("WriteFile");
-  /* @internal */ export const Message = new NotificationType4<
-    string,
-    Message,
-    PathPosition | undefined,
-    string | undefined,
-    void
-  >("Message");
+  export const ReadFile = new RequestType2<string, string, string, Error>("ReadFile");
+  export const GetValue = new RequestType2<string, string, any, Error>("GetValue");
+  export const ListInputs = new RequestType2<string, string | undefined, Array<string>, Error>("ListInputs");
+  export const ProtectFiles = new NotificationType2<string, string>("ProtectFiles");
+  export const WriteFile = new NotificationType4<string, string, string, Array<Mapping> | RawSourceMap | undefined>(
+    "WriteFile",
+  );
+  // Extensions send either two or four positional arguments for this notification.
+  /* @internal */ export const Message = "Message";
 }
 export interface IAutoRestPluginInitiator {
   ReadFile(sessionId: string, filename: string): Promise<string>;

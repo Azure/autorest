@@ -23,10 +23,10 @@ importers:
         version: 1.2.1
       oxlint:
         specifier: 1.98.0
-        version: 1.98.0(oxlint-tsgolint@7.0.2009)
+        version: 1.98.0(oxlint-tsgolint@7.1.2000)
       oxlint-tsgolint:
-        specifier: ^7.0.2009
-        version: 7.0.2009
+        specifier: ^7.1.2000
+        version: 7.1.2000
       prettier:
         specifier: ~3.10.3
         version: 3.10.3
@@ -74,7 +74,7 @@ importers:
         version: 4.1.2
       copy-webpack-plugin:
         specifier: ^14.0.0
-        version: 14.0.0(webpack@5.113.0)
+        version: 14.0.0(webpack@5.114.1)
       jest:
         specifier: ^30.5.2
         version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@5.8.3))
@@ -82,8 +82,8 @@ importers:
         specifier: ~3.10.3
         version: 3.10.3
       rimraf:
-        specifier: ^6.1.5
-        version: 6.1.5
+        specifier: ^6.1.6
+        version: 6.1.6
       semver:
         specifier: ^7.8.6
         version: 7.8.6
@@ -98,16 +98,16 @@ importers:
         version: 29.4.15(@babel/core@7.29.7)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.7))(jest-util@30.5.1)(jest@30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@5.8.3)))(typescript@5.8.3)
       ts-loader:
         specifier: ~9.6.2
-        version: 9.6.2(typescript@5.8.3)(webpack@5.113.0)
+        version: 9.6.2(typescript@5.8.3)(webpack@5.114.1)
       typescript:
         specifier: ~5.8.3
         version: 5.8.3
       webpack:
-        specifier: ~5.113.0
-        version: 5.113.0(webpack-cli@7.3.3)
+        specifier: ~5.114.1
+        version: 5.114.1(webpack-cli@7.3.3)
       webpack-cli:
         specifier: ~7.3.3
-        version: 7.3.3(js-yaml@4.3.2)(json5@2.2.3)(webpack@5.113.0)
+        version: 7.3.3(js-yaml@4.3.2)(json5@2.2.3)(webpack@5.114.1)
 
   packages/extensions/core:
     devDependencies:
@@ -185,7 +185,7 @@ importers:
         version: 6.1.1
       copy-webpack-plugin:
         specifier: ^14.0.0
-        version: 14.0.0(webpack@5.113.0)
+        version: 14.0.0(webpack@5.114.1)
       jest:
         specifier: ^30.5.2
         version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@5.8.3))
@@ -196,8 +196,8 @@ importers:
         specifier: ~3.10.3
         version: 3.10.3
       rimraf:
-        specifier: ^6.1.5
-        version: 6.1.5
+        specifier: ^6.1.6
+        version: 6.1.6
       source-map:
         specifier: ^0.8.0-beta.0
         version: 0.8.0-beta.0
@@ -209,19 +209,19 @@ importers:
         version: 29.4.15(@babel/core@7.29.7)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.7))(jest-util@30.5.1)(jest@30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@5.8.3)))(typescript@5.8.3)
       ts-loader:
         specifier: ~9.6.2
-        version: 9.6.2(typescript@5.8.3)(webpack@5.113.0)
+        version: 9.6.2(typescript@5.8.3)(webpack@5.114.1)
       typescript:
         specifier: ~5.8.3
         version: 5.8.3
       vscode-jsonrpc:
-        specifier: ^3.5.0
-        version: 3.6.2
+        specifier: ^10.0.2
+        version: 10.0.2
       webpack:
-        specifier: ~5.113.0
-        version: 5.113.0(webpack-cli@7.3.3)
+        specifier: ~5.114.1
+        version: 5.114.1(webpack-cli@7.3.3)
       webpack-cli:
         specifier: ~7.3.3
-        version: 7.3.3(js-yaml@4.3.2)(json5@2.2.3)(webpack@5.113.0)
+        version: 7.3.3(js-yaml@4.3.2)(json5@2.2.3)(webpack@5.114.1)
       yaml-ast-parser:
         specifier: 0.0.43
         version: 0.0.43
@@ -265,8 +265,8 @@ importers:
         specifier: ~1.0.6
         version: 1.0.9
       rimraf:
-        specifier: ^6.1.5
-        version: 6.1.5
+        specifier: ^6.1.6
+        version: 6.1.6
       source-map-support:
         specifier: ^0.5.19
         version: 0.5.21
@@ -275,16 +275,16 @@ importers:
         version: 29.4.15(@babel/core@7.29.7)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.7))(jest-util@30.5.1)(jest@30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@5.8.3)))(typescript@5.8.3)
       ts-loader:
         specifier: ~9.6.2
-        version: 9.6.2(typescript@5.8.3)(webpack@5.113.0)
+        version: 9.6.2(typescript@5.8.3)(webpack@5.114.1)
       typescript:
         specifier: ~5.8.3
         version: 5.8.3
       webpack:
-        specifier: ~5.113.0
-        version: 5.113.0(webpack-cli@7.3.3)
+        specifier: ~5.114.1
+        version: 5.114.1(webpack-cli@7.3.3)
       webpack-cli:
         specifier: ~7.3.3
-        version: 7.3.3(js-yaml@4.3.2)(json5@2.2.3)(webpack@5.113.0)
+        version: 7.3.3(js-yaml@4.3.2)(json5@2.2.3)(webpack@5.114.1)
 
   packages/extensions/openapi-to-typespec:
     dependencies:
@@ -318,19 +318,19 @@ importers:
     devDependencies:
       '@azure-tools/typespec-autorest':
         specifier: ^0.75.0
-        version: 0.75.0(da533846a4e0e1f271c186cc4ce62361)
+        version: 0.75.0(2c8002d08bfab162fe9b9d0605ad1584)
       '@azure-tools/typespec-azure-core':
-        specifier: ^0.75.0
-        version: 0.75.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))(@typespec/rest@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35)))))
+        specifier: ^0.75.1
+        version: 0.75.1(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))(@typespec/rest@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35)))))
       '@azure-tools/typespec-azure-resource-manager':
-        specifier: ^0.75.0
-        version: 0.75.0(60bd5723932bd1298c9eb1115309b594)
+        specifier: ^0.75.1
+        version: 0.75.1(3a9037b2e7b8158df1424ae06eeeb5b6)
       '@azure-tools/typespec-azure-rulesets':
-        specifier: ^0.75.0
-        version: 0.75.0(@azure-tools/typespec-azure-core@0.75.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))(@typespec/rest@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))))(@azure-tools/typespec-azure-resource-manager@0.75.0(60bd5723932bd1298c9eb1115309b594))(@azure-tools/typespec-client-generator-core@0.75.1(d233a368a31300aae4761dcf43a806f8))(@typespec/compiler@1.19.0(@types/node@22.15.35))
+        specifier: ^0.75.1
+        version: 0.75.1(@azure-tools/typespec-azure-core@0.75.1(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))(@typespec/rest@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))))(@azure-tools/typespec-azure-resource-manager@0.75.1(3a9037b2e7b8158df1424ae06eeeb5b6))(@azure-tools/typespec-client-generator-core@0.75.2(973f9de5b98e1a7d1f5cb6efe0539fb6))(@typespec/compiler@1.19.0(@types/node@22.15.35))
       '@azure-tools/typespec-client-generator-core':
-        specifier: ^0.75.0
-        version: 0.75.1(d233a368a31300aae4761dcf43a806f8)
+        specifier: ^0.75.2
+        version: 0.75.2(973f9de5b98e1a7d1f5cb6efe0539fb6)
       '@types/fs-extra':
         specifier: ^11.0.4
         version: 11.0.4
@@ -383,11 +383,11 @@ importers:
         specifier: ^11.4.1
         version: 11.4.1
       rimraf:
-        specifier: ^6.1.5
-        version: 6.1.5
+        specifier: ^6.1.6
+        version: 6.1.6
       ts-loader:
         specifier: ~9.6.2
-        version: 9.6.2(typescript@5.8.3)(webpack@5.113.0)
+        version: 9.6.2(typescript@5.8.3)(webpack@5.114.1)
       ts-node:
         specifier: ^10.9.1
         version: 10.9.2(@types/node@22.15.35)(typescript@5.8.3)
@@ -395,11 +395,11 @@ importers:
         specifier: ~5.8.3
         version: 5.8.3
       webpack:
-        specifier: ~5.113.0
-        version: 5.113.0(webpack-cli@7.3.3)
+        specifier: ~5.114.1
+        version: 5.114.1(webpack-cli@7.3.3)
       webpack-cli:
         specifier: ~7.3.3
-        version: 7.3.3(js-yaml@4.3.2)(json5@2.2.3)(webpack@5.113.0)
+        version: 7.3.3(js-yaml@4.3.2)(json5@2.2.3)(webpack@5.114.1)
 
   packages/libs/autorest-schemas: {}
 
@@ -431,8 +431,8 @@ importers:
         specifier: ^30.5.2
         version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@5.8.3))
       rimraf:
-        specifier: ^6.1.5
-        version: 6.1.5
+        specifier: ^6.1.6
+        version: 6.1.6
       source-map-support:
         specifier: ^0.5.19
         version: 0.5.21
@@ -459,8 +459,8 @@ importers:
         specifier: ~22.15.19
         version: 22.15.35
       rimraf:
-        specifier: ^6.1.5
-        version: 6.1.5
+        specifier: ^6.1.6
+        version: 6.1.6
       tinyglobby:
         specifier: ^0.2.16
         version: 0.2.17
@@ -508,8 +508,8 @@ importers:
         specifier: ^30.5.2
         version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@5.8.3))
       rimraf:
-        specifier: ^6.1.5
-        version: 6.1.5
+        specifier: ^6.1.6
+        version: 6.1.6
       typescript:
         specifier: ~5.8.3
         version: 5.8.3
@@ -563,8 +563,8 @@ importers:
         specifier: ^30.5.2
         version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@5.8.3))
       rimraf:
-        specifier: ^6.1.5
-        version: 6.1.5
+        specifier: ^6.1.6
+        version: 6.1.6
       ts-jest:
         specifier: ^29.4.15
         version: 29.4.15(@babel/core@7.29.7)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.7))(jest-util@30.5.1)(jest@30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@5.8.3)))(typescript@5.8.3)
@@ -615,8 +615,8 @@ importers:
         specifier: ^30.5.2
         version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@5.8.3))
       rimraf:
-        specifier: ^6.1.5
-        version: 6.1.5
+        specifier: ^6.1.6
+        version: 6.1.6
       ts-jest:
         specifier: ^29.4.15
         version: 29.4.15(@babel/core@7.29.7)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.7))(jest-util@30.5.1)(jest@30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@5.8.3)))(typescript@5.8.3)
@@ -658,8 +658,8 @@ importers:
         specifier: ^30.5.2
         version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@5.8.3))
       rimraf:
-        specifier: ^6.1.5
-        version: 6.1.5
+        specifier: ^6.1.6
+        version: 6.1.6
       typescript:
         specifier: ~5.8.3
         version: 5.8.3
@@ -685,8 +685,8 @@ importers:
         specifier: ^14.0.0
         version: 14.0.0
       rimraf:
-        specifier: ^6.1.5
-        version: 6.1.5
+        specifier: ^6.1.6
+        version: 6.1.6
       semver:
         specifier: ^7.8.6
         version: 7.8.6
@@ -731,8 +731,8 @@ importers:
         specifier: ^4.3.0
         version: 4.3.2
       vscode-jsonrpc:
-        specifier: ^3.5.0
-        version: 3.6.2
+        specifier: ^10.0.2
+        version: 10.0.2
     devDependencies:
       '@types/js-yaml':
         specifier: ~4.0.0
@@ -741,8 +741,8 @@ importers:
         specifier: ~22.15.19
         version: 22.15.35
       rimraf:
-        specifier: ^6.1.5
-        version: 6.1.5
+        specifier: ^6.1.6
+        version: 6.1.6
       typescript:
         specifier: ~5.8.3
         version: 5.8.3
@@ -759,8 +759,8 @@ importers:
         specifier: ^30.5.2
         version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@5.8.3))
       rimraf:
-        specifier: ^6.1.5
-        version: 6.1.5
+        specifier: ^6.1.6
+        version: 6.1.6
       typescript:
         specifier: ~5.8.3
         version: 5.8.3
@@ -777,8 +777,8 @@ importers:
         specifier: ^30.5.2
         version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@5.8.3))
       rimraf:
-        specifier: ^6.1.5
-        version: 6.1.5
+        specifier: ^6.1.6
+        version: 6.1.6
       typescript:
         specifier: ~5.8.3
         version: 5.8.3
@@ -811,8 +811,8 @@ importers:
         specifier: ^30.5.2
         version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@5.8.3))
       rimraf:
-        specifier: ^6.1.5
-        version: 6.1.5
+        specifier: ^6.1.6
+        version: 6.1.6
       source-map-support:
         specifier: ^0.5.19
         version: 0.5.21
@@ -842,8 +842,8 @@ importers:
         specifier: ^30.5.2
         version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@5.8.3))
       rimraf:
-        specifier: ^6.1.5
-        version: 6.1.5
+        specifier: ^6.1.6
+        version: 6.1.6
       typescript:
         specifier: ~5.8.3
         version: 5.8.3
@@ -876,8 +876,8 @@ importers:
         specifier: ^30.5.2
         version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@5.8.3))
       rimraf:
-        specifier: ^6.1.5
-        version: 6.1.5
+        specifier: ^6.1.6
+        version: 6.1.6
       source-map-support:
         specifier: ^0.5.19
         version: 0.5.21
@@ -913,8 +913,8 @@ importers:
         specifier: ^30.5.2
         version: 30.5.2(@types/node@22.15.35)(ts-node@10.9.2(@types/node@22.15.35)(typescript@5.8.3))
       rimraf:
-        specifier: ^6.1.5
-        version: 6.1.5
+        specifier: ^6.1.6
+        version: 6.1.6
       typescript:
         specifier: ~5.8.3
         version: 5.8.3
@@ -938,8 +938,8 @@ importers:
         specifier: ^0.5.3
         version: 0.5.10
       rimraf:
-        specifier: ^6.1.5
-        version: 6.1.5
+        specifier: ^6.1.6
+        version: 6.1.6
       typescript:
         specifier: ~5.8.3
         version: 5.8.3
@@ -972,8 +972,8 @@ importers:
         specifier: ~22.15.19
         version: 22.15.35
       rimraf:
-        specifier: ^6.1.5
-        version: 6.1.5
+        specifier: ^6.1.6
+        version: 6.1.6
       typescript:
         specifier: ~5.8.3
         version: 5.8.3
@@ -1009,8 +1009,8 @@ packages:
       '@typespec/xml':
         optional: true
 
-  '@azure-tools/typespec-azure-core@0.75.0':
-    resolution: {integrity: sha512-J9xbklA6m96MmWJ4BkG2KrrIL52ZiYFg/4c42PGt6G3YuFieYG4wBha0sDWH6iJVPPN69et2BNiCsuyP2FEJXg==}
+  '@azure-tools/typespec-azure-core@0.75.1':
+    resolution: {integrity: sha512-Tp/w7WNu85k/JbIQYYJ9Sgini628r2sONynvf1wp/NUeEHDhuGgCGWlFspNoG5sGoT4PBxwTF1d+Nkzlv/+bRQ==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@typespec/compiler': ^1.19.0
@@ -1027,32 +1027,42 @@ packages:
       '@typespec/compiler':
         optional: true
 
-  '@azure-tools/typespec-azure-resource-manager@0.75.0':
-    resolution: {integrity: sha512-2uvCTsUrnjuaRzBTElyLfjGadFQx2Carxj5vPU5W7tXmfXOxPjXi0m/PnaLzAYKDeZ4R9CjAgEaJpmHz3sN/pw==}
+  '@azure-tools/typespec-azure-examples@0.3.1':
+    resolution: {integrity: sha512-7pk7k2e7R22xX67OVEwztZj1qGVqjXfL/1JNOZYE8GFd5niSfg9BQOoVa//xrr6O0p4yzwx2LBaed8CNaJurFQ==}
+    engines: {node: '>=22.0.0'}
+    hasBin: true
+    peerDependencies:
+      '@typespec/compiler': ^1.19.0
+    peerDependenciesMeta:
+      '@typespec/compiler':
+        optional: true
+
+  '@azure-tools/typespec-azure-resource-manager@0.75.1':
+    resolution: {integrity: sha512-S5J464XX+zrzEckm9Dc1u1SY/qrtmwQRcjyiBoKmaGFgQdM+KHtgnpl0cOfbaWUAvfDk8J8++4rOJTaSVjxT2w==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
-      '@azure-tools/typespec-azure-core': ^0.75.0
+      '@azure-tools/typespec-azure-core': ^0.75.1
       '@typespec/compiler': ^1.19.0
       '@typespec/http': ^1.19.0
       '@typespec/openapi': ^1.19.0
       '@typespec/rest': ^0.89.0
       '@typespec/versioning': ^0.89.0
 
-  '@azure-tools/typespec-azure-rulesets@0.75.0':
-    resolution: {integrity: sha512-IfkBgcR38OGaf6hGnhsFWv54rMOVrinI45Bi8Lf9jERCTtlUTM6K6ocQwLIW3JPwje3clFT5vzgt1qW9Rts28g==}
+  '@azure-tools/typespec-azure-rulesets@0.75.1':
+    resolution: {integrity: sha512-g4Ct0Cwe98YfT0SVED/HNNMaViAznliEj4Ct9Wio97aCUIUFc5Yl8N/NkgZTPPjWiZiGH6zxc4nsTOXKaHzY4g==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
-      '@azure-tools/typespec-azure-core': ^0.75.0
-      '@azure-tools/typespec-azure-resource-manager': ^0.75.0
-      '@azure-tools/typespec-client-generator-core': ^0.75.0
+      '@azure-tools/typespec-azure-core': ^0.75.1
+      '@azure-tools/typespec-azure-resource-manager': ^0.75.1
+      '@azure-tools/typespec-client-generator-core': ^0.75.2
       '@typespec/compiler': ^1.19.0
 
-  '@azure-tools/typespec-client-generator-core@0.75.1':
-    resolution: {integrity: sha512-7nvhenMgRYx7A3y+Bz9J32y2Nov49U99xzboP3gBhIcJ+AaCm2zQGcb4flXTdnMjNRpRD4cueYIiKFvkh8GW3w==}
+  '@azure-tools/typespec-client-generator-core@0.75.2':
+    resolution: {integrity: sha512-T6Cn3nGalZaVXrcuHvGMhEmeB6PWd4UKw29fAQ+E1/Vkoo7+FuekzF3MpKV91rtePa1gGSHIGPhvY4a9cacF8g==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
-      '@azure-tools/typespec-azure-core': ^0.75.0
-      '@azure-tools/typespec-azure-resource-manager': ^0.75.0
+      '@azure-tools/typespec-azure-core': ^0.75.1
+      '@azure-tools/typespec-azure-resource-manager': ^0.75.1
       '@typespec/compiler': ^1.19.0
       '@typespec/events': ^0.89.0
       '@typespec/http': ^1.19.0
@@ -1324,8 +1334,8 @@ packages:
       '@types/node':
         optional: true
 
-  '@isaacs/nonrecursive-glob-match@1.1.0':
-    resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
+  '@isaacs/nonrecursive-glob-match@1.1.9':
+    resolution: {integrity: sha512-uXuV6TxU6czn7KUFnzIMwFCv4WJjOQWFViuBHIagewb5IVG4wvziEE6PIecZ68onEFrvfIRFoI1CqsQrKnC3tA==}
 
   '@istanbuljs/load-nyc-config@1.1.0':
     resolution: {integrity: sha512-VjeHSlIzpv/NyD3N0YuHfXOPDIixcA1q2ZV98wsMqcYlPmv2n3Yb2lYP9XMElnaFVXg5A7YLTeLu6V84uQDjmQ==}
@@ -1592,33 +1602,33 @@ packages:
     resolution: {integrity: sha512-da6KbdNCV5sr1/txD896V+6W0iamFWrvVl8cHkBSPT+YlvmT3DwXa4jxZnQc+gnuTEqSWbBeoSZYTayXH9wXcw==}
     engines: {node: '>= 20'}
 
-  '@oxlint-tsgolint/darwin-arm64@7.0.2009':
-    resolution: {integrity: sha512-yPUFODKwEHNvSI54M6samyEAkjwe+Tt+MgPy5k6f2tojZ1YIEufwubkY7B8Ry2EJ3uOBGwO+lrHTfd3d3/LNeg==}
+  '@oxlint-tsgolint/darwin-arm64@7.1.2000':
+    resolution: {integrity: sha512-9HsBJhnfuM/om/Dv6Slh1YQI0zNQ5JWEMqyD3/FhhefyCJRgY6UM1mYy1yRU27nE14ZGtkEN3dA8aRSRjYcikw==}
     cpu: [arm64]
     os: [darwin]
 
-  '@oxlint-tsgolint/darwin-x64@7.0.2009':
-    resolution: {integrity: sha512-D2LJsW2RaIcG3bi0qL3e1VMIx6xEM6xeYaoXBScOCdxsJNkaGTOMfGOgZcTlm8vk2HnsCU4DPS10MgV1PMhxAw==}
+  '@oxlint-tsgolint/darwin-x64@7.1.2000':
+    resolution: {integrity: sha512-58476Lr32QKcKsp1RfkpGaph+O0j71U6N4eyyzc+KaaZmIE5sXIoxbXvSPAACwzbGCiTop8BMWB0rLGUNruQZQ==}
     cpu: [x64]
     os: [darwin]
 
-  '@oxlint-tsgolint/linux-arm64@7.0.2009':
-    resolution: {integrity: sha512-8rKl7j0naU4pIU7+N5hk3S6TLqQLP46LLnNcj5x5P2eDEjL8CpBsWMmuEB/NdYKV3R8CQ/RZuO8dr8TXXvvLmg==}
+  '@oxlint-tsgolint/linux-arm64@7.1.2000':
+    resolution: {integrity: sha512-JD1BQfmd3ENjR941i+C++xlpESnqh8XbIG1xODNrFapvuoH7ve4RR0xd07S5msWEiVZ9Y+mFtpGqxDhxWlky5A==}
     cpu: [arm64]
     os: [linux]
 
-  '@oxlint-tsgolint/linux-x64@7.0.2009':
-    resolution: {integrity: sha512-VHD84yifxfJuaDq51SHWxqBfZ7h2JJ1HCvk8nKTOBtWmkFeBBLgh29gHdHrZVitR39FO07mdSatne6VUyCATfQ==}
+  '@oxlint-tsgolint/linux-x64@7.1.2000':
+    resolution: {integrity: sha512-9UkgNpSSmm4QxRWagynzpqqpsECyG7o2JzyR6185rXmaOZgDIRr4/TIM9s2K1mcmWut4YWJso/fnQibK1XHQKw==}
     cpu: [x64]
     os: [linux]
 
-  '@oxlint-tsgolint/win32-arm64@7.0.2009':
-    resolution: {integrity: sha512-2P7oJtofm6NJZ62TaEB89sexWDom0kpExL6ILBKN+F1Vwwrog1vrobeNQqCBwMSZw0kN0Uvfb711xUVidLqv0Q==}
+  '@oxlint-tsgolint/win32-arm64@7.1.2000':
+    resolution: {integrity: sha512-H/lFX0I2LQCD1iZpiaInQb6PYwKa/Lk3S5BooIsKXPoSPXKMrFR1C5skVmkuuM9IHRTpQQoFuYFaUzhW2a/2RQ==}
     cpu: [arm64]
     os: [win32]
 
-  '@oxlint-tsgolint/win32-x64@7.0.2009':
-    resolution: {integrity: sha512-DoJefH72ocXA2URCd07or65X0bR0UV1nTaJd6zFL6g3rHW3t4Ob/hsvRFRAPT4N/ufrfGXkcXxOEWUTsh6U5yg==}
+  '@oxlint-tsgolint/win32-x64@7.1.2000':
+    resolution: {integrity: sha512-r2LT/VkIZfahOqWRxQUg1/Lfx0qtGDE4Ea05GaXSIcNuBOBgTVNeRd7c1agiUOLE5ej3sVMdL6jbbaIu503CLw==}
     cpu: [x64]
     os: [win32]
 
@@ -2382,8 +2392,8 @@ packages:
     resolution: {integrity: sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==}
     engines: {node: 18 || 20 || >=22}
 
-  baseline-browser-mapping@2.11.44:
-    resolution: {integrity: sha512-PLpJYAY52EQ4M5wQLvf3P4xUN5YkMKgvSj4blxNwUphH7AqgHzXSscLg1xGVHJp0Q7bWAONvTQ8NjUo3R5ERIw==}
+  baseline-browser-mapping@2.11.46:
+    resolution: {integrity: sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -2396,16 +2406,16 @@ packages:
   brace-expansion@1.1.22:
     resolution: {integrity: sha512-CKLDTuSsN0+r1ThM0WkzzBI7dnPI6xEGfa/JnVYIK9JNBA1N1NyPwXVHor//NKD/y3sDxp764sZdLhFK7pH8XQ==}
 
-  brace-expansion@5.1.4:
-    resolution: {integrity: sha512-67xbBmHsLUybwUsV3GakzDq/IcaE7bdwqj3BVasf47RkxthHS8jWUTDVydoODGiIUJbsgqDlII9SAIA83YlfHQ==}
+  brace-expansion@5.1.6:
+    resolution: {integrity: sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==}
     engines: {node: 20 || >=22}
 
   braces@3.0.3:
     resolution: {integrity: sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA==}
     engines: {node: '>=8'}
 
-  browserslist@4.29.6:
-    resolution: {integrity: sha512-CmVVIQ3RVc5HxYEc9X84GvxK/C8C1wH8TlKAiO7uTxF8PDwt7r8t9Qk3J9NkMOVzX5O/HbLv3yzxZg9HPrnI9w==}
+  browserslist@4.30.0:
+    resolution: {integrity: sha512-t4ozzUM4hG9tl8A7aKwCVFmXBSbKDkYeduivsnuYQ50ZremInN4uYkxAq4AnwqLxOp03cC4cMf3Dl2VkCxOUEQ==}
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
@@ -2431,8 +2441,8 @@ packages:
     resolution: {integrity: sha512-Gmy6FhYlCY7uOElZUSbxo2UCDH8owEk996gkbrpsgGtrJLM3J7jGxl9Ic7Qwwj4ivOE5AWZWRMecDdF7hqGjFA==}
     engines: {node: '>=10'}
 
-  caniuse-lite@1.0.30001833:
-    resolution: {integrity: sha512-XJcnnYFV24XmwtjzSWuL0kXxIzVT7o7V3FQevoF/jfMn4AYLhr3FGXAzUwyS82mXyVW6X9i9rb4SgB/jUPPYFA==}
+  caniuse-lite@1.0.30001835:
+    resolution: {integrity: sha512-IG9v1v4TDMba/t3JZ1D1z1N+t2WIkFg3OnHbYwKR0tgbFbDK86BjYKUF1tPV4AzSESzvrSEDCPHvNs6oL5oyww==}
 
   chalk@4.1.2:
     resolution: {integrity: sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA==}
@@ -2597,8 +2607,8 @@ packages:
     resolution: {integrity: sha512-X07nttJQkwkfKfvTPG/KSnE2OMdcUCao6+eXF3wmnIQRn2aPAHH3VxDbDOdegkd6JbPsXqShpvEOHfAT+nCNwQ==}
     engines: {node: '>=0.3.1'}
 
-  electron-to-chromium@1.5.506:
-    resolution: {integrity: sha512-JhFskueBono6E/zOUXtRaCigBZ/jMcHXk5xhm3yIoQxTTSjmtff89uj8JbI7xUxRYuTJ5FhArUlfqF1MkD+wjw==}
+  electron-to-chromium@1.5.513:
+    resolution: {integrity: sha512-JVZ/CPo464h3W7kSoNzxEa4ddkBcHN+7g7Fb0TggXL/pWBDrAVqs01AH3eYrvUIsRxARl05Y2C42QYVVqFgYvA==}
 
   emittery@0.13.1:
     resolution: {integrity: sha512-DeWwawk6r5yR9jFgnDKYt4sLS0LmHJJi3ZOnb5/JdbYwj3nW+FxQnHIjhBKz8YLC7oRNPVM9NQ47I3CVx34eqQ==}
@@ -2610,8 +2620,8 @@ packages:
   emoji-regex@8.0.0:
     resolution: {integrity: sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A==}
 
-  enhanced-resolve@5.27.2:
-    resolution: {integrity: sha512-Cpp3nuaI7ZdgEsvVP6zzk08uxrfGTSUnDwijv6PZfe8qHjcUYv5X9bJF71WTt5HwOeaeVandf9zACK4jcWroNw==}
+  enhanced-resolve@5.27.3:
+    resolution: {integrity: sha512-2NjfiEb9rnQdwYRribMsOKy+XV7pCs4tMw3Irqmdfw6re4dHxGdTkrbdXH54kdkOy2SOPN191ORPDpWN4K9zQQ==}
     engines: {node: '>=10.13.0'}
 
   entities@3.0.1:
@@ -2775,8 +2785,8 @@ packages:
     resolution: {integrity: sha512-b/6Wnp44YaDWEjgsUduPeOq2X/1/ZvhRpSOwKI5+QpCtLKGpCydMXuQDcmiqFOVosTOoI+g7vXwZrmpz9bU9Lw==}
     engines: {node: 18 || 20 || >=22}
 
-  glob@15.0.5:
-    resolution: {integrity: sha512-mjC33OaVpvGP6fgQfG4IC/NdDnC50EgW0mTvOqMdW43l8UW7tU5iSUEhR8YgZ3z8lEiCCJKVocWcTmQgpnLIzw==}
+  glob@15.0.9:
+    resolution: {integrity: sha512-EhPyXcDQZ2vj4bNPJp4+W69z70+i0WgA5CwgQhvGfJ7liP7r2hFHBC3n9W6eS/dxWqOgvWLHDw26W/PO7LVsAA==}
     engines: {node: 20 || >=22}
 
   globby@16.2.0:
@@ -3181,8 +3191,8 @@ packages:
     resolution: {integrity: sha512-OqbOk5oEQeAZ8WXWydlu9HJjz9WVdEIvamMCcXmuqUYjTknH/sqsWvhQ3vgwKFRR1HpjvNBKQ37nbJgYzGqGcg==}
     engines: {node: '>=6'}
 
-  minimatch@11.0.13:
-    resolution: {integrity: sha512-TWcAlkmh2ownNpGJH476QHAIPg4OOf/tp1RsGS6xsvdc9xmrhRvImOZamqTrcW6z22e/DAuMnGwGPS0loIE88w==}
+  minimatch@11.0.20:
+    resolution: {integrity: sha512-X7fy4MvfXcAfczUoo+PJm3HGgJQW6AeDXTjrfTSj3CQe7kWrSP34FataWix0jI5+nyhWFoLtnP9nuyKWjpOqhw==}
     engines: {node: 20 || >=22}
 
   minimatch@3.1.5:
@@ -3191,8 +3201,8 @@ packages:
   minimist@1.2.8:
     resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
 
-  minimizer-webpack-plugin@5.16.1:
-    resolution: {integrity: sha512-GTAiZx8Bhk8J2chYwvErMUKUvXc1JFs4FVgCAYpI7KJjlM/Eyd2iuLbbtK/wJ2CaP28Bpj3ALMglESW930wE1g==}
+  minimizer-webpack-plugin@5.16.2:
+    resolution: {integrity: sha512-qmfj7mgZ5d70MBx5pzX9kFuOo2CKJl5Vsg+deZsVWtnAhNcxCEjhfVIDJlyNotDOcxFVdgaHjhAvjDG1/TuHSQ==}
     engines: {node: '>= 10.13.0'}
     peerDependencies:
       '@minify-html/node': '*'
@@ -3296,8 +3306,8 @@ packages:
   node-int64@0.4.0:
     resolution: {integrity: sha512-O5lz91xSOeoXP6DulyHfllpq+Eg00MWitZIbtPfoSEvqIHdl5gfcY6hYzDWnj0qD5tz52PI08u9qUvSVeUBeHw==}
 
-  node-releases@2.0.69:
-    resolution: {integrity: sha512-d5F42lBs2joQkGNrIMVwWvM9wfSqvU/a3Lg+1GJMbNhflgOE6riYjwjkfCyNzNpvblWPeLIUn5Z78Rx6mAGXBg==}
+  node-releases@2.0.70:
+    resolution: {integrity: sha512-y/7KPRPlbPTIQqq+nXYiP3FPcnKP/9jGrMDENgjy72T2S6XhtnSjry0wbQhi7h/CR5BuR5Q4gN7zURnq9BEWIA==}
     engines: {node: '>=18'}
 
   normalize-path@3.0.0:
@@ -3320,8 +3330,8 @@ packages:
     resolution: {integrity: sha512-kbpaSSGJTWdAY5KPVeMOKXSrPtr8C8C7wodJbcsd51jRnmD+GZu8Y0VoU6Dm5Z4vWr0Ig/1NKuWRKf7j5aaYSg==}
     engines: {node: '>=6'}
 
-  oxlint-tsgolint@7.0.2009:
-    resolution: {integrity: sha512-KlIxq6cR8+O71Q9iUyFbkFat98FPfKwXMUIYXl91sdD2Cb4vBCDzviB9Yafk9OyUmYMGpqiDegn+aaGwHYCiog==}
+  oxlint-tsgolint@7.1.2000:
+    resolution: {integrity: sha512-68l34ESlIXFn0JtCinOxbQbGQLBUW26FNXMzyNFjNdpRdHcKGuWF9hbalDC5qaZyc9X1O4Uo3pIQj76GUJIHaA==}
     hasBin: true
 
   oxlint@1.98.0:
@@ -3394,8 +3404,8 @@ packages:
     resolution: {integrity: sha512-Ie3c3F+7WJOUCr0r8V8uEunY5Sj4PGFDoBZvFw7JmHJs/+H5GZK+GsIM8tHMcZy7c27Zj+U1NOcVzqlC7tBJpg==}
     engines: {node: 18 || 20 || >=22}
 
-  path-scurry@4.1.2:
-    resolution: {integrity: sha512-oq4e9nNEdqaaFQVKfx2agcXj8kQbUq0R3dHXYuI5vOUfDKgCamsNKqvpeEaCTJa2MkYSvsfH9s2RH0CSIzoBug==}
+  path-scurry@4.1.4:
+    resolution: {integrity: sha512-BbWFe6YCp4XxBVXBsoZwkQWr+hvVJnfVQNIQ8uE1OqLklAdM2WMRtY4qrMQZHyLT7bQPrkoA4HZB7grXy9vCRw==}
     engines: {node: 20 || >=22}
 
   pathe@2.0.3:
@@ -3502,8 +3512,8 @@ packages:
     resolution: {integrity: sha512-g6QUff04oZpHs0eG5p83rFLhHeV00ug/Yf9nZM6fLeUrPguBTkTQOdpAWWspMh55TZfVQDPaN3NQJfbVRAxdIw==}
     engines: {iojs: '>=1.0.0', node: '>=0.10.0'}
 
-  rimraf@6.1.5:
-    resolution: {integrity: sha512-gcNfGUwu0LdM82sEP6J43BqBEtmPXbUEFRqLx44N5QuWI/juZWh78V6op/0LAO0oEZF11+4niWgJqpzKdmpQVw==}
+  rimraf@6.1.6:
+    resolution: {integrity: sha512-pM3zwgzD1R0teSBwc/fPtyCmfdrU/xz6eS/3zK0obbTmDV1Pg50ep2qnSiXO4On71AMBgsSSrnET5U12OtYdlw==}
     engines: {node: 20 || >=22}
     hasBin: true
 
@@ -3858,10 +3868,6 @@ packages:
     resolution: {integrity: sha512-U6K7wa1t8jTZf7eoHJLKSNdHE0oi9r/+/4TSXWPSLQ2FSQVMYLR5TvzQHrYjwW/lLjq0eTm+pi8vWz4jSV7o4w==}
     engines: {node: '>=14.17.0'}
 
-  vscode-jsonrpc@3.6.2:
-    resolution: {integrity: sha512-T24Jb5V48e4VgYliUXMnZ379ItbrXgOimweKaJshD84z+8q7ZOZjJan0MeDe+Ugb+uqERDVV8SBmemaGMSMugA==}
-    engines: {node: '>=4.0.0 || >=6.0.0'}
-
   vscode-languageserver-protocol@3.18.7:
     resolution: {integrity: sha512-5oItSZDTTehe0zXzwJCFUMso6RfUb2FWVTFfQxAesV3nTbkY1hjW3O6q8872M9TACEXFcALaU5xU37sGudYI8g==}
 
@@ -3875,8 +3881,8 @@ packages:
     resolution: {integrity: sha512-H9kpIzliLfhF+zWpixEQErHqcLzu2dC4iWL4Wdvls0WVWRfsEABntsAInZvJ8eikmftjIeQiASWgR9Gt/2eGuQ==}
     hasBin: true
 
-  watchpack@2.8.0:
-    resolution: {integrity: sha512-4FxpPce9Z1mlqDKSKJDmsFrnlkQnWW41Ne3AnLGV1jQFNgzp4YJOw78Em68PiuWVPIzyc/4NwjU556BImZCT3w==}
+  watchpack@2.8.1:
+    resolution: {integrity: sha512-mZ6sbis7A4vftGDR/uoFvAveEMnang//rKk2WB0B34GtXt+p6yMS7lx23s7BozLpFRPlvHoLhjgI6CXns7w5Pg==}
     engines: {node: '>=10.13.0'}
 
   webidl-conversions@4.0.2:
@@ -3912,12 +3918,12 @@ packages:
     resolution: {integrity: sha512-hXXvrjtx2PLYx4qruKl+kyRSLc52V+cCvMxRjmKwoA+CBbbF5GfIBtR6kCvl0fYGqTUPKB+1ktVmTHqMOzgCBg==}
     engines: {node: '>=18.0.0'}
 
-  webpack-sources@3.8.0:
-    resolution: {integrity: sha512-b4GEBcvmxmkU8v5be9hcdtEKgV7TvtToOhCR/RZN2yqA5M02lAH00v1f7JzUhhmgcsrXFQXOYIeyHzdhHzItvQ==}
+  webpack-sources@3.8.1:
+    resolution: {integrity: sha512-OjcooOB+EABwfODAWGMN+SU8RLET9q1maeasrRq1gHprkMwRV0N6xwEOrZsHyZPuNFBaY6StBn9TZUIOgXPHig==}
     engines: {node: '>=10.13.0'}
 
-  webpack@5.113.0:
-    resolution: {integrity: sha512-q54iF0LNaAAdLEt3al9qMXC2zARvcx7LVKjHp+ExjCRkGx0M8TmawGHAXykXwofWzxhNzPTAh3kLVXvNg0El4A==}
+  webpack@5.114.1:
+    resolution: {integrity: sha512-4Qn2TjFK4qojchebykPuxbCMuivN1Ohzr7TtjfsnAsILgHoLBEhEXySI5TaHItJwJMpeyzXcMr889+tRVl5TSg==}
     engines: {node: '>=10.13.0'}
     hasBin: true
     peerDependencies:
@@ -3978,12 +3984,20 @@ packages:
     resolution: {integrity: sha512-rwu/ClNdSMpkSrUb+d6BRsSkLUq1fmfsY6TOpYzTwvwkg1/NRG85KBy3kq++A8LKQwX6lsu+aWad+2khvuXrqw==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=23}
 
+  yargs-parser@22.0.1:
+    resolution: {integrity: sha512-gkUDz4TQOR0uDZku22nSnyeaCEpfoKlTKLGH1T5dpNU25rDX185GjC0y2xupfLAX0V+cxwjAoqREmh9XWqv5vQ==}
+    engines: {node: ^20.19.0 || ^22.12.0 || >=23}
+
   yargs@17.7.2:
     resolution: {integrity: sha512-7dSzzRQ++CKnNI/krKnYRV7JKKPUXMEh61soaHKg9mrWEhzFWhFnxPxGl+69cD1Ou63C13NUPCnmIcrvqCuM6w==}
     engines: {node: '>=12'}
 
   yargs@18.2.0:
     resolution: {integrity: sha512-9OpKOLeaoNFecEp7P6iYbzze/5CqWoH7N3SMs/6y1XF4nMvFMspEGZzJ6uFi9MmQwXhyzqYoSEKO3tvA3Z/o2w==}
+    engines: {node: ^20.19.0 || ^22.12.0 || >=23}
+
+  yargs@18.2.1:
+    resolution: {integrity: sha512-0jkW1G4tKoGBS83KX29iv8yjnnfWi2mpl/llURSvX+ldzzowcb7yfhGNWtoInymcYjRSqh1n/ZfcuJZoc/fZfQ==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=23}
 
   yarn@1.22.22:
@@ -4013,12 +4027,12 @@ snapshots:
 
   '@azure-tools/tasks@3.0.255': {}
 
-  '@azure-tools/typespec-autorest@0.75.0(da533846a4e0e1f271c186cc4ce62361)':
+  '@azure-tools/typespec-autorest@0.75.0(2c8002d08bfab162fe9b9d0605ad1584)':
     dependencies:
-      '@azure-tools/typespec-azure-core': 0.75.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))(@typespec/rest@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35)))))
+      '@azure-tools/typespec-azure-core': 0.75.1(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))(@typespec/rest@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35)))))
       '@azure-tools/typespec-azure-examples': 0.3.0(@typespec/compiler@1.19.0(@types/node@22.15.35))
-      '@azure-tools/typespec-azure-resource-manager': 0.75.0(60bd5723932bd1298c9eb1115309b594)
-      '@azure-tools/typespec-client-generator-core': 0.75.1(d233a368a31300aae4761dcf43a806f8)
+      '@azure-tools/typespec-azure-resource-manager': 0.75.1(3a9037b2e7b8158df1424ae06eeeb5b6)
+      '@azure-tools/typespec-client-generator-core': 0.75.2(973f9de5b98e1a7d1f5cb6efe0539fb6)
       '@typespec/compiler': 1.19.0(@types/node@22.15.35)
       '@typespec/http': 1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35)))
       '@typespec/openapi': 1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))
@@ -4028,7 +4042,7 @@ snapshots:
     optionalDependencies:
       '@typespec/xml': 0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))
 
-  '@azure-tools/typespec-azure-core@0.75.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))(@typespec/rest@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35)))))':
+  '@azure-tools/typespec-azure-core@0.75.1(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))(@typespec/rest@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35)))))':
     dependencies:
       '@typespec/compiler': 1.19.0(@types/node@22.15.35)
       '@typespec/http': 1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35)))
@@ -4044,9 +4058,19 @@ snapshots:
     optionalDependencies:
       '@typespec/compiler': 1.19.0(@types/node@22.15.35)
 
-  '@azure-tools/typespec-azure-resource-manager@0.75.0(60bd5723932bd1298c9eb1115309b594)':
+  '@azure-tools/typespec-azure-examples@0.3.1(@typespec/compiler@1.19.0(@types/node@22.15.35))':
     dependencies:
-      '@azure-tools/typespec-azure-core': 0.75.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))(@typespec/rest@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35)))))
+      ajv: 8.20.0
+      ajv-formats: 3.0.1(ajv@8.20.0)
+      picocolors: 1.1.1
+      yaml: 2.9.1
+      yargs: 18.2.1
+    optionalDependencies:
+      '@typespec/compiler': 1.19.0(@types/node@22.15.35)
+
+  '@azure-tools/typespec-azure-resource-manager@0.75.1(3a9037b2e7b8158df1424ae06eeeb5b6)':
+    dependencies:
+      '@azure-tools/typespec-azure-core': 0.75.1(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))(@typespec/rest@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35)))))
       '@typespec/compiler': 1.19.0(@types/node@22.15.35)
       '@typespec/http': 1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35)))
       '@typespec/openapi': 1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))
@@ -4055,18 +4079,18 @@ snapshots:
       change-case: 5.4.4
       pluralize: 8.0.0
 
-  '@azure-tools/typespec-azure-rulesets@0.75.0(@azure-tools/typespec-azure-core@0.75.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))(@typespec/rest@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))))(@azure-tools/typespec-azure-resource-manager@0.75.0(60bd5723932bd1298c9eb1115309b594))(@azure-tools/typespec-client-generator-core@0.75.1(d233a368a31300aae4761dcf43a806f8))(@typespec/compiler@1.19.0(@types/node@22.15.35))':
+  '@azure-tools/typespec-azure-rulesets@0.75.1(@azure-tools/typespec-azure-core@0.75.1(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))(@typespec/rest@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))))(@azure-tools/typespec-azure-resource-manager@0.75.1(3a9037b2e7b8158df1424ae06eeeb5b6))(@azure-tools/typespec-client-generator-core@0.75.2(973f9de5b98e1a7d1f5cb6efe0539fb6))(@typespec/compiler@1.19.0(@types/node@22.15.35))':
     dependencies:
-      '@azure-tools/typespec-azure-core': 0.75.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))(@typespec/rest@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35)))))
-      '@azure-tools/typespec-azure-resource-manager': 0.75.0(60bd5723932bd1298c9eb1115309b594)
-      '@azure-tools/typespec-client-generator-core': 0.75.1(d233a368a31300aae4761dcf43a806f8)
+      '@azure-tools/typespec-azure-core': 0.75.1(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))(@typespec/rest@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35)))))
+      '@azure-tools/typespec-azure-resource-manager': 0.75.1(3a9037b2e7b8158df1424ae06eeeb5b6)
+      '@azure-tools/typespec-client-generator-core': 0.75.2(973f9de5b98e1a7d1f5cb6efe0539fb6)
       '@typespec/compiler': 1.19.0(@types/node@22.15.35)
 
-  '@azure-tools/typespec-client-generator-core@0.75.1(d233a368a31300aae4761dcf43a806f8)':
+  '@azure-tools/typespec-client-generator-core@0.75.2(973f9de5b98e1a7d1f5cb6efe0539fb6)':
     dependencies:
-      '@azure-tools/typespec-azure-core': 0.75.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))(@typespec/rest@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35)))))
-      '@azure-tools/typespec-azure-examples': 0.3.0(@typespec/compiler@1.19.0(@types/node@22.15.35))
-      '@azure-tools/typespec-azure-resource-manager': 0.75.0(60bd5723932bd1298c9eb1115309b594)
+      '@azure-tools/typespec-azure-core': 0.75.1(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))))(@typespec/rest@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35)))))
+      '@azure-tools/typespec-azure-examples': 0.3.1(@typespec/compiler@1.19.0(@types/node@22.15.35))
+      '@azure-tools/typespec-azure-resource-manager': 0.75.1(3a9037b2e7b8158df1424ae06eeeb5b6)
       '@typespec/compiler': 1.19.0(@types/node@22.15.35)
       '@typespec/events': 0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35))
       '@typespec/http': 1.19.0(@typespec/compiler@1.19.0(@types/node@22.15.35))(@typespec/streams@0.89.0(@typespec/compiler@1.19.0(@types/node@22.15.35)))
@@ -4141,7 +4165,7 @@ snapshots:
     dependencies:
       '@babel/compat-data': 7.29.7
       '@babel/helper-validator-option': 7.29.7
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       lru-cache: 5.1.1
       semver: 6.3.2
 
@@ -4378,7 +4402,7 @@ snapshots:
     optionalDependencies:
       '@types/node': 22.15.35
 
-  '@isaacs/nonrecursive-glob-match@1.1.0': {}
+  '@isaacs/nonrecursive-glob-match@1.1.9': {}
 
   '@istanbuljs/load-nyc-config@1.1.0':
     dependencies:
@@ -4794,22 +4818,22 @@ snapshots:
       '@octokit/request-error': 7.1.0
       '@octokit/webhooks-methods': 6.0.0
 
-  '@oxlint-tsgolint/darwin-arm64@7.0.2009':
+  '@oxlint-tsgolint/darwin-arm64@7.1.2000':
     optional: true
 
-  '@oxlint-tsgolint/darwin-x64@7.0.2009':
+  '@oxlint-tsgolint/darwin-x64@7.1.2000':
     optional: true
 
-  '@oxlint-tsgolint/linux-arm64@7.0.2009':
+  '@oxlint-tsgolint/linux-arm64@7.1.2000':
     optional: true
 
-  '@oxlint-tsgolint/linux-x64@7.0.2009':
+  '@oxlint-tsgolint/linux-x64@7.1.2000':
     optional: true
 
-  '@oxlint-tsgolint/win32-arm64@7.0.2009':
+  '@oxlint-tsgolint/win32-arm64@7.1.2000':
     optional: true
 
-  '@oxlint-tsgolint/win32-x64@7.0.2009':
+  '@oxlint-tsgolint/win32-x64@7.1.2000':
     optional: true
 
   '@oxlint/binding-android-arm-eabi@1.98.0':
@@ -5470,7 +5494,7 @@ snapshots:
 
   balanced-match@4.0.4: {}
 
-  baseline-browser-mapping@2.11.44: {}
+  baseline-browser-mapping@2.11.46: {}
 
   before-after-hook@4.0.0: {}
 
@@ -5481,7 +5505,7 @@ snapshots:
       balanced-match: 1.0.2
       concat-map: 0.0.1
 
-  brace-expansion@5.1.4:
+  brace-expansion@5.1.6:
     dependencies:
       balanced-match: 4.0.4
 
@@ -5489,13 +5513,13 @@ snapshots:
     dependencies:
       fill-range: 7.1.1
 
-  browserslist@4.29.6:
+  browserslist@4.30.0:
     dependencies:
-      baseline-browser-mapping: 2.11.44
-      caniuse-lite: 1.0.30001833
-      electron-to-chromium: 1.5.506
-      node-releases: 2.0.69
-      update-browserslist-db: 1.4.0(browserslist@4.29.6)
+      baseline-browser-mapping: 2.11.46
+      caniuse-lite: 1.0.30001835
+      electron-to-chromium: 1.5.513
+      node-releases: 2.0.70
+      update-browserslist-db: 1.4.0(browserslist@4.30.0)
 
   bs-logger@0.2.6:
     dependencies:
@@ -5513,7 +5537,7 @@ snapshots:
 
   camelcase@6.3.0: {}
 
-  caniuse-lite@1.0.30001833: {}
+  caniuse-lite@1.0.30001835: {}
 
   chalk@4.1.2:
     dependencies:
@@ -5600,14 +5624,14 @@ snapshots:
       graceful-fs: 4.2.12
       p-event: 6.0.1
 
-  copy-webpack-plugin@14.0.0(webpack@5.113.0):
+  copy-webpack-plugin@14.0.0(webpack@5.114.1):
     dependencies:
       glob-parent: 6.0.2
       normalize-path: 3.0.0
       schema-utils: 4.3.3
       serialize-javascript: 7.1.4
       tinyglobby: 0.2.17
-      webpack: 5.113.0(webpack-cli@7.3.3)
+      webpack: 5.114.1(webpack-cli@7.3.3)
 
   core-util-is@1.0.3: {}
 
@@ -5652,7 +5676,7 @@ snapshots:
 
   diff@4.0.4: {}
 
-  electron-to-chromium@1.5.506: {}
+  electron-to-chromium@1.5.513: {}
 
   emittery@0.13.1: {}
 
@@ -5660,7 +5684,7 @@ snapshots:
 
   emoji-regex@8.0.0: {}
 
-  enhanced-resolve@5.27.2:
+  enhanced-resolve@5.27.3:
     dependencies:
       graceful-fs: 4.2.12
       tapable: 2.3.6
@@ -5821,20 +5845,20 @@ snapshots:
 
   glob@14.0.8:
     dependencies:
-      minimatch: 11.0.13
+      minimatch: 11.0.20
       minipass: 7.1.3
       path-scurry: 3.0.3
 
   glob@14.0.9:
     dependencies:
-      minimatch: 11.0.13
+      minimatch: 11.0.20
       minipass: 7.1.3
       path-scurry: 3.0.3
 
-  glob@15.0.5:
+  glob@15.0.9:
     dependencies:
-      minimatch: 11.0.13
-      path-scurry: 4.1.2
+      minimatch: 11.0.20
+      path-scurry: 4.1.4
 
   globby@16.2.0:
     dependencies:
@@ -6412,10 +6436,10 @@ snapshots:
 
   mimic-fn@2.1.0: {}
 
-  minimatch@11.0.13:
+  minimatch@11.0.20:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.0
-      brace-expansion: 5.1.4
+      '@isaacs/nonrecursive-glob-match': 1.1.9
+      brace-expansion: 5.1.6
 
   minimatch@3.1.5:
     dependencies:
@@ -6423,12 +6447,12 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  minimizer-webpack-plugin@5.16.1(webpack@5.113.0):
+  minimizer-webpack-plugin@5.16.2(webpack@5.114.1):
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.7(webpack@5.113.0)
+      schema-utils: 4.8.7(webpack@5.114.1)
       terser: 5.51.4
-      webpack: 5.113.0(webpack-cli@7.3.3)
+      webpack: 5.114.1(webpack-cli@7.3.3)
 
   minipass@7.1.3: {}
 
@@ -6456,7 +6480,7 @@ snapshots:
 
   node-int64@0.4.0: {}
 
-  node-releases@2.0.69: {}
+  node-releases@2.0.70: {}
 
   normalize-path@3.0.0: {}
 
@@ -6489,16 +6513,16 @@ snapshots:
     dependencies:
       mimic-fn: 2.1.0
 
-  oxlint-tsgolint@7.0.2009:
+  oxlint-tsgolint@7.1.2000:
     optionalDependencies:
-      '@oxlint-tsgolint/darwin-arm64': 7.0.2009
-      '@oxlint-tsgolint/darwin-x64': 7.0.2009
-      '@oxlint-tsgolint/linux-arm64': 7.0.2009
-      '@oxlint-tsgolint/linux-x64': 7.0.2009
-      '@oxlint-tsgolint/win32-arm64': 7.0.2009
-      '@oxlint-tsgolint/win32-x64': 7.0.2009
+      '@oxlint-tsgolint/darwin-arm64': 7.1.2000
+      '@oxlint-tsgolint/darwin-x64': 7.1.2000
+      '@oxlint-tsgolint/linux-arm64': 7.1.2000
+      '@oxlint-tsgolint/linux-x64': 7.1.2000
+      '@oxlint-tsgolint/win32-arm64': 7.1.2000
+      '@oxlint-tsgolint/win32-x64': 7.1.2000
 
-  oxlint@1.98.0(oxlint-tsgolint@7.0.2009):
+  oxlint@1.98.0(oxlint-tsgolint@7.1.2000):
     optionalDependencies:
       '@oxlint/binding-android-arm-eabi': 1.98.0
       '@oxlint/binding-android-arm64': 1.98.0
@@ -6519,7 +6543,7 @@ snapshots:
       '@oxlint/binding-win32-arm64-msvc': 1.98.0
       '@oxlint/binding-win32-ia32-msvc': 1.98.0
       '@oxlint/binding-win32-x64-msvc': 1.98.0
-      oxlint-tsgolint: 7.0.2009
+      oxlint-tsgolint: 7.1.2000
 
   p-event@6.0.1:
     dependencies:
@@ -6569,7 +6593,7 @@ snapshots:
       lru-cache: 11.6.0
       minipass: 7.1.3
 
-  path-scurry@4.1.2: {}
+  path-scurry@4.1.4: {}
 
   pathe@2.0.3: {}
 
@@ -6651,9 +6675,9 @@ snapshots:
 
   reusify@1.1.0: {}
 
-  rimraf@6.1.5:
+  rimraf@6.1.6:
     dependencies:
-      glob: 15.0.5
+      glob: 15.0.9
       package-json-from-dist: 1.0.1
 
   run-parallel@1.2.0:
@@ -6669,14 +6693,14 @@ snapshots:
       ajv-formats: 2.1.1(ajv@8.20.0)
       ajv-keywords: 5.1.0(ajv@8.20.0)
 
-  schema-utils@4.8.7(webpack@5.113.0):
+  schema-utils@4.8.7(webpack@5.114.1):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.20.0
       ajv-formats: 3.0.1(ajv@8.20.0)
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
-      webpack: 5.113.0(webpack-cli@7.3.3)
+      webpack: 5.114.1(webpack-cli@7.3.3)
 
   semver@6.3.2: {}
 
@@ -6807,7 +6831,7 @@ snapshots:
     dependencies:
       '@istanbuljs/schema': 0.1.6
       glob: 14.0.9
-      minimatch: 11.0.13
+      minimatch: 11.0.20
 
   tinyglobby@0.2.17:
     dependencies:
@@ -6848,13 +6872,13 @@ snapshots:
       babel-jest: 30.5.2(@babel/core@7.29.7)
       jest-util: 30.5.1
 
-  ts-loader@9.6.2(typescript@5.8.3)(webpack@5.113.0):
+  ts-loader@9.6.2(typescript@5.8.3)(webpack@5.114.1):
     dependencies:
       chalk: 4.1.2
       picomatch: 4.0.7
       source-map: 0.7.6
       typescript: 5.8.3
-      webpack: 5.113.0(webpack-cli@7.3.3)
+      webpack: 5.114.1(webpack-cli@7.3.3)
 
   ts-morph@13.0.3:
     dependencies:
@@ -6974,9 +6998,9 @@ snapshots:
       '@unrs/resolver-binding-win32-ia32-msvc': 1.13.0
       '@unrs/resolver-binding-win32-x64-msvc': 1.13.0
 
-  update-browserslist-db@1.4.0(browserslist@4.29.6):
+  update-browserslist-db@1.4.0(browserslist@4.30.0):
     dependencies:
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       escalade: 3.2.0
       picocolors: 1.1.1
 
@@ -6994,8 +7018,6 @@ snapshots:
 
   vscode-jsonrpc@10.0.2: {}
 
-  vscode-jsonrpc@3.6.2: {}
-
   vscode-languageserver-protocol@3.18.7:
     dependencies:
       vscode-jsonrpc: 10.0.2
@@ -7009,20 +7031,20 @@ snapshots:
     dependencies:
       vscode-languageserver-protocol: 3.18.7
 
-  watchpack@2.8.0:
+  watchpack@2.8.1:
     dependencies:
       graceful-fs: 4.2.12
 
   webidl-conversions@4.0.2: {}
 
-  webpack-cli@7.3.3(js-yaml@4.3.2)(json5@2.2.3)(webpack@5.113.0):
+  webpack-cli@7.3.3(js-yaml@4.3.2)(json5@2.2.3)(webpack@5.114.1):
     dependencies:
       '@discoveryjs/json-ext': 1.1.0
       commander: 14.0.3
       envinfo: 7.21.0
       interpret: 3.1.1
       rechoir: 1.0.0
-      webpack: 5.113.0(webpack-cli@7.3.3)
+      webpack: 5.114.1(webpack-cli@7.3.3)
       webpack-merge: 6.0.1
     optionalDependencies:
       js-yaml: 4.3.2
@@ -7034,28 +7056,28 @@ snapshots:
       flat: 5.0.2
       wildcard: 2.0.1
 
-  webpack-sources@3.8.0: {}
+  webpack-sources@3.8.1: {}
 
-  webpack@5.113.0(webpack-cli@7.3.3):
+  webpack@5.114.1(webpack-cli@7.3.3):
     dependencies:
       '@types/estree': 1.0.11
       '@types/json-schema': 7.0.15
       '@webassemblyjs/ast': 1.14.1
       '@webassemblyjs/wasm-edit': 1.14.1
       '@webassemblyjs/wasm-parser': 1.14.1
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       chrome-trace-event: 1.0.4
-      enhanced-resolve: 5.27.2
+      enhanced-resolve: 5.27.3
       events: 3.3.0
       graceful-fs: 4.2.12
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.16.1(webpack@5.113.0)
-      schema-utils: 4.8.7(webpack@5.113.0)
+      minimizer-webpack-plugin: 5.16.2(webpack@5.114.1)
+      schema-utils: 4.8.7(webpack@5.114.1)
       tapable: 2.3.6
-      watchpack: 2.8.0
-      webpack-sources: 3.8.0
+      watchpack: 2.8.1
+      webpack-sources: 3.8.1
     optionalDependencies:
-      webpack-cli: 7.3.3(js-yaml@4.3.2)(json5@2.2.3)(webpack@5.113.0)
+      webpack-cli: 7.3.3(js-yaml@4.3.2)(json5@2.2.3)(webpack@5.114.1)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
@@ -7119,6 +7141,8 @@ snapshots:
 
   yargs-parser@22.0.0: {}
 
+  yargs-parser@22.0.1: {}
+
   yargs@17.7.2:
     dependencies:
       cliui: 8.0.1
@@ -7137,6 +7161,15 @@ snapshots:
       string-width: 8.3.0
       y18n: 5.0.8
       yargs-parser: 22.0.0
+
+  yargs@18.2.1:
+    dependencies:
+      cliui: 9.0.1
+      escalade: 3.2.0
+      get-caller-file: 2.0.5
+      string-width: 8.3.0
+      y18n: 5.0.8
+      yargs-parser: 22.0.1
 
   yarn@1.22.22: {}
 

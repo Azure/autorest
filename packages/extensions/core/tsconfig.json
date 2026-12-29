@@ -1,6 +1,7 @@
 {
   "extends": "../../../tsconfig.base.json",
   "compilerOptions": {
+    "module": "node16",
     "outDir": "dist",
     "tsBuildInfoFile": "temp/.tsbuildinfo",
     "types": ["node", "jest"]
