@@ -18,7 +18,7 @@ import {
 } from "@azure-tools/datastore";
 import { ensureIsFolderUri } from "@azure-tools/uri";
 import { RawSourceMap } from "source-map";
-import { CancellationToken, createMessageConnection } from "vscode-jsonrpc";
+import { CancellationToken, createMessageConnection } from "vscode-jsonrpc/node";
 import { Artifact } from "../artifact";
 import { AutorestContext } from "../context";
 import { EventEmitter } from "../events";
