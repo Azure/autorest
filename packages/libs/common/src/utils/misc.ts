@@ -1,3 +1,15 @@
+import { homedir } from "os";
+
+const homeDirectory = homedir();
+
+export function expandHomeDirectory(filePath: string): string {
+  if (typeof filePath !== "string") {
+    throw new TypeError(`Expected a string, got ${typeof filePath}`);
+  }
+
+  return homeDirectory && /^~(?=$|[/\\])/.test(filePath) ? homeDirectory + filePath.slice(1) : filePath;
+}
+
 export function isDefined<T>(value: T | undefined | null): value is T {
   return <T>value !== undefined && <T>value !== null;
 }
