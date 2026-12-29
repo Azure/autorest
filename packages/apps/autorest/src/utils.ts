@@ -1,10 +1,16 @@
 import { dirname, join, resolve } from "path";
-import { AutorestLogger, AutorestSyncLogger, ConsoleLoggerSink, IAutorestLogger, LoggerSink } from "@autorest/common";
+import {
+  AutorestLogger,
+  AutorestSyncLogger,
+  ConsoleLoggerSink,
+  IAutorestLogger,
+  LoggerSink,
+  expandHomeDirectory,
+} from "@autorest/common";
 import { AutorestConfiguration, AutorestNormalizedConfiguration, ConfigurationLoader } from "@autorest/configuration";
 import { isFile } from "@azure-tools/async-io";
 import { createFileOrFolderUri, createFolderUri, resolveUri } from "@azure-tools/uri";
 import chalk from "chalk";
-import untildify from "untildify";
 import { checkForAutoRestUpdate } from "./actions";
 import { AutorestArgs } from "./args";
 import { extensionManager, networkEnabled, selectVersion } from "./autorest-as-a-service";
@@ -59,7 +65,7 @@ export async function loadConfig(sink: LoggerSink, args: AutorestArgs): Promise<
 export async function resolvePathForLocalVersion(requestedVersion: string | null): Promise<string | undefined> {
   try {
     const localVersion = requestedVersion
-      ? resolve(untildify(requestedVersion))
+      ? resolve(expandHomeDirectory(requestedVersion))
       : dirname(nodeRequire.resolve("@autorest/core/package.json"));
 
     return (await isFile(join(localVersion, "package.json"))) ? localVersion : undefined;
