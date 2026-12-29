@@ -1,10 +1,10 @@
-import { createMessageConnection, RequestType0, RequestType2 } from "vscode-jsonrpc";
+import { createMessageConnection, RequestType0, RequestType2 } from "vscode-jsonrpc/node";
 import { AutorestExtensionHost, AutorestExtensionRpcHost } from "./extension-host";
 import { Channel } from "./types";
 
 namespace IAutoRestPluginTargetTypes {
-  export const GetPluginNames = new RequestType0<Array<string>, Error, void>("GetPluginNames");
-  export const Process = new RequestType2<string, string, boolean, Error, void>("Process");
+  export const GetPluginNames = new RequestType0<Array<string>, Error>("GetPluginNames");
+  export const Process = new RequestType2<string, string, boolean, Error>("Process");
 }
 
 export type AutoRestPluginHandler = (initiator: AutorestExtensionHost) => Promise<void>;

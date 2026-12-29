@@ -49,10 +49,10 @@
   },
   "devDependencies": {
     "@azure-tools/typespec-autorest": "^0.75.0",
-    "@azure-tools/typespec-azure-core": "^0.75.0",
-    "@azure-tools/typespec-azure-resource-manager": "^0.75.0",
-    "@azure-tools/typespec-azure-rulesets": "^0.75.0",
-    "@azure-tools/typespec-client-generator-core": "^0.75.0",
+    "@azure-tools/typespec-azure-core": "^0.75.1",
+    "@azure-tools/typespec-azure-resource-manager": "^0.75.1",
+    "@azure-tools/typespec-azure-rulesets": "^0.75.1",
+    "@azure-tools/typespec-client-generator-core": "^0.75.2",
     "@types/fs-extra": "^11.0.4",
     "@types/lodash": "^4.17.28",
     "@types/node": "~22.15.19",
@@ -70,11 +70,11 @@
     "autorest": "workspace:~",
     "chalk": "^4.1.0",
     "fs-extra": "^11.4.1",
-    "rimraf": "^6.1.5",
+    "rimraf": "^6.1.6",
     "ts-loader": "~10.0.0",
     "tsx": "^4.23.16",
     "typescript": "~7.1.2",
-    "webpack": "~5.113.0",
+    "webpack": "~5.114.1",
     "webpack-cli": "~7.3.3"
   }
 }

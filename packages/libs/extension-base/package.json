@@ -9,7 +9,7 @@
   },
   "typings": "./dist/index.d.ts",
   "engines": {
-    "node": ">=12.0.0"
+    "node": ">=14.17.0"
   },
   "scripts": {
     "watch": "tsc -p tsconfig.build.json --watch",
@@ -31,12 +31,12 @@
   "devDependencies": {
     "@types/js-yaml": "~4.0.0",
     "@types/node": "~22.15.19",
-    "rimraf": "^6.1.5",
+    "rimraf": "^6.1.6",
     "typescript": "~7.1.2"
   },
   "dependencies": {
     "js-yaml": "^4.3.0",
-    "vscode-jsonrpc": "^3.5.0",
+    "vscode-jsonrpc": "^10.0.2",
     "@azure-tools/codegen": "workspace:~"
   }
 }
