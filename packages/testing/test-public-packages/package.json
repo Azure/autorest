@@ -36,6 +36,6 @@
     "@types/node": "~26.6.12",
     "@types/source-map-support": "^0.5.3",
     "rimraf": "^6.1.6",
-    "typescript": "~5.8.3"
+    "typescript": "~7.1.2"
   }
 }

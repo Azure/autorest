@@ -11,13 +11,14 @@
   "license": "MIT",
   "packageManager": "pnpm@10.34.1",
   "engines": {
-    "node": ">=22.0.0"
+    "node": ">=22.12.0"
   },
   "scripts": {
     "build": "pnpm -r run build",
     "rebuild": "pnpm run clean && pnpm run build",
     "clean": "pnpm -r run clean",
-    "test:ci": "pnpm -r run test:ci",
+    "test:ci": "pnpm run typecheck:tests && pnpm -r run test:ci",
+    "typecheck:tests": "pnpm --filter '!@autorest/schemas' -r exec tsc --noEmit --tsBuildInfoFile temp/.test.tsbuildinfo",
     "lint": "oxlint packages",
     "lint:fix": "pnpm run lint --fix",
     "format": "prettier --write --config .prettierrc.yml --ignore-path .prettierignore \"**/*.{ts,mts,js,cjs,mjs,json,yml,yaml,cadl,tsp,md}\"",
@@ -30,10 +31,12 @@
   "devDependencies": {
     "@chronus/chronus": "^1.5.1",
     "@chronus/github": "^1.2.1",
+    "@swc/core": "^1.16.32",
+    "@swc/jest": "^0.2.39",
     "oxlint": "1.98.0",
     "oxlint-tsgolint": "^7.1.2000",
     "prettier": "~3.10.3",
-    "typescript": "~5.8.3"
+    "typescript": "~7.1.2"
   },
   "pnpm": {
     "overrides": {

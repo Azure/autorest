@@ -1,7 +1,7 @@
 import util from "util";
 import { DataHandle } from "@azure-tools/datastore";
 import { JsonRef, parseJsonRef, stringifyJsonRef } from "@azure-tools/jsonschema";
-import oai3, { dereference, Refable } from "@azure-tools/openapi";
+import { dereference, type Model, type Refable } from "@azure-tools/openapi";
 import { AutorestContext } from "../../context";
 import { PipelinePlugin } from "../../pipeline/common";
 import { validateOpenAPISemantics } from "./semantics-validation";
@@ -15,10 +15,10 @@ export function createSemanticValidationPlugin(): PipelinePlugin {
     }
     const inputs = await Promise.all((await input.enum()).map(async (x) => input.readStrict(x)));
 
-    const specMap = new Map<string, { spec: oai3.Model; file: DataHandle }>();
+    const specMap = new Map<string, { spec: Model; file: DataHandle }>();
 
     for (const file of inputs) {
-      const spec = await file.readObject<oai3.Model>();
+      const spec = await file.readObject<Model>();
       specMap.set(file.identity[0], { spec, file });
     }
 

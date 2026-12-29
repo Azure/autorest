@@ -5,8 +5,8 @@
   "main": "dist/main.js",
   "typings": "dist/main.d.ts",
   "scripts": {
-    "generate": "ts-node ./test/utils/generate-typespec.ts generate",
-    "generate:validate": "ts-node ./test/utils/generate-typespec.ts generate swagger",
+    "generate": "tsx ./test/utils/generate-typespec.ts generate",
+    "generate:validate": "tsx ./test/utils/generate-typespec.ts generate swagger",
     "test": "echo \"Error: no test specified\" && exit 1",
     "test:ci": "npm run generate:validate && node ./test/utils/check-clean-tree.js",
     "clean": "rimraf ./dist ./temp",
@@ -71,9 +71,9 @@
     "chalk": "^4.1.0",
     "fs-extra": "^11.4.1",
     "rimraf": "^6.1.6",
-    "ts-loader": "~9.6.2",
-    "ts-node": "^10.9.1",
-    "typescript": "~5.8.3",
+    "ts-loader": "~10.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "~7.1.2",
     "webpack": "~5.114.1",
     "webpack-cli": "~7.3.3"
   }

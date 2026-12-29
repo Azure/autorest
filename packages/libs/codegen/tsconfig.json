@@ -3,7 +3,7 @@
   "compilerOptions": {
     "outDir": "dist",
     "tsBuildInfoFile": "temp/.tsbuildinfo",
-    "types": ["jest"]
+    "types": ["node", "jest"]
   },
   "include": ["src/**/*.ts", "test/**/*.ts"]
 }

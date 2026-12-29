@@ -1,8 +1,8 @@
-import oai3, { ParameterLocation } from "@azure-tools/openapi";
+import { ParameterLocation, type Model } from "@azure-tools/openapi";
 import { SemanticErrorCodes } from "../types";
 import { validatePaths } from "./paths-validator";
 
-const baseModel: oai3.Model = {
+const baseModel: Model = {
   info: {
     title: "Semantic Validation Unit Tests",
     version: "1.0",

@@ -1,4 +1,4 @@
-import oai3 from "@azure-tools/openapi";
+import type * as oai3 from "@azure-tools/openapi";
 import { ResolveReferenceFn, SemanticError } from "./types";
 import { createReferenceResolver } from "./utils";
 import { validateDiscriminator, validateOutdatedExtensions, validatePaths, validateRefsSiblings } from "./validators";

@@ -1,16 +1,24 @@
 import { Session } from "@autorest/extension-base";
-import oai3, { dereference, Dereferenced, isReference, JsonType, Schema } from "@azure-tools/openapi";
+import {
+  dereference,
+  isReference,
+  JsonType,
+  type Dereferenced,
+  type Model,
+  type OpenAPI3Document,
+  type Schema,
+} from "@azure-tools/openapi";
 import { groupBy } from "lodash";
 import { ModelerFourOptions } from "modeler/modelerfour-options";
 import { getDiff, rdiffResult } from "recursive-diff";
 
 export class DuplicateSchemaMerger {
   public constructor(
-    private session: Session<oai3.Model>,
+    private session: Session<Model>,
     private options: ModelerFourOptions,
   ) {}
 
-  public findDuplicateSchemas(spec: oai3.Model): oai3.Model {
+  public findDuplicateSchemas(spec: Model): Model {
     if (!spec.components?.schemas) {
       return spec;
     }
@@ -37,7 +45,7 @@ export class DuplicateSchemaMerger {
    * @param spec OpenAPI Spec.
    * @returns Map of schema name to schema using this name.
    */
-  private groupSchemasByName(spec: oai3.Model): { [name: string]: DereferencedSchema[] } {
+  private groupSchemasByName(spec: Model): { [name: string]: DereferencedSchema[] } {
     const schemas = Object.entries(spec.components?.schemas ?? []).map(([key, value]) => ({
       key: key,
       value: dereference(spec, value),
@@ -50,7 +58,7 @@ export class DuplicateSchemaMerger {
     );
   }
 
-  private findAndRemoveDuplicateSchemas(spec: oai3.Model): { spec: oai3.Model; removedCount: number } {
+  private findAndRemoveDuplicateSchemas(spec: Model): { spec: Model; removedCount: number } {
     const dupedNames = this.groupSchemasByName(spec);
 
     let count = 0;
@@ -70,7 +78,7 @@ export class DuplicateSchemaMerger {
    * Find the differences between schemas with the same name and convert those to errors.
    * @param spec Spec
    */
-  private findDifferentSchemasWithSameName(spec: oai3.Model) {
+  private findDifferentSchemasWithSameName(spec: Model) {
     const dupedNames = this.groupSchemasByName(spec);
     const errors = new Set<string>();
     for (const [name, schemas] of Object.entries(dupedNames)) {
@@ -110,10 +118,10 @@ export class DuplicateSchemaMerger {
   }
 
   private resolveDuplicateSchemas(
-    spec: oai3.Model,
+    spec: Model,
     name: string,
     schemas: DereferencedSchema[],
-  ): { spec: oai3.Model; removedCount: number } {
+  ): { spec: Model; removedCount: number } {
     const [baseSchema, ...otherSchemas] = schemas;
     const sameSchemas = otherSchemas.filter((otherSchema) => {
       const diff = diffSchemas(baseSchema.value.instance, otherSchema.value.instance);
@@ -128,7 +136,7 @@ export class DuplicateSchemaMerger {
     };
   }
 
-  private removeDuplicateSchemas(spec: oai3.Model, name: string, schemas: DereferencedSchema[]): oai3.Model {
+  private removeDuplicateSchemas(spec: Model, name: string, schemas: DereferencedSchema[]): Model {
     const { keep: schemaToKeep, remove: schemasToRemove } = this.findSchemaToRemove(spec, schemas);
     const newSpec = this.replaceRefs(spec, schemaToKeep, schemasToRemove);
 
@@ -169,7 +177,7 @@ export class DuplicateSchemaMerger {
     return newSpec;
   }
 
-  private replaceRefs(spec: oai3.Model, schemaToKeep: DereferencedSchema, schemasToRemove: DereferencedSchema[]) {
+  private replaceRefs(spec: Model, schemaToKeep: DereferencedSchema, schemasToRemove: DereferencedSchema[]) {
     const newRef = `#/components/schemas/${schemaToKeep.key}`;
     const refsToReplace = new Set(schemasToRemove.map((x) => `#/components/schemas/${x.key}`));
     visit(spec, (node) => {
@@ -189,7 +197,7 @@ export class DuplicateSchemaMerger {
    * @returns Schema to keep and list of schema to remove.
    */
   private findSchemaToRemove(
-    spec: oai3.OpenAPI3Document,
+    spec: OpenAPI3Document,
     schemas: DereferencedSchema[],
   ): { keep: DereferencedSchema; remove: DereferencedSchema[] } {
     const nonRefSchema = schemas.find(({ key }) => {
@@ -264,7 +272,7 @@ function visit(obj: any, visitor: (obj: any) => boolean) {
  * @param otherSchema Schema to compare
  * @returns List of differences.
  */
-function diffSchemas(baseSchema: oai3.Schema, otherSchema: oai3.Schema): rdiffResult[] {
+function diffSchemas(baseSchema: Schema, otherSchema: Schema): rdiffResult[] {
   return getDiff(baseSchema, otherSchema, true).filter(
     (x) => x.path[0] !== "description" && x.path[0] !== "x-ms-metadata",
   );

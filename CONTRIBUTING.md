@@ -12,7 +12,7 @@ permission to publish AutoRest's npm packages.
 
 ## Requirements
 
-- `node` (LTS recommended)
+- Node.js 22.12 or newer (LTS recommended)
   - **On windows**: Make sure to choose to install the native build dependencies in the setup
   - Alternatively follow instruction here https://github.com/nodejs/node-gyp
 - `python` 3.x
@@ -62,7 +62,8 @@ pnpm run watch
 
 ## Test
 
-Test framework we used is [jest](https://jestjs.io/)
+Tests run with [Jest](https://jestjs.io/) and use SWC to transform TypeScript.
+`pnpm test:ci` also type-checks the test sources with TypeScript; run `pnpm typecheck:tests` to check types independently after building.
 
 To run the test on the built product you have 2 options:
 
@@ -81,7 +82,7 @@ cd packages/<type>/<package>/
 # Run test in interactive mode
 npm test
 
-# Alternatively you can run them once with coverage(Same as pnpm test:ci)
+# Alternatively, run this package's tests once with coverage
 npm run test:ci
 ```
 

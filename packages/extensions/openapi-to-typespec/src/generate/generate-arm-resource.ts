@@ -1,4 +1,4 @@
-import { Case } from "change-case-all";
+import type { Case as ChangeCase } from "change-case-all" with { "resolution-mode": "import" };
 import _ from "lodash";
 import pluralize from "pluralize";
 import {
@@ -24,6 +24,9 @@ import {
 import { generateSuppressions } from "../utils/suppressions";
 import { generateParameters } from "./generate-operations";
 import { generateParameter } from "./generate-parameter";
+
+// oxlint-disable-next-line typescript/no-require-imports -- Use the CommonJS runtime export with the ESM declarations.
+const { Case }: { Case: typeof ChangeCase } = require("change-case-all");
 
 const logger = () => getLogger("generate-arm-resource");
 
