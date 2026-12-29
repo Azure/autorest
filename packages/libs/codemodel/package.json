@@ -34,7 +34,7 @@
   "readme": "https://github.com/Azure/autorest/tree/main/packages/libs/codemodel/readme.md",
   "devDependencies": {
     "@types/js-yaml": "~4.0.0",
-    "@types/node": "~22.15.19",
+    "@types/node": "~26.6.12",
     "tinyglobby": "^0.2.16",
     "rimraf": "^6.1.6",
     "ts-morph": "~13.0.3",
