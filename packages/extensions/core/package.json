@@ -3,7 +3,7 @@
   "version": "3.10.9",
   "description": "AutoRest Core Module",
   "engines": {
-    "node": ">=12.0.0"
+    "node": ">=14.17.0"
   },
   "repository": {
     "type": "git",
@@ -73,7 +73,7 @@
     "ts-jest": "^29.4.15",
     "ts-loader": "~9.6.2",
     "typescript": "~5.8.3",
-    "vscode-jsonrpc": "^3.5.0",
+    "vscode-jsonrpc": "^10.0.2",
     "webpack-cli": "~7.3.3",
     "webpack": "~5.114.1",
     "yaml-ast-parser": "0.0.43"

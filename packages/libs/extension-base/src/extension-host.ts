@@ -4,18 +4,12 @@ import { AutorestExtensionLogger } from "./extension-logger";
 import { Mapping, Message, RawSourceMap, Channel } from "./types";
 
 namespace IAutoRestPluginInitiatorTypes {
-  export const ReadFile = new RequestType2<string, string, string, Error, void>("ReadFile");
-  export const GetValue = new RequestType2<string, string, any, Error, void>("GetValue");
-  export const ListInputs = new RequestType2<string, string | undefined, Array<string>, Error, void>("ListInputs");
-  export const ProtectFiles = new NotificationType2<string, string, void>("ProtectFiles");
-  export const WriteFile = new NotificationType4<
-    string,
-    string,
-    string,
-    Array<Mapping> | RawSourceMap | undefined,
-    void
-  >("WriteFile");
-  export const Message = new NotificationType2<string, Message, void>("Message");
+  export const ReadFile = new RequestType2<string, string, string, Error>("ReadFile");
+  export const GetValue = new RequestType2<string, string, any, Error>("GetValue");
+  export const ListInputs = new RequestType2<string, string | undefined, Array<string>, Error>("ListInputs");
+  export const ProtectFiles = new NotificationType2<string, string>("ProtectFiles");
+  export const WriteFile = new NotificationType4<string, string, string, WriteFileOptions["sourceMap"]>("WriteFile");
+  export const Message = new NotificationType2<string, Message>("Message");
 }
 
 /**
@@ -102,7 +96,7 @@ export class AutorestExtensionRpcHost implements AutorestExtensionHost {
    * @param path Path to the file/folder to protect.
    */
   public async protectFiles(path: string): Promise<void> {
-    this.channel.sendNotification(IAutoRestPluginInitiatorTypes.ProtectFiles, this.sessionId, path);
+    await this.channel.sendNotification(IAutoRestPluginInitiatorTypes.ProtectFiles, this.sessionId, path);
   }
 
   public async readFile(filename: string): Promise<string> {
@@ -132,7 +126,7 @@ export class AutorestExtensionRpcHost implements AutorestExtensionHost {
    */
   public writeFile({ filename, content, sourceMap, artifactType }: WriteFileOptions): void {
     if (artifactType) {
-      this.channel.sendNotification(IAutoRestPluginInitiatorTypes.Message, this.sessionId, {
+      void this.channel.sendNotification(IAutoRestPluginInitiatorTypes.Message, this.sessionId, {
         Channel: Channel.File,
         Details: {
           content: content,
@@ -144,7 +138,7 @@ export class AutorestExtensionRpcHost implements AutorestExtensionHost {
         Key: [artifactType, filename],
       });
     } else {
-      this.channel.sendNotification(
+      void this.channel.sendNotification(
         IAutoRestPluginInitiatorTypes.WriteFile,
         this.sessionId,
         filename,
@@ -159,7 +153,7 @@ export class AutorestExtensionRpcHost implements AutorestExtensionHost {
    * @param message Message to send.
    */
   public message(message: Message): void {
-    this.channel.sendNotification(IAutoRestPluginInitiatorTypes.Message, this.sessionId, message);
+    void this.channel.sendNotification(IAutoRestPluginInitiatorTypes.Message, this.sessionId, message);
   }
 
   /**
@@ -187,7 +181,7 @@ export class AutorestExtensionRpcHost implements AutorestExtensionHost {
    * @deprecated
    */
   public UpdateConfigurationFile(filename: string, content: string): void {
-    this.channel.sendNotification(IAutoRestPluginInitiatorTypes.Message, this.sessionId, {
+    void this.channel.sendNotification(IAutoRestPluginInitiatorTypes.Message, this.sessionId, {
       Channel: Channel.Configuration,
       Key: [filename],
       Text: content,
