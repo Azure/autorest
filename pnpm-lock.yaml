@@ -100,8 +100,8 @@ importers:
         specifier: ^0.5.19
         version: 0.5.21
       ts-loader:
-        specifier: ~10.0.1
-        version: 10.0.1(typescript@7.1.2)(webpack@5.113.0)
+        specifier: ~10.0.0
+        version: 10.0.0(typescript@7.1.2)(webpack@5.113.0)
       typescript:
         specifier: ~7.1.2
         version: 7.1.2
@@ -211,8 +211,8 @@ importers:
         specifier: ^0.5.19
         version: 0.5.21
       ts-loader:
-        specifier: ~10.0.1
-        version: 10.0.1(typescript@7.1.2)(webpack@5.113.0)
+        specifier: ~10.0.0
+        version: 10.0.0(typescript@7.1.2)(webpack@5.113.0)
       typescript:
         specifier: ~7.1.2
         version: 7.1.2
@@ -274,8 +274,8 @@ importers:
         specifier: ^0.5.19
         version: 0.5.21
       ts-loader:
-        specifier: ~10.0.1
-        version: 10.0.1(typescript@7.1.2)(webpack@5.113.0)
+        specifier: ~10.0.0
+        version: 10.0.0(typescript@7.1.2)(webpack@5.113.0)
       typescript:
         specifier: ~7.1.2
         version: 7.1.2
@@ -386,11 +386,11 @@ importers:
         specifier: ^6.1.5
         version: 6.1.5
       ts-loader:
-        specifier: ~10.0.1
-        version: 10.0.1(typescript@7.1.2)(webpack@5.113.0)
+        specifier: ~10.0.0
+        version: 10.0.0(typescript@7.1.2)(webpack@5.113.0)
       tsx:
-        specifier: ^4.23.17
-        version: 4.23.17
+        specifier: ^4.23.16
+        version: 4.23.16
       typescript:
         specifier: ~7.1.2
         version: 7.1.2
@@ -4080,8 +4080,8 @@ packages:
   tr46@1.0.1:
     resolution: {integrity: sha512-dTpowEjclQ7Kgx5SdBkqRzVhERQXov8/l9Ft9dVM9fmg0W0KQSVaXX9T4i6twCPNtYiZM53lpSSUAwJbFPOHxA==}
 
-  ts-loader@10.0.1:
-    resolution: {integrity: sha512-AnHEDOAE/bSUDAzfgSC9N430J27Zp0EQy2mn/3TPhzWKhmMn+RJrkvzJMLKTi0MtPFEU8QavvBxsdX+WPh4eHQ==}
+  ts-loader@10.0.0:
+    resolution: {integrity: sha512-yXNA40inaJeU0SIq6/DtbLjNCCAPuPUXXMib0+BoUTKA/i7Nmv+TqNC2ZeJBqxa5Caz/QVhulbt2aHN4BF9hJQ==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       loader-utils: '*'
@@ -4111,8 +4111,8 @@ packages:
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
 
-  tsx@4.23.17:
-    resolution: {integrity: sha512-faOh522HpBkBeqFaKEQfMjSXxikQ/VT5e61M37lAh9aUdyApbjDhN1Ccw/Tq7U+R1nP2w+G32mtDGx0MNR54VA==}
+  tsx@4.23.16:
+    resolution: {integrity: sha512-AdAQF29QXfohymtFo7DAJVTfkiWrfPNVxlfs0vrS9Sly/FZfPBJRG308k51LNHY6lxPCdjIlxKwCGVY2kyqmKA==}
     engines: {node: '>=18.0.0'}
     hasBin: true
 
@@ -7403,7 +7403,7 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  ts-loader@10.0.1(typescript@7.1.2)(webpack@5.113.0):
+  ts-loader@10.0.0(typescript@7.1.2)(webpack@5.113.0):
     dependencies:
       picocolors: 1.1.1
       picomatch: 4.0.7
@@ -7459,7 +7459,7 @@ snapshots:
 
   tslib@2.9.1: {}
 
-  tsx@4.23.17:
+  tsx@4.23.16:
     dependencies:
       esbuild: 0.28.2
     optionalDependencies:

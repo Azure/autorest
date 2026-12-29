@@ -51,7 +51,7 @@
     "recursive-diff": "~1.0.6",
     "rimraf": "^6.1.5",
     "source-map-support": "^0.5.19",
-    "ts-loader": "~10.0.1",
+    "ts-loader": "~10.0.0",
     "typescript": "~7.1.2",
     "webpack-cli": "~7.3.3",
     "webpack": "~5.113.0"
